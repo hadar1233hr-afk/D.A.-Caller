@@ -64,7 +64,7 @@ public final class LocalAssistantIntegrationTest extends InstrumentationTestCase
  private static final String DIRECTORY="/sdcard/Download/DA-CALLER-assistant-snapshots";
  private static final String FIRST="0500099951",SECOND="0500099952",PREFIX="DA Assistant Fixture";
  private Context target;private SharedPreferences prefs;private Map<String,?> original,originalNavigation;
- private String originalFont,originalDialer,originalContactOp,originalLogOp;private int originalAccessibilityFlags;
+ private String originalFont,originalDialer,originalContactOp,originalLogOp,originalContactUidOp,originalLogUidOp;private int originalAccessibilityFlags;
  private boolean runtimeDenied,failed,confirmedCall,telecomShellObservationUsed;private MainActivity main;private CallScreenActivity callScreen;
  private long started;private Call ownedCall;private String ownedToken;private int confirmedRowsDeleted;
  private List<CallHistory.Entry> originalCalls;private CallHistory.Summary originalSummary;private boolean originalReadFailed;private long originalFetchedAt;
@@ -89,7 +89,8 @@ public final class LocalAssistantIntegrationTest extends InstrumentationTestCase
   CallHistory.worker.submit(()->{}).get(5,TimeUnit.SECONDS);getInstrumentation().waitForIdleSync();
   originalCalls=CallHistory.entries;originalSummary=CallHistory.summary;originalReadFailed=CallHistory.readFailed;originalFetchedAt=CallHistory.fetchedAt;
   originalFont=shell("settings get system font_scale").trim();originalDialer=target.getSystemService(TelecomManager.class).getDefaultDialerPackage();
-  originalContactOp=shell("cmd appops get "+target.getPackageName()+" READ_CONTACTS");originalLogOp=shell("cmd appops get "+target.getPackageName()+" READ_CALL_LOG");
+  originalContactOp=packageOpRecord("READ_CONTACTS");originalLogOp=packageOpRecord("READ_CALL_LOG");
+  originalContactUidOp=uidOpRecord("READ_CONTACTS");originalLogUidOp=uidOpRecord("READ_CALL_LOG");
   AccessibilityServiceInfo info=getInstrumentation().getUiAutomation().getServiceInfo();originalAccessibilityFlags=info.flags;
   info.flags|=AccessibilityServiceInfo.FLAG_REPORT_VIEW_IDS|AccessibilityServiceInfo.FLAG_RETRIEVE_INTERACTIVE_WINDOWS;getInstrumentation().getUiAutomation().setServiceInfo(info);
   application=(Application)target.getApplicationContext();application.registerActivityLifecycleCallbacks(callbacks);
@@ -127,18 +128,18 @@ public final class LocalAssistantIntegrationTest extends InstrumentationTestCase
   if(!runtimeDenied){
    for(long id:rawContacts)cleanup(()->assertEquals(1,target.getContentResolver().delete(ContactsContract.RawContacts.CONTENT_URI.buildUpon()
     .appendPath(String.valueOf(id)).appendQueryParameter(ContactsContract.CALLER_IS_SYNCADAPTER,"true").build(),null,null)),errors);
-   for(long id:fixtureCallRows)cleanup(()->assertEquals(1,target.getContentResolver().delete(Uri.withAppendedPath(CallLog.Calls.CONTENT_URI,String.valueOf(id)),null,null)),errors);
+   for(long id:fixtureCallRows)cleanup(()->assertEquals(1,target.getContentResolver().delete(CallLog.Calls.CONTENT_URI,CallLog.Calls._ID+"=?",new String[]{String.valueOf(id)})),errors);
    if(confirmedCall)cleanup(()->{
     JSONArray ownedRows=newOutgoingRows();assertEquals("Only one owned confirmed call may be cleaned up",1,ownedRows.length());
     JSONObject row=ownedRows.getJSONObject(0);assertEquals(FIRST,row.getString("number"));assertEquals(CallLog.Calls.OUTGOING_TYPE,row.getInt("type"));
-    int deleted=target.getContentResolver().delete(Uri.withAppendedPath(CallLog.Calls.CONTENT_URI,String.valueOf(row.getLong("id"))),
-     CallLog.Calls.NUMBER+"=? AND "+CallLog.Calls.TYPE+"=? AND "+CallLog.Calls.DATE+">=?",
-     new String[]{FIRST,String.valueOf(CallLog.Calls.OUTGOING_TYPE),String.valueOf(started)});
+    int deleted=target.getContentResolver().delete(CallLog.Calls.CONTENT_URI,
+      CallLog.Calls._ID+"=? AND "+CallLog.Calls.NUMBER+"=? AND "+CallLog.Calls.TYPE+"=? AND "+CallLog.Calls.DATE+">=?",
+      new String[]{String.valueOf(row.getLong("id")),FIRST,String.valueOf(CallLog.Calls.OUTGOING_TYPE),String.valueOf(started)});
     assertEquals("Delete only this native-confirmed call row",1,deleted);confirmedRowsDeleted=deleted;
    },errors);
   }
-  if(!runtimeDenied){cleanup(()->restoreOp("READ_CONTACTS",originalContactOp),errors);cleanup(()->restoreOp("READ_CALL_LOG",originalLogOp),errors);}
-  else{cleanup(()->assertOp("READ_CONTACTS",originalContactOp),errors);cleanup(()->assertOp("READ_CALL_LOG",originalLogOp),errors);}
+  if(!runtimeDenied){cleanup(()->restoreOp("READ_CONTACTS",originalContactOp,originalContactUidOp),errors);cleanup(()->restoreOp("READ_CALL_LOG",originalLogOp,originalLogUidOp),errors);}
+  else{cleanup(()->assertOp("READ_CONTACTS",originalContactOp,originalContactUidOp),errors);cleanup(()->assertOp("READ_CALL_LOG",originalLogOp,originalLogUidOp),errors);}
   cleanup(()->{restore(prefs,original);assertEquals(original,prefs.getAll());},errors);
   cleanup(()->{SharedPreferences navigation=target.getSharedPreferences(CallReturnNavigation.PREFERENCES,0);restore(navigation,originalNavigation);assertEquals(originalNavigation,navigation.getAll());},errors);
   cleanup(()->{CallHistory.worker.submit(()->{}).get(5,TimeUnit.SECONDS);getInstrumentation().waitForIdleSync();
@@ -151,7 +152,7 @@ public final class LocalAssistantIntegrationTest extends InstrumentationTestCase
   cleanup(()->{AccessibilityServiceInfo info=getInstrumentation().getUiAutomation().getServiceInfo();info.flags=originalAccessibilityFlags;getInstrumentation().getUiAutomation().setServiceInfo(info);},errors);
   if(!failed&&errors.isEmpty()&&result!=null){
    result.put("preferences_restored",prefs.getAll().equals(original)).put("navigation_preferences_restored",target.getSharedPreferences(CallReturnNavigation.PREFERENCES,0).getAll().equals(originalNavigation))
-    .put("appops_restored",originalMode(shell("cmd appops get "+target.getPackageName()+" READ_CONTACTS"),"READ_CONTACTS").equals(originalMode(originalContactOp,"READ_CONTACTS"))&&originalMode(shell("cmd appops get "+target.getPackageName()+" READ_CALL_LOG"),"READ_CALL_LOG").equals(originalMode(originalLogOp,"READ_CALL_LOG")))
+    .put("appops_restored",opRestored("READ_CONTACTS",originalContactOp,originalContactUidOp)&&opRestored("READ_CALL_LOG",originalLogOp,originalLogUidOp))
     .put("call_history_cache_restored",CallHistory.entries==originalCalls&&CallHistory.summary==originalSummary&&CallHistory.readFailed==originalReadFailed&&CallHistory.fetchedAt==originalFetchedAt)
     .put("fixture_contacts_deleted",rawContacts.size()).put("fixture_call_rows_deleted",fixtureCallRows.size()).put("confirmed_call_rows_deleted",confirmedRowsDeleted)
     .put("cleanup_completed",true).put("pointers",pointers).put("captures",captures).put("api",33).put("density_dpi",240).put("font_scale",1.3)
@@ -168,19 +169,34 @@ public final class LocalAssistantIntegrationTest extends InstrumentationTestCase
  private void settle()throws Exception{getInstrumentation().waitForIdleSync();Thread.sleep(220);getInstrumentation().waitForIdleSync();}
  private String shell(String command)throws Exception{try(InputStream in=new ParcelFileDescriptor.AutoCloseInputStream(getInstrumentation().getUiAutomation().executeShellCommand(command));ByteArrayOutputStream out=new ByteArrayOutputStream()){
   byte[] data=new byte[4096];for(int n;(n=in.read(data))!=-1;)out.write(data,0,n);return out.toString("UTF-8");}}
- private void appOp(String name,String mode)throws Exception{shell("cmd appops set "+target.getPackageName()+" "+name+" "+mode);}
+ private void appOp(String name,String mode)throws Exception{
+  shell("cmd appops set "+target.getPackageName()+" "+name+" "+mode);
+  shell("cmd appops set --uid "+target.getPackageName()+" "+name+" "+mode);
+  assertEquals(mode,originalMode(uidOpRecord(name),name));
+ }
+ private String uidOpRecord(String name)throws Exception{return shell("cmd appops get --uid "+target.getPackageName()+" "+name);}
+ private String packageOpRecord(String name)throws Exception{
+  String raw=shell("cmd appops get "+target.getPackageName()+" "+name);
+  StringBuilder out=new StringBuilder();
+  for(String line:raw.split("\\r?\\n"))if(!line.trim().startsWith("Uid mode:"))out.append(line).append('\n');
+  return out.toString().trim().isEmpty()?"No operations.":out.toString();
+ }
  private String originalMode(String record,String op){
   Matcher matcher=Pattern.compile(Pattern.quote(op)+":\\s*(allow|ignore|deny|default|foreground)\\b").matcher(record);Set<String> modes=new HashSet<>();while(matcher.find())modes.add(matcher.group(1));
   if(modes.isEmpty()){assertTrue("Actual AppOps snapshot must be explicit",record.trim().equals("No operations.")||record.trim().equals("No operations")||record.trim().equals("No operations defined."));return "default";}
   assertEquals("AppOps snapshot must not contain conflicting modes",1,modes.size());return modes.iterator().next();
  }
- private void restoreOp(String operation,String originalRecord)throws Exception{
-  String expected=originalMode(originalRecord,operation);appOp(operation,expected);
-  assertOp(operation,originalRecord);
+ private void restoreOp(String operation,String originalRecord,String originalUid)throws Exception{
+  shell("cmd appops set "+target.getPackageName()+" "+operation+" "+originalMode(originalRecord,operation));
+  shell("cmd appops set --uid "+target.getPackageName()+" "+operation+" "+originalMode(originalUid,operation));
+  assertOp(operation,originalRecord,originalUid);
  }
- private void assertOp(String operation,String originalRecord)throws Exception{
-  String expected=originalMode(originalRecord,operation);
-  assertEquals("Actual AppOps restoration must be observed",expected,originalMode(shell("cmd appops get "+target.getPackageName()+" "+operation),operation));
+ private boolean opRestored(String operation,String originalRecord,String originalUid)throws Exception{
+  return originalMode(packageOpRecord(operation),operation).equals(originalMode(originalRecord,operation))
+   &&originalMode(uidOpRecord(operation),operation).equals(originalMode(originalUid,operation));
+ }
+ private void assertOp(String operation,String originalRecord,String originalUid)throws Exception{
+  assertTrue("Actual package and UID AppOps restoration must be observed",opRestored(operation,originalRecord,originalUid));
  }
  private void restore(SharedPreferences p,Map<String,?> values){SharedPreferences.Editor e=p.edit().clear();for(Map.Entry<String,?> v:values.entrySet()){
   Object x=v.getValue();if(x instanceof String)e.putString(v.getKey(),(String)x);else if(x instanceof Boolean)e.putBoolean(v.getKey(),(Boolean)x);else if(x instanceof Integer)e.putInt(v.getKey(),(Integer)x);
