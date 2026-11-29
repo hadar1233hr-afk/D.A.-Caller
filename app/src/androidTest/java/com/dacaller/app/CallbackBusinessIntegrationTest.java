@@ -665,7 +665,26 @@ public final class CallbackBusinessIntegrationTest extends InstrumentationTestCa
   assertEquals(selected.phone,owned.number);int observedState=connected.getState();assertTrue(observedState==Call.STATE_DIALING||observedState==Call.STATE_CONNECTING||observedState==Call.STATE_ACTIVE);
   await(()->callScreen!=null&&!callScreen.isFinishing()&&tag(callScreen,"call-end")!=null,"Actual outgoing call screen must expose its production end control");
   if(!launched.contains(callScreen))launched.add(callScreen);ready(callScreen);assertSame(connected,PhoneSessionService.current);
-  Rect end=tapView(tag(callScreen,"call-end"));
+  // Telecom state transitions can replace the call-screen view tree after ready().
+   // Resolve the CURRENT end control on the UI thread and require stable physical
+   // geometry; never substitute a synthetic end action or retry a dispatched tap.
+   final Rect[] lastEnd={null},currentEnd={null};
+   final View[] lastControl={null};
+   await(()->{
+    ui(()->{
+     currentEnd[0]=null;
+     View control=tag(callScreen,"call-end");
+     if(control==null||!control.isAttachedToWindow()||!control.isShown()||!control.isEnabled()||!control.hasWindowFocus()||control.isLayoutRequested()) {lastControl[0]=null;lastEnd[0]=null;return;}
+     Rect visible=new Rect();if(!control.getLocalVisibleRect(visible)||visible.width()!=control.getWidth()||visible.height()!=control.getHeight()){lastControl[0]=null;lastEnd[0]=null;return;}
+     int[] location=new int[2];control.getLocationOnScreen(location);visible.offset(location[0]-control.getScrollX(),location[1]-control.getScrollY());
+     android.util.DisplayMetrics dm=new android.util.DisplayMetrics();if(control.getDisplay()==null)return;control.getDisplay().getRealMetrics(dm);
+     assertTrue(new Rect(0,0,dm.widthPixels,dm.heightPixels).contains(visible));
+     if(control==lastControl[0]&&visible.equals(lastEnd[0]))currentEnd[0]=visible;
+     lastControl[0]=control;lastEnd[0]=visible;
+    });
+    return currentEnd[0]!=null&&nativeApplicationVisible()&&PhoneSessionService.current==connected;
+   },"Current owned call must expose a stable attached production end control");
+   Rect end=currentEnd[0];lastAction="view call-end "+end.toShortString();tapPoint(end.centerX(),end.centerY());
   await(()->connected.getState()==Call.STATE_DISCONNECTED&&PhoneSessionService.current==null&&PhoneSessionService.instance==null,"Native end tap must disconnect and unbind that same call");
   await(()->newCallRows().length()==1,"Telecom must persist exactly one actual outgoing call row, with no extra destinations");
   JSONArray rows=newCallRows();assertEquals(1,rows.length());assertEquals(CallLog.Calls.OUTGOING_TYPE,rows.getJSONObject(0).getInt("type"));
