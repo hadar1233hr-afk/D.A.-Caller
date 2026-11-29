@@ -172,28 +172,62 @@ public final class LocalAssistantIntegrationTest extends InstrumentationTestCase
  private void appOp(String name,String mode)throws Exception{
   shell("cmd appops set "+target.getPackageName()+" "+name+" "+mode);
   shell("cmd appops set --uid "+target.getPackageName()+" "+name+" "+mode);
-  assertEquals(mode,originalMode(uidOpRecord(name),name));
+  String raw=uidOpRecord(name);
+  // The package-targeted get can report BOTH levels, even with --uid.
+  // A UID override is authoritative; the provider denial is separately tested below.
+  assertEquals(mode,scopedMode(raw,name,true));
+  scopedMode(raw,name,false);
  }
  private String uidOpRecord(String name)throws Exception{return shell("cmd appops get --uid "+target.getPackageName()+" "+name);}
- private String packageOpRecord(String name)throws Exception{
-  String raw=shell("cmd appops get "+target.getPackageName()+" "+name);
-  StringBuilder out=new StringBuilder();
-  for(String line:raw.split("\\r?\\n"))if(!line.trim().startsWith("Uid mode:"))out.append(line).append('\n');
-  return out.toString().trim().isEmpty()?"No operations.":out.toString();
+ private String packageOpRecord(String name)throws Exception{return shell("cmd appops get "+target.getPackageName()+" "+name);}
+ private static String scopedMode(String raw,String op,boolean uid){
+  // Android 13 AppOpsService: "Uid mode: OP: mode" versus "OP: mode".
+  // READ_CONTACTS/READ_CALL_LOG have MODE_ALLOWED as their platform default.
+  // A missing override is therefore allow, NOT an explicit MODE_DEFAULT (3).
+  if(!"READ_CONTACTS".equals(op)&&!"READ_CALL_LOG".equals(op))throw new AssertionError("Unsupported AppOps snapshot op: "+op);
+  Pattern record=Pattern.compile("^(Uid mode:\\s*)?"+Pattern.quote(op)+":\\s*(allow|ignore|deny|default|foreground)(?:\\s*;.*)?$");
+  String uidMode=null,packageMode=null;boolean empty=false,recognized=false;
+  for(String line:raw.split("\\r?\\n")){
+   String value=line.trim();if(value.isEmpty())continue;
+   if(value.matches("No operations(?: defined)?\\.?")){empty=true;recognized=true;continue;}
+   if(value.equals("Default mode: allow")){recognized=true;continue;}
+   Matcher m=record.matcher(value);
+   if(!m.matches())throw new AssertionError("Unrecognized AppOps snapshot for "+op+": "+raw);
+   recognized=true;boolean uidLine=m.group(1)!=null;String mode=m.group(2),previous=uidLine?uidMode:packageMode;
+   if(previous!=null&&!previous.equals(mode))throw new AssertionError("Conflicting "+(uidLine?"UID":"package")+" AppOps modes for "+op+": "+raw);
+   if(uidLine)uidMode=mode;else packageMode=mode;
+  }
+  if(!recognized||(empty&&(uidMode!=null||packageMode!=null))||(uidMode==null&&packageMode==null&&!empty))
+   throw new AssertionError("Invalid AppOps snapshot for "+op+": "+raw);
+  String observed=uid?uidMode:packageMode;
+  return observed==null?"allow":observed;
  }
- private String originalMode(String record,String op){
-  Matcher matcher=Pattern.compile(Pattern.quote(op)+":\\s*(allow|ignore|deny|default|foreground)\\b").matcher(record);Set<String> modes=new HashSet<>();while(matcher.find())modes.add(matcher.group(1));
-  if(modes.isEmpty()){assertTrue("Actual AppOps snapshot must be explicit",record.trim().equals("No operations.")||record.trim().equals("No operations")||record.trim().equals("No operations defined."));return "default";}
-  assertEquals("AppOps snapshot must not contain conflicting modes",1,modes.size());return modes.iterator().next();
+ private void assertScopedModeFixtures(){
+  String op="READ_CONTACTS",both="Uid mode: READ_CONTACTS: ignore\nREAD_CONTACTS: allow; time=+1s";
+  assertEquals("ignore",scopedMode(both,op,true));assertEquals("allow",scopedMode(both,op,false));
+  String reverse="READ_CONTACTS: deny\r\nUid mode: READ_CONTACTS: foreground";
+  assertEquals("foreground",scopedMode(reverse,op,true));assertEquals("deny",scopedMode(reverse,op,false));
+  assertEquals("allow",scopedMode("READ_CONTACTS: ignore",op,true));
+  assertEquals("ignore",scopedMode("READ_CONTACTS: ignore",op,false));
+  assertEquals("allow",scopedMode("Uid mode: READ_CONTACTS: deny",op,false));
+  assertEquals("deny",scopedMode("Uid mode: READ_CONTACTS: deny",op,true));
+  assertEquals("allow",scopedMode("No operations.\nDefault mode: allow",op,true));
+  assertEquals("allow",scopedMode("No operations.",op,false));
+  assertEquals("default",scopedMode("READ_CONTACTS: default",op,false));
+  assertEquals("ignore",scopedMode("Uid mode: READ_CALL_LOG: ignore\nREAD_CALL_LOG: allow", "READ_CALL_LOG",true));
+  for(String bad:new String[]{"","Error: no UID","READ_CONTACTS: ignore\nREAD_CONTACTS: deny","Uid mode: READ_CONTACTS: ignore\nUid mode: READ_CONTACTS: deny","No operations.\nREAD_CONTACTS: allow","Default mode: allow","READ_CONTACTS: bogus"}){
+   boolean rejected=false;try{scopedMode(bad,op,true);}catch(AssertionError expected){rejected=true;}
+   assertTrue("Malformed/contradictory snapshot must fail closed",rejected);
+  }
  }
  private void restoreOp(String operation,String originalRecord,String originalUid)throws Exception{
-  shell("cmd appops set "+target.getPackageName()+" "+operation+" "+originalMode(originalRecord,operation));
-  shell("cmd appops set --uid "+target.getPackageName()+" "+operation+" "+originalMode(originalUid,operation));
+  shell("cmd appops set "+target.getPackageName()+" "+operation+" "+scopedMode(originalRecord,operation,false));
+  shell("cmd appops set --uid "+target.getPackageName()+" "+operation+" "+scopedMode(originalUid,operation,true));
   assertOp(operation,originalRecord,originalUid);
  }
  private boolean opRestored(String operation,String originalRecord,String originalUid)throws Exception{
-  return originalMode(packageOpRecord(operation),operation).equals(originalMode(originalRecord,operation))
-   &&originalMode(uidOpRecord(operation),operation).equals(originalMode(originalUid,operation));
+  return scopedMode(packageOpRecord(operation),operation,false).equals(scopedMode(originalRecord,operation,false))
+   &&scopedMode(uidOpRecord(operation),operation,true).equals(scopedMode(originalUid,operation,true));
  }
  private void assertOp(String operation,String originalRecord,String originalUid)throws Exception{
   assertTrue("Actual package and UID AppOps restoration must be observed",opRestored(operation,originalRecord,originalUid));
@@ -308,6 +342,7 @@ public final class LocalAssistantIntegrationTest extends InstrumentationTestCase
    .put("unsupported_honest",true).put("unicode_numeric_dial_refused",true).put("rtl",true).put("dark",true).put("no_unconfirmed_call",true);
  }
  public void testAssistantEffectivePermissionRevocationAndRuntimeDeniedPhase()throws Exception{
+  assertScopedModeFixtures();
   if(runtimeDenied){
    launch(false,false,"en");open();LinearLayout rows=query("find contact "+PREFIX);assertTrue(hasText(rows,"Permission")||hasText(rows,"הרשאה"));assertTrue(tagged("assistant_select_call").isEmpty());noCall();
    rows=query("missed calls");assertTrue(hasText(rows,"Permission")||hasText(rows,"הרשאה"));assertTrue(tagged("assistant_select_call").isEmpty());noCall();capture("assistant-runtime-permissions-denied.png");
