@@ -1,5 +1,7 @@
 # Remaining signing work after 0.12.0 — 2026-11-12
 
+Fresh CI46815530308 at83677bb confirms all3 required job environment entries were empty and signing preparation failed explicitly. Native job skipped; no temporary fallback or verified permanent APK. Complete the owner-local setup below before coordinated CI resume.
+
 ## Current0.15 permanent baseline — 2 December2026
 
 This section supersedes historical instructions below that require beta.9/0.14 key recovery. Use ONLY the existing owner-created RSA3072 JKS, alias `da-caller`, public SHA256 `c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe`. Do not generate a second key. The separate0.15 baseline leaves old public pins and historical publication exceptions intact.

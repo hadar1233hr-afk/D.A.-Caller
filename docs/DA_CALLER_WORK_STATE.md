@@ -1,5 +1,12 @@
 # DA CALLER continuation state
 
+## FreshCI46815530308 blocked on missing permanent identity — 2026-12-02 05:14UTC
+
+Implementation commit83677bb0e4adcd459bf239950bc93caa7341d8cf was pushed to PR8. Fresh CI46815530308/validate143236082833 actually FAILED in permanent signing preparation before build/tests; all three job environment entries (`DA_CALLER_KEYSTORE_BASE64`, `DA_CALLER_KEYSTORE_PASSWORD`, `DA_CALLER_CERT_SHA256`) were empty in the actual GitHub log. This proves they were not supplied to that job, not whether any inaccessible repository/environment secret exists elsewhere. Native/android-ui was SKIPPED, so new runtime-denied/restoration and actual permanent APK signer are still NOT VERIFIED. The explicit error was: "Permanent0.15 identity requires all three repository Actions secrets; no temporary-key fallback." Verbatim sanitized failure lines and availability-only JSON are in dec02-ci-repair/current-ci-signing-block.*. No retry/duplicate CI, key generation or guard weakening was attempted.
+
+Local actual final results remain491host/47classes,129tooling, both APK builds PASS, lint0errors/19warnings; authenticated logs/JUnit/lint and separate final contracts retained. Workspace local debug APK is not delivered. Owner must verify independent private backup of EXISTING JKS/password and run the documented Windows setup script to configure all three REPOSITORY Actions secrets using the already authorized account. Do not send secrets in chat. Resume coordinated CI after the real setup change, then fix recorded visual findings/complete runtime evidence and the actual same-key higher-code upgrade fixture. Model/speech integration remains later roadmap work. Existing hourly schedule stays unchanged; PR7 isolated work and unpublished local historical evidence are preserved.
+
+
 ## Permanent0.15 baseline and runtime-denied repair — 2026-12-02 UTC
 
 The latest owner decision replaces all old0.14/beta.9 matching-key requirements for0.15. The owner has already made the permanent RSA3072 JKS with alias `da-caller`; public cert `c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe`. No new key was created or requested here. Independent private backup confirmation and repository-secret upload/contents remain unverified. Runtime secret bindings being empty is not evidence that repository secrets are empty.
