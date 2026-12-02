@@ -28,6 +28,7 @@ on:
       - 'scripts/verify-modern-features-native.py'
       - 'scripts/verify-local-assistant-native.py'
       - 'scripts/verify-upgrade-baseline-015.py'
+      - 'scripts/verify-native-retained-install.py'
       - 'docs/evidence/callback-business-2026-11-04/**'
       - 'docs/DA_CALLER_SIGNING_POLICY.json'
       - 'docs/evidence/2026-10-25/**'
@@ -64,6 +65,7 @@ on:
       - 'scripts/verify-modern-features-native.py'
       - 'scripts/verify-local-assistant-native.py'
       - 'scripts/verify-upgrade-baseline-015.py'
+      - 'scripts/verify-native-retained-install.py'
       - 'docs/evidence/callback-business-2026-11-04/**'
       - 'docs/DA_CALLER_SIGNING_POLICY.json'
   workflow_dispatch:

@@ -164,15 +164,51 @@ public class RecentInlinePresentationTest {
  }
  @Test public void englishAndHebrewLargeFontActionsHaveNativeVisibleTextAnd48dpTargets(){
   RuntimeEnvironment.setFontScale(1.3f);
-  for(String language:new String[]{"en","he"}){
-   host.getSharedPreferences("da_caller",Activity.MODE_PRIVATE).edit().putString("language",language).commit();pages=new FastPages(host);
+  for(String language:new String[]{"en","he"})for(int theme=0;theme<3;theme++)for(boolean known:new boolean[]{false,true}){
+   host.names.clear();if(known)host.names.put(Contacts.canonical("+972 50-123-4567"),"Dana");
+   host.getSharedPreferences("da_caller",Activity.MODE_PRIVATE).edit().putString("language",language)
+    .putBoolean("dark",theme==1).putBoolean("amoled",theme==2).commit();pages=new FastPages(host);
    ListView list=attach(dp(320));View row=list.getChildAt(0);tap(list,find(row,"recent_expand"));View actions=find(row,"recent_actions");
    assertTrue(actions.getWidth()>0);assertTextFits(actions);
+   for(String tag:new String[]{"recent_action_call","recent_sms","recent_contact","recent_details"}){
+    ViewGroup action=(ViewGroup)find(row,tag);TextView label=(TextView)action.getChildAt(1);assertWholeActionLabelFits(label);
+    assertEquals("Language direction for "+tag,"en".equals(language)?View.LAYOUT_DIRECTION_LTR:View.LAYOUT_DIRECTION_RTL,action.getLayoutDirection());
+   }
+   TextView message=(TextView)((ViewGroup)find(row,"recent_sms")).getChildAt(1);
+   assertEquals("en".equals(language)?"Message":"הודעה",message.getText().toString());
+   assertEquals(("en".equals(language)?"Message ":"הודעה אל ")+"+972 50-123-4567",find(row,"recent_sms").getContentDescription().toString());
+   TextView contact=(TextView)((ViewGroup)find(row,"recent_contact")).getChildAt(1);
+   assertEquals("en".equals(language)?(known?"Contact":"Add contact"):(known?"איש קשר":"הוספה"),contact.getText().toString());
    for(String tag:new String[]{"recent_call","recent_action_call","recent_sms","recent_contact","recent_details","recent_avatar","recent_expand"}){
     View target=find(row,tag);assertTrue(tag+" width="+target.getWidth(),target.getWidth()>=dp(48));assertTrue(tag+" height="+target.getHeight(),target.getHeight()>=dp(48));
    }
    assertTrue(host.calls.isEmpty());
   }
+ }
+ @Test public void actionWordsRecoverPreferredSizeWhenTheSameRowGetsMoreWidth(){
+  RuntimeEnvironment.setFontScale(1.3f);
+  ListView list=attach(dp(320));View row=list.getChildAt(0);tap(list,find(row,"recent_expand"));
+  TextView message=(TextView)((ViewGroup)find(row,"recent_sms")).getChildAt(1);assertWholeActionLabelFits(message);
+  float narrowSize=message.getTextSize();
+  // Measure the existing expanded row again, so a cached reduced text size
+  // cannot leak into a wider layout or a recycled contact label.
+  row.measure(View.MeasureSpec.makeMeasureSpec(dp(420),View.MeasureSpec.EXACTLY),View.MeasureSpec.makeMeasureSpec(dp(600),View.MeasureSpec.AT_MOST));
+  row.layout(0,0,dp(420),row.getMeasuredHeight());assertWholeActionLabelFits(message);
+  assertTrue(message.getTextSize()>=narrowSize);
+  assertEquals(11f,message.getTextSize()/message.getResources().getDisplayMetrics().scaledDensity,.01f);
+  assertTrue(host.calls.isEmpty());assertTrue(host.messages.isEmpty());
+ }
+ private void assertWholeActionLabelFits(TextView label){
+  String value=label.getText().toString();assertFalse(value.isEmpty());assertNotNull(label.getLayout());
+  int available=label.getWidth()-label.getCompoundPaddingLeft()-label.getCompoundPaddingRight();assertTrue(available>0);
+  assertTrue("Keep a readable size at320dp/font1.3: "+value,label.getTextSize()/label.getResources().getDisplayMetrics().scaledDensity>=10f);
+  for(String word:value.split("\\s+"))assertTrue("Complete native-measured word must fit: "+word+" width="+label.getPaint().measureText(word)+" available="+available+" sizePx="+label.getTextSize()+" scaledDensity="+label.getResources().getDisplayMetrics().scaledDensity,label.getPaint().measureText(word)<=available);
+  for(int line=0;line<label.getLayout().getLineCount();line++){
+   assertTrue(value+" exceeds its final line width",label.getLayout().getLineWidth(line)<=available);
+   int end=label.getLayout().getLineEnd(line);
+   if(end>0&&end<value.length())assertTrue(value+" broke inside a word at "+end,Character.isWhitespace(value.charAt(end-1))||Character.isWhitespace(value.charAt(end)));
+  }
+  assertTextFits(label);
  }
  private void assertTextFits(View node){
   if(node instanceof TextView){TextView text=(TextView)node;assertNotNull(text.getLayout());

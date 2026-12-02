@@ -42,7 +42,9 @@ test_status=0
 # The four dedicated assistant cases run in addition to every original case.
 # Keep a bounded run and leave room in the30-minute job for the restarted
 # permission phase, diagnostics and artifact retention.
-timeout --signal=INT --kill-after=30s 20m ./gradlew --no-daemon :app:connectedDebugAndroidTest || test_status=$?
+# AGP/UTP otherwise uninstalls BOTH APKs after the main suite, destroying the
+# installation needed by the restarted permission and data-preservation probes.
+timeout --signal=INT --kill-after=30s 20m ./gradlew --no-daemon -Pandroid.injected.androidTest.leaveApksInstalledAfterRun=true :app:connectedDebugAndroidTest || test_status=$?
 mkdir -p app/build/ui-snapshots
 if [ "$test_status" -ne 0 ]; then
   timeout 15s adb logcat -d -t 3000 > app/build/ui-snapshots/host-failure-logcat.txt 2>&1 || true
@@ -56,6 +58,9 @@ mkdir -p app/build/ui-modern-snapshots
 adb pull /sdcard/Download/DA-CALLER-next-snapshots/ app/build/ui-modern-snapshots/ || true
 adb pull /sdcard/Download/DA-CALLER-assistant-snapshots/ app/build/ui-assistant-snapshots/ || true
 if [ "$test_status" -ne 0 ]; then exit "$test_status"; fi
+# Require the exact main/test bytes and packaged runner still installed. Never
+# reinstall here: that could hide cleanup or data loss between native phases.
+python3 scripts/verify-native-retained-install.py --output app/build/ui-assistant-snapshots/retained-install
 python3 scripts/verify-ui-matrix.py app/build/ui-snapshots
 python3 scripts/verify-personalization-matrix.py app/build/ui-snapshots
 python3 scripts/verify-call-integration-matrix.py app/build/ui-snapshots
