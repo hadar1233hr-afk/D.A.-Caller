@@ -1,5 +1,14 @@
 # DA CALLER continuation state
 
+## Same-key0.15 higher-code upgrade fixture implemented, execution pending — 2026-12-02
+
+PR8 continues froma8c107e only; previous CI46822553381 remained signing-blocked with native skipped. No duplicate retry or key generation. New verify-upgrade-baseline-015.py builds0.15.0-upgrade.test.1/code25 in an isolated version-only worktree with the existing verified permanent identity; original source/tested baseline bytes stay untouched. It runs after and replays all44/native/restarted-denied/restoration/nine gates, pins the actual API33 emulator serial, checks pulled installed APK bytes and actual PackageManager signer/version/UID, performs adb install-r, compares ContactsProvider raw/Data IDs/values, typed real settings, private archive metadata/unrelated-row hash, binary sentinel and finalized ownership-journal hash, then performs narrowly owned cleanup. No uninstall/downgrade or0.16-tested claim.
+
+The test-only runner wraps InstrumentationTestRunner: ordinary arguments delegate to the original platform onCreate/onStart; explicit fixture_phase selects seed/verify/cleanup. Runtime-denied launcher now targets that packaged wrapper; default44 method IDs remain unchanged. Actual aapt verified final component/target/functional-test metadata, and test class is absent from main APK. Native default44 dispatch and real install-r are UNEXECUTED, not inferred from compile. Missing/corrupt journal and ambiguous identity fail cleanup rather than claiming data removal. Marker original-values hash is bound across upgrade and back into cleanup. Candidate processes/worktrees are owned and bounded; raw failure evidence is preserved without secrets.
+
+Actual143tooling/13upgrade contracts PASS, including unmocked real temporary public-source Git + signing source-context interoperability. Debug+Androidtest builds PASS; lint0errors/19warnings. Main local APK bytes, all app main/test sources and production manifest are unchanged; prior authentic492host/47classes are retained, not rerun. Independent final source review GO and authentic logs/manifest/hashes under docs/evidence/da-intelligence-0.15.0/dec02-upgrade-fixture. No permanent-key/candidate APK/native/data-preservation/visual/publication PASS claim. Owner backup/secrets still required; fresh CI after source push remains necessary. Existing signing helpers/pins/old release workflows, PR7 WIP/data/otherproducts/schedule unchanged.
+
+
 ## Assistant hint and visible unsupported-response proof — 2026-12-02 06:00UTC
 
 PR8-only continuation from1de008b; no other agent/Gradle work was active. Remote still pointed at1de008b. Its CI46815815993/validate143237023971 had also stopped at permanent-signing preparation; Android native was skipped. No redundant retry or key/policy change was attempted. Owner-controlled existing-key backup/secret setup remains required as previously documented.

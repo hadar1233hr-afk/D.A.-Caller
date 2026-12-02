@@ -181,7 +181,7 @@ def run_runtime_phase(destination):
         (destination / "runtime-permission-denied.txt").write_text(denied)
         require(all(not granted for granted in permission_flags(denied).values()), "Host must actually revoke both runtime flags before restarting instrumentation")
         command = ["adb", "shell", "am", "instrument", "--user", "0", "-w", "-r", "-e", "class", OWNER + "#" + RUNTIME_METHOD,
-                   "-e", "assistant_phase", "runtime-denied", PACKAGE + ".test/android.test.InstrumentationTestRunner"]
+                   "-e", "assistant_phase", "runtime-denied", PACKAGE + ".test/com.dacaller.app.UpgradeFixtureInstrumentation"]
         try:
             completed = subprocess.run(command, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=180, check=False)
             raw, stderr = completed.stdout, completed.stderr

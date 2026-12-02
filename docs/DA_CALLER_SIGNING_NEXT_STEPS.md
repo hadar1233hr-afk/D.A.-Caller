@@ -1,5 +1,7 @@
 # Remaining signing work after 0.12.0 — 2026-11-12
 
+The0.15 higher-code test infrastructure is now implemented: verify-upgrade-baseline-015.py and the test-only runner require the already-pinned permanent key and fresh44/native/denied/restoration gates before an isolated0.15.0-upgrade.test.1/code25 candidate, actual install-r, data comparison and cleanup.143tooling/build/lint and packaged-runner checks passed locally; actual native signing/upgrade is still NOT EXECUTED. Owner backup/secrets setup below remains required; no second key or0.16-tested claim. See newest WORK_STATE.
+
 Fresh CI46815530308 at83677bb confirms all3 required job environment entries were empty and signing preparation failed explicitly. Native job skipped; no temporary fallback or verified permanent APK. Complete the owner-local setup below before coordinated CI resume.
 
 ## Current0.15 permanent baseline — 2 December2026

@@ -75,3 +75,13 @@ python3 scripts/verify-local-assistant-native.py --run-runtime-phase app/build/u
 adb pull /sdcard/Download/DA-CALLER-assistant-snapshots/ app/build/ui-assistant-snapshots/ || true
 if [ "$permission_status" -ne 0 ]; then exit "$permission_status"; fi
 python3 scripts/verify-local-assistant-native.py app/build/ui-snapshots app/build/ui-modern-snapshots app/build/ui-assistant-snapshots app/build/outputs/androidTest-results
+
+# Separate real replacement install after all44 cases and denied/restoration.
+# The exact baseline is retained; a version-only, same-key candidate builds in
+# an isolated disposable worktree. No JUnit case or historical gate is removed.
+python3 scripts/verify-upgrade-baseline-015.py \
+  --baseline-apk app/build/outputs/apk/debug/app-debug.apk \
+  --baseline-context app/build/signing-context.json \
+  --output app/build/upgrade-baseline-015 \
+  --apksigner "$ANDROID_HOME/build-tools/35.0.0/apksigner" \
+  --aapt "$ANDROID_HOME/build-tools/35.0.0/aapt"

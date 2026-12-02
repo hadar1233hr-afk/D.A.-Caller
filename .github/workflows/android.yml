@@ -27,6 +27,7 @@ on:
       - 'scripts/verify-callback-business-matrix.py'
       - 'scripts/verify-modern-features-native.py'
       - 'scripts/verify-local-assistant-native.py'
+      - 'scripts/verify-upgrade-baseline-015.py'
       - 'docs/evidence/callback-business-2026-11-04/**'
       - 'docs/DA_CALLER_SIGNING_POLICY.json'
       - 'docs/evidence/2026-10-25/**'
@@ -62,6 +63,7 @@ on:
       - 'scripts/verify-callback-business-matrix.py'
       - 'scripts/verify-modern-features-native.py'
       - 'scripts/verify-local-assistant-native.py'
+      - 'scripts/verify-upgrade-baseline-015.py'
       - 'docs/evidence/callback-business-2026-11-04/**'
       - 'docs/DA_CALLER_SIGNING_POLICY.json'
   workflow_dispatch:
@@ -144,6 +146,7 @@ jobs:
                   if re.fullmatch(r'classes[0-9]*\.dex', name):
                       dex = apk.read(name)
                       assert b'Lcom/dabusinessbook/' not in dex and b'Lcom/dacaller/offline/' not in dex, 'Separate app code included'
+                      assert b'Lcom/dacaller/app/UpgradeFixtureInstrumentation;' not in dex, 'Test-only upgrade fixture in production APK'
           metadata = Path('app/build/apk-metadata.txt').read_text()
           assert "package: name='com.dacaller.app'" in metadata, 'Wrong Android product'
           assert "sdkVersion:'26'" in metadata, 'Unexpected minimum Android API'
@@ -227,7 +230,7 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -prop qemu.hw.mainkeys=0
           # This action executes each input line in a separate shell.
           script: bash scripts/run-android-ui.sh
-      - name: Verify the exact APK installed by the emulator test task
+      - name: Verify unchanged baseline APK used by native tests and upgrade probe
         shell: bash
         run: |
           set -euo pipefail
@@ -238,7 +241,7 @@ jobs:
           "$TOOLS/aapt" dump badging "$APK" > app/build/native-tested/apk-metadata.txt
           sha256sum "$APK" > app/build/native-tested/debug-apk.sha256
           python3 - <<'PY'
-          import re, zipfile
+          import hashlib, json, re, zipfile
           from pathlib import Path
           metadata = Path('app/build/native-tested/apk-metadata.txt').read_text()
           assert "package: name='com.dacaller.app'" in metadata
@@ -250,6 +253,12 @@ jobs:
                       dex = apk.read(name)
                       assert b'Lcom/dabusinessbook/' not in dex and b'Lcom/dacaller/offline/' not in dex
                       assert b'Lcom/dacaller/app/BackupDocumentProvider;' not in dex
+                      assert b'Lcom/dacaller/app/UpgradeFixtureInstrumentation;' not in dex
+          upgrade = json.loads(Path('app/build/upgrade-baseline-015/upgrade-verification.json').read_text())
+          assert upgrade['passed'] is True and upgrade['actual_install_r_verified'] is True
+          assert upgrade['higher_code_same_key_upgrade_verified'] is True and upgrade['fixture_cleanup_verified'] is True
+          assert upgrade['baseline_bytes_unchanged'] is True and upgrade['publication_allowed'] is False
+          assert upgrade['baseline_apk_sha256'] == hashlib.sha256(Path('app/build/outputs/apk/debug/app-debug.apk').read_bytes()).hexdigest()
           PY
           python3 scripts/da_caller_baseline_signing.py verify-apk --apk "$APK" --context app/build/signing-context.json --report app/build/native-tested/debug-signing-policy.json --apksigner "$TOOLS/apksigner" --aapt "$TOOLS/aapt"
       - uses: actions/upload-artifact@v4
@@ -270,6 +279,7 @@ jobs:
             app/build/ui-snapshots/
             app/build/ui-modern-snapshots/
             app/build/ui-assistant-snapshots/
+            app/build/upgrade-baseline-015/
             app/build/ui-device-config.txt
             app/build/emulator-call-driver.*
           if-no-files-found: warn

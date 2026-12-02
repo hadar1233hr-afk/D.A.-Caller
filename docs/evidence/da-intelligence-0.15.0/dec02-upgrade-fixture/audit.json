@@ -1,0 +1,21 @@
+{
+  "kind": "Read-only fixture source/design audit",
+  "base_head": "a8c107e0cc7408f10bc60d02c46a63836b9abec0",
+  "source_sha256": {
+    "app/src/main/java/com/dacaller/app/CallArchive.java": "e38e68c682b96f17c84010e1bf5a39fda802394527f31ec5ca40e26b95d991a8",
+    "app/src/main/java/com/dacaller/app/SettingsBackup.java": "89ada9c24f0af8d2e7cddc597484ba6bbaca4ce1b712d1627104eb0538029a88",
+    "app/src/main/java/com/dacaller/app/CallThemes.java": "a6f7b01dc049fbe88544d6dd88494f917721195b72e0137bd059855a74c3bbc4",
+    "app/src/main/java/com/dacaller/app/DaCallerApplication.java": "b20dc5fb39ce6f9f209628393007cc03eceb0638314cc43b13ca2dc74c335f27",
+    "app/src/androidTest/java/com/dacaller/app/ModernFeaturesIntegrationTest.java": "aed49efc1a0c9630e04be0307ff1ac31c2878cebcaab383ff8645eeffdf35a28",
+    "app/src/androidTest/java/com/dacaller/app/LocalAssistantIntegrationTest.java": "1b3346ddd5ecb2240abf1a074add4240373c1c8fbc2d89baf14736f5e9e8f07e",
+    "app/src/androidTest/AndroidManifest.xml": "760503759bdf58c1110a64772f1a4cc3dff170cde634500d63f6f1a83141fbdc",
+    "app/build.gradle": "7c2504719a936c0aebcb42739edb08cb627e064dbfa1b5657099eed12f9033b7"
+  },
+  "recommendation_sha256": "e5aa5c59c7a26eca27c1dd1d9fbfef92dc84eeb9b9cff987036d1d33eab0e2e4",
+  "tests_run": false,
+  "gradle_run": false,
+  "native_execution": false,
+  "private_key_access": false,
+  "repository_edits": false,
+  "same_key_upgrade_verified": false
+}
