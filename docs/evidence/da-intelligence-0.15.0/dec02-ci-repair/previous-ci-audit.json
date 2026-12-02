@@ -1,0 +1,23 @@
+{
+  "source_sha": "4c3701102ab013aee965521c0d7b890b5a7d81fa",
+  "workflow_run_id": 46282667886,
+  "artifact_id": 15319671206,
+  "archive_bytes": 18129778,
+  "archive_sha256": "fd979996bba5c49d130925bde1f7a79dc7bfaa67375b125d297076b9c9199c08",
+  "archive_entries": 390,
+  "crc_and_safe_paths_verified": true,
+  "main_junit": {
+    "tests": 44,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "runtime_denied_phase": "FAILED_BEFORE_PARSING_INITIAL_PERMISSIONS",
+  "raw_runtime_permission_files_in_artifact": [],
+  "legacy_automatic_png_gate_count": 272,
+  "assistant_actual_png_count": 9,
+  "assistant_runtime_denied_png_missing": true,
+  "full_visual_review": "NOT_PASSED",
+  "permanent_signer_verified": false,
+  "same_key_upgrade_verified": false
+}

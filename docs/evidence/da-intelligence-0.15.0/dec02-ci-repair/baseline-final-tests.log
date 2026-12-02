@@ -1,0 +1,12 @@
+test_absent_partial_wrong_or_malformed_secrets_never_create_a_key (test_da_caller_baseline_signing.PermanentBaselineContracts.test_absent_partial_wrong_or_malformed_secrets_never_create_a_key) ... ok
+test_actual_signature_and_package_tools_are_required_and_bytes_are_bound (test_da_caller_baseline_signing.PermanentBaselineContracts.test_actual_signature_and_package_tools_are_required_and_bytes_are_bound) ... ok
+test_existing_private_entry_is_verified_without_generation_or_secret_report (test_da_caller_baseline_signing.PermanentBaselineContracts.test_existing_private_entry_is_verified_without_generation_or_secret_report) ... ok
+test_public_baseline_is_exact_and_legacy_contracts_are_unchanged (test_da_caller_baseline_signing.PermanentBaselineContracts.test_public_baseline_is_exact_and_legacy_contracts_are_unchanged) ... ok
+test_source_selector_rejects_wrong_product_old_or_non_increasing_version (test_da_caller_baseline_signing.PermanentBaselineContracts.test_source_selector_rejects_wrong_product_old_or_non_increasing_version) ... ok
+test_stale_source_forged_context_and_publication_claims_refuse (test_da_caller_baseline_signing.PermanentBaselineContracts.test_stale_source_forged_context_and_publication_claims_refuse) ... ok
+test_wrong_actual_private_certificate_is_rejected (test_da_caller_baseline_signing.PermanentBaselineContracts.test_wrong_actual_private_certificate_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.555s
+
+OK

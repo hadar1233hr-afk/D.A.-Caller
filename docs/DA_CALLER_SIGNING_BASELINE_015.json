@@ -1,0 +1,14 @@
+{
+  "format": "DA_CALLER_PERMANENT_SIGNING_BASELINE",
+  "schema_version": 1,
+  "application_id": "com.dacaller.app",
+  "baseline_version_name": "0.15.0",
+  "baseline_version_code": 24,
+  "key_alias": "da-caller",
+  "certificate_sha256": "c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe",
+  "owner_authorization_date": "2026-12-01",
+  "owner_independent_backup_confirmed": false,
+  "previous_release_upgrade_required": false,
+  "higher_code_same_key_upgrade_verified": false,
+  "publication_allowed": false
+}

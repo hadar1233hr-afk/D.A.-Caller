@@ -1,0 +1,53 @@
+{
+  "source_sha": "4c3701102ab013aee965521c0d7b890b5a7d81fa",
+  "workflow_run_id": 46282667886,
+  "reviewer": "root actual raw screenshot inspection",
+  "full_visual_go": false,
+  "frames": {
+    "assistant-business-dark-he.png": {
+      "sha256": "cf592155341f2475abefc69403276cf3dbe790c8e5e0fd32eacb64bd2dee99e3",
+      "actual_visual_inspection": true,
+      "finding": "PASS for visible screenshot content only; no hardware or full-suite approval."
+    },
+    "assistant-confirmation-amoled-he.png": {
+      "sha256": "fee223b10b3a5ac55b70c0242d4e2b265bad3a4d07eae4c5d321dddf5844610d",
+      "actual_visual_inspection": true,
+      "finding": "PASS for visible screenshot content only; no hardware or full-suite approval."
+    },
+    "assistant-confirmation-cancel-light-en.png": {
+      "sha256": "24c02b1589f795643756f311a5123b786155f8184b32723df6f924a0690008ed",
+      "actual_visual_inspection": true,
+      "finding": "FAIL: English CANCEL and CALL appear joined without clear visual spacing; preserve separate full 48dp actions."
+    },
+    "assistant-contact-matches-light-en.png": {
+      "sha256": "680130fa913ac0c5c1bd30d9970bd6bb1fdbb51bf688bfceaedfc305b59eb1ad",
+      "actual_visual_inspection": true,
+      "finding": "PASS for visible screenshot content only; no hardware or full-suite approval."
+    },
+    "assistant-entry-light-en.png": {
+      "sha256": "fae3f8a262aee24cc93c8d1a67b6e6cbd34747efdfc0cba485e008688a268f49",
+      "actual_visual_inspection": true,
+      "finding": "FAIL: initial example hint visibly clipped; shorten visible hint with full accessible instruction."
+    },
+    "assistant-history-dark-he.png": {
+      "sha256": "ffcab41f70e5e617f6498a033bb91b70be10a600367c3446e2336e5ebf23e565",
+      "actual_visual_inspection": true,
+      "finding": "PASS for visible screenshot content only; no hardware or full-suite approval."
+    },
+    "assistant-permission-revoked-amoled-he.png": {
+      "sha256": "ecd0957c185d16a24024a09389073a6f38704a0c2dfdd417df3bbffa2bc73242",
+      "actual_visual_inspection": true,
+      "finding": "PASS for visible screenshot content only; no hardware or full-suite approval."
+    },
+    "assistant-real-call-confirmed.png": {
+      "sha256": "dedb67b23fefccb444ac181942fe24b6d5b1df53ba59be7c055a56f07dd52470",
+      "actual_visual_inspection": true,
+      "finding": "PASS for visible screenshot content only; no hardware or full-suite approval."
+    },
+    "assistant-unsupported-dark-he.png": {
+      "sha256": "4680c59202feeb233dff7edf330c0f0ccc125831981351bc6531ac385ed2fd7d",
+      "actual_visual_inspection": true,
+      "finding": "INCOMPLETE: screenshot shows input and shortcuts but the unsupported response is below the viewport; needs actual scrolled response capture."
+    }
+  }
+}

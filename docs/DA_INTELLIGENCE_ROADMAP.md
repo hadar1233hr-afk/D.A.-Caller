@@ -13,3 +13,7 @@ Latest continuation: the offline text dialog and actual permission-aware provide
 
 Historical initial foundation checkpoint:
 Branch feature/da-intelligence-0.15 from 1a4926785a72bec25c188f9c5b74116c5b498c31. LocalAssistant.java is a deterministic bilingual proposal-only parser, with LocalAssistantTest.java coverage. No UI hookup, AI model, speech, database access, action execution or new APK yet. Next: read-only permission-aware actual contact/history/business query integration; explicit disambiguation and confirmation before calls; NEX assistant UI; test native behavior and offline performance. Do not log queries or add network permission. Keep unsupported commands explicit, no invented results. Choose next version only after test/release contract updates. Rebase or merge latest approved redesign corrections without overwriting concurrent work.
+
+## Recorded offline model and Hebrew speech assessment
+
+Recovered primary-source/license/Android integration assessment: [27 November research](research/local-model-hebrew-asr-2026-11-27/README.md). It is research only; no weights, compiled runtime, inference, Hebrew accuracy or 8GB-device performance have been verified. Complete current native/denied/restoration/full visual work before claiming integration.

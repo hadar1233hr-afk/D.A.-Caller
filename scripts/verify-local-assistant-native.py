@@ -71,22 +71,88 @@ def rectangle(value):
 
 
 def permission_flags(package_dump):
-    flags = {}
+    def block(lines, pattern, label):
+        matches = [(i, re.fullmatch(pattern, line)) for i, line in enumerate(lines)]
+        matches = [(i, match) for i, match in matches if match is not None]
+        require(len(matches) == 1, "Missing or duplicate " + label)
+        start, match = matches[0]
+        indent = len(match.group(1))
+        end = start + 1
+        while end < len(lines):
+            line = lines[end]
+            if line.strip() and len(line) - len(line.lstrip(' ')) <= indent:
+                break
+            end += 1
+        return lines[start + 1:end]
+
+    # dumpsys repeats permission names in requested/install permissions, other
+    # packages and other users. Only this package's User 0 runtime block is data.
+    lines = block(package_dump.splitlines(), r'( *)Package \[' + re.escape(PACKAGE) + r'\] \([^()]*\): *', 'exact package record')
+    lines = block(lines, r'( *)User 0:.*', 'User 0 record')
+    lines = block(lines, r'( *)runtime permissions: *', 'runtime permissions section')
+    observed = {}
     for permission in READ_PERMISSIONS:
-        matches = set(re.findall(re.escape(permission) + r":\s+granted=(true|false)\b", package_dump))
-        require(len(matches) == 1, "Actual runtime permission state is missing or ambiguous: " + permission)
-        flags[permission] = matches.pop() == "true"
-    return flags
+        records = [line.strip() for line in lines if line.strip().startswith(permission + ':')]
+        require(len(records) == 1, "Actual runtime permission state is missing or ambiguous: " + permission)
+        require(len(re.findall(r'\bgranted=', records[0])) == 1, 'Repeated granted field in actual runtime permission state')
+        match = re.fullmatch(re.escape(permission) + r':\s+granted=(true|false)\b.*', records[0])
+        require(match is not None, "Invalid actual runtime permission state: " + permission)
+        observed[permission] = match.group(1) == 'true'
+    return observed
 
 
-def appop_mode(raw, operation):
-    modes = set(re.findall(re.escape(operation) + r":\s*(allow|ignore|deny|default|foreground)\b", raw))
-    if not modes:
-        require(raw.strip() in {"No operations.", "No operations", "No operations defined."},
-                "Actual provider AppOps state is missing or ambiguous")
-        return "default"
-    require(len(modes) == 1, "Actual provider AppOps state has conflicting modes")
-    return modes.pop()
+def appop_records(raw, operation):
+    require(operation in READ_PERMISSIONS.values(), "Unsupported AppOps snapshot operation")
+    pattern = r'(Uid mode:\s*)?' + re.escape(operation) + r':\s*(allow|ignore|deny|default|foreground)(?:\s*;.*)?'
+    records, empty = {}, False
+    for line in raw.splitlines():
+        value = line.strip()
+        if not value:
+            continue
+        if re.fullmatch(r'No operations(?: defined)?\.?', value):
+            require(not empty, 'Duplicate empty AppOps record')
+            empty = True
+            continue
+        if value == 'Default mode: allow':
+            continue
+        match = re.fullmatch(pattern, value)
+        require(match is not None, 'Unrecognized AppOps snapshot record')
+        scope = 'uid' if match.group(1) else 'package'
+        require(scope not in records, 'Duplicate or conflicting ' + scope + ' AppOps snapshot')
+        records[scope] = match.group(2)
+    require(bool(records) != empty, 'Missing or inconsistent AppOps snapshot')
+    return records
+
+
+def appop_modes(raw_queries, operation):
+    records = {}
+    require(len(raw_queries) == 2, 'Both package and UID AppOps queries required')
+    for raw in raw_queries:
+        for key, mode in appop_records(raw, operation).items():
+            require(key not in records or records[key] == mode, 'AppOps queries disagree for the same scope')
+            records[key] = mode
+    # API33 defaults for these two operations are MODE_ALLOWED. Missing
+    # override differs from an explicit MODE_DEFAULT and must not become it.
+    return {scope: records.get(scope, 'allow') for scope in ('package', 'uid')}
+
+
+def appop_snapshot(destination, stage, adb):
+    observed = {}
+    for operation in READ_PERMISSIONS.values():
+        queries = []
+        for scope in ('package', 'uid'):
+            options = ('--uid',) if scope == 'uid' else ()
+            raw = adb('shell', 'cmd', 'appops', 'get', '--user', '0', *options, PACKAGE, operation)
+            # Persist the actual diagnostic even if the parser rejects it.
+            (destination / f'runtime-appops-{stage}-{operation}-{scope}.txt').write_text(raw)
+            queries.append(raw)
+        observed[operation] = appop_modes(queries, operation)
+    return observed
+
+
+def appop_observations(destination, stage):
+    return {op: appop_modes([one(destination, f'runtime-appops-{stage}-{op}-{scope}.txt').read_text()
+                            for scope in ('package','uid')], op) for op in READ_PERMISSIONS.values()}
 
 
 def run_runtime_phase(destination):
@@ -99,11 +165,10 @@ def run_runtime_phase(destination):
     require(adb("shell", "getprop", "ro.kernel.qemu").strip() == "1", "Refuse runtime permission changes on a real device")
     require(adb("shell", "getprop", "ro.build.version.sdk").strip() == "33", "Runtime phase requires the actual API33 emulator")
     before = adb("shell", "dumpsys", "package", PACKAGE)
+    (destination / "runtime-permission-before.txt").write_text(before)
     permissions = permission_flags(before)
     require(all(permissions.values()), "Main native run must leave actual granted flags before this revocation probe")
-    operations = {operation: appop_mode(adb("shell", "cmd", "appops", "get", PACKAGE, operation), operation)
-                  for operation in READ_PERMISSIONS.values()}
-    (destination / "runtime-permission-before.txt").write_text(before)
+    operations = appop_snapshot(destination, 'before', adb)
     observed = {"package": PACKAGE, "permissions_before": permissions, "appops_before": operations,
                 "method": RUNTIME_METHOD, "phase": "runtime-denied", "native_status_passed": False,
                 "state_restored": False, "raw_instrumentation_not_synthesized": True, "emulator_only": True, "api": 33}
@@ -142,17 +207,19 @@ def run_runtime_phase(destination):
                 adb("shell", "pm", "grant" if granted else "revoke", "--user", "0", PACKAGE, permission)
             except Exception as error:
                 cleanup_errors.append(type(error).__name__ + ": " + permission)
-        for operation, mode in operations.items():
-            try:
-                adb("shell", "cmd", "appops", "set", PACKAGE, operation, mode)
-            except Exception as error:
-                cleanup_errors.append(type(error).__name__ + ": " + operation)
+        for operation, modes in operations.items():
+            for scope, mode in modes.items():
+                try:
+                    options = ('--uid',) if scope == 'uid' else ()
+                    adb("shell", "cmd", "appops", "set", '--user', '0', *options, PACKAGE, operation, mode)
+                except Exception as error:
+                    cleanup_errors.append(type(error).__name__ + ": " + operation + ':' + scope)
         try:
             restored = adb("shell", "dumpsys", "package", PACKAGE)
             (destination / "runtime-permission-restored.txt").write_text(restored)
+            restored_ops = appop_snapshot(destination, 'restored', adb)
             require(permission_flags(restored) == permissions, "Runtime permission state was not restored")
-            require(all(appop_mode(adb("shell", "cmd", "appops", "get", PACKAGE, operation), operation) == mode
-                        for operation, mode in operations.items()), "Provider AppOps state was not restored")
+            require(restored_ops == operations, "Provider UID/package AppOps state was not restored")
         except Exception as error:
             cleanup_errors.append(type(error).__name__ + ": state verification")
         observed["state_restored"] = not cleanup_errors
@@ -274,14 +341,17 @@ def verify(baseline, modern_root, assistant, junit_root):
     initial=host_phase.get("permissions_before",{})
     require(type(initial) is dict and set(initial)==set(READ_PERMISSIONS) and all(type(granted) is bool and granted for granted in initial.values()), "Actual initial runtime grants required")
     ops=host_phase.get("appops_before",{})
-    require(type(ops) is dict and set(ops)==set(READ_PERMISSIONS.values()) and all(type(mode) is str and mode in {"allow","ignore","deny","default","foreground"} for mode in ops.values()), "Actual initial AppOps snapshot missing")
+    require(type(ops) is dict and set(ops)==set(READ_PERMISSIONS.values()) and all(type(modes) is dict and set(modes)=={'package','uid'}
+            and all(type(mode) is str and mode in {"allow","ignore","deny","default","foreground"} for mode in modes.values()) for modes in ops.values()), "Actual initial UID/package AppOps snapshot missing")
+    require(appop_observations(assistant, 'before') == ops == appop_observations(assistant, 'restored'), 'Raw UID/package AppOps observations must prove exact mode restoration')
     require(permission_flags(one(assistant,"runtime-permission-before.txt").read_text())==host_phase["permissions_before"]
             and permission_flags(one(assistant,"runtime-permission-denied.txt").read_text())==dict.fromkeys(READ_PERMISSIONS,False)
             and permission_flags(one(assistant,"runtime-permission-restored.txt").read_text())==host_phase["permissions_before"],
             "Actual package dumps must prove granted, revoked and restored runtime flags")
     host_observations={name:hashlib.sha256(one(assistant,name).read_bytes()).hexdigest() for name in (
         "runtime-permission-host-phase.json","runtime-permission-before.txt","runtime-permission-denied.txt",
-        "runtime-permission-restored.txt","runtime-permission-phase.stderr.txt")}
+        "runtime-permission-restored.txt","runtime-permission-phase.stderr.txt",
+        *(f'runtime-appops-{stage}-{op}-{scope}.txt' for stage in ('before','restored') for op in READ_PERMISSIONS.values() for scope in ('package','uid')))}
     return {"source_sha":source,"app_tree":tree,"workflow_run_id":os.environ.get("GITHUB_RUN_ID"),"api":33,"package":"com.dacaller.app","version_name":"0.15.0","version_code":24,
             "legacy_native_cases":40,"assistant_native_cases":4,"native_junit":prior["native_junit"],"runtime_denied_restarted_phase":runtime,
             "runtime_host_observations_sha256":host_observations,

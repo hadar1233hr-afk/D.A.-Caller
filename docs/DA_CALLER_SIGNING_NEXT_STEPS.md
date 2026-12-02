@@ -1,5 +1,22 @@
 # Remaining signing work after 0.12.0 — 2026-11-12
 
+## Current0.15 permanent baseline — 2 December2026
+
+This section supersedes historical instructions below that require beta.9/0.14 key recovery. Use ONLY the existing owner-created RSA3072 JKS, alias `da-caller`, public SHA256 `c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe`. Do not generate a second key. The separate0.15 baseline leaves old public pins and historical publication exceptions intact.
+
+Still needed: an independently recoverable PRIVATE backup of the existing JKS and its password under the owner's control; confirmation of that backup; all three **repository Actions secrets** `DA_CALLER_KEYSTORE_BASE64`, `DA_CALLER_KEYSTORE_PASSWORD`, `DA_CALLER_CERT_SHA256`. Names/timestamps alone do not prove their values. Current Cloud tools provide neither an owner-private backup destination nor a repository Actions-secret setter; owner-local setup is required. No key/password/token should be supplied in chat.
+
+On the owner's Windows computer, download/read [owner-windows-setup.ps1](signing/owner-windows-setup.ps1), then run it locally:
+
+```powershell
+powershell -NoProfile -File .\docs\signing\owner-windows-setup.ps1
+```
+
+The script asks only locally for existing private file paths and an existing private independent backup root, verifies the approved certificate with keytool, compares both backup copies and waits for owner confirmation before uploading. It uses the owner's already-authorized gh login, repository `hadar1233hr-afk/D.A.-Caller`, and sends the three values through stdin without printing them or adding a newline. Do not use an ordinary PowerShell base64 pipe: its trailing newline fails strict CI decoding. Do not enable transcript/tracing. The private-key password must equal the store password for the current Gradle configuration; a genuine signed build, rather than keytool list, proves that compatibility. The existing Python verify/upload CLI is POSIX-only, so do not claim it works natively on Windows or weaken that permission guard. Script is reviewed instruction text, NOT executed/tested on Windows here.
+
+After upload, report only backup confirmation and success/failure, no secret values. Coordinated fresh CI must show the actual tested APK signer equals the approved pin. Before final release, build a same-key test-only candidate with a strictly higher code and actually install-r over the0.15 baseline on a disposable emulator; compare test contacts, preferences, archive and app data. This candidate/upgrade test is not yet implemented or executed. Final publication also requires fresh native/restarted-denied/restoration/full visual evidence and approval. Current0.15 helper deliberately refuses publication; missing identity fails CI explicitly without fallback. No0.14 installation requirement, owner-phone operation, data deletion or0.16-tested claim.
+
+
 The verified0.13.0 APK link has now actually been delivered in the previous
 completion response (recorded2026-11-25 14:03UTC); never repeat it. The only
 remaining request is owner-controlled durable signing setup. A fresh bounded

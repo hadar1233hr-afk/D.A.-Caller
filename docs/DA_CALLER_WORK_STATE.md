@@ -1,5 +1,20 @@
 # DA CALLER continuation state
 
+## Permanent0.15 baseline and runtime-denied repair — 2026-12-02 UTC
+
+The latest owner decision replaces all old0.14/beta.9 matching-key requirements for0.15. The owner has already made the permanent RSA3072 JKS with alias `da-caller`; public cert `c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe`. No new key was created or requested here. Independent private backup confirmation and repository-secret upload/contents remain unverified. Runtime secret bindings being empty is not evidence that repository secrets are empty.
+
+A separate `DA_CALLER_SIGNING_BASELINE_015.json` and `da_caller_baseline_signing.py` pin that certificate and com.dacaller.app/0.15.0/code24. Both build jobs now require the complete permanent identity, verify its private-entry certificate before Gradle, then cryptographically verify the actual built/native-tested APK and aapt identity/source/input hashes. Missing/partial/mismatched identity fails without a temporary-key fallback. Historical default policy, beta.9/0.12/0.13 pins, helpers, release workflows and receipts remain byte-identical. Publication stays blocked: owner backup, actual same-key higher-code install-r/data retention, fresh software/native/full visual evidence and final approval still required. No future0.16 or compatible upgrade claim.
+
+Independently downloaded and authenticated artifact15319671206 from CI46282667886 at4c37011:18129778bytes/SHA256fd979996bba5c49d130925bde1f7a79dc7bfaa67375b125d297076b9c9199c08,390safe entries/CRC valid, real44/44 mainJUnit0fail/error/skip. All272legacy automatic frames passed. Host runtime-denied phase failed in the initial permission parser; no raw runtime-permission files were included because the old script saved them after parsing. Actual raw job excerpt/JUnit/audit retained under `docs/evidence/da-intelligence-0.15.0/dec02-ci-repair`.
+
+The host parser now selects exactly one package record, User0 and runtime permissions section, rejects duplicate grants/records, and saves raw dumpsys before parsing. AppOps gets/sets explicitly use User0, parse UID/package modes independently (even get --uid may show both), resolve absent API33 overrides to allow, restore both scopes and bind before/restored raw observations into evidence. Actual noteOpNoThrow denial and all44 native assertions remain unchanged.129Python contracts and actual491host methods/47classes passed with0fail/error/skip; debug and Androidtest builds passed; lint0errors/19warnings. Local APK is not a verified permanent-signer/native candidate and is not delivered. Fresh44+restarted denied+restoration still required.
+
+Root actually inspected all9 available assistant raw images: clipped initial English hint, visually joined CANCEL/CALL buttons, and unsupported-response screenshot lacking its below-viewport result require follow-up. This is partial review, not full282visual GO. PR7's uncommitted Message-word-fit polish remains isolated/preserved; no unreviewed source was mixed in. Old local unpublished67d16d5 research was recovered as documentation only under `docs/research/local-model-hebrew-asr-2026-11-27`; weights/inference/RAM/accuracy/latency remain NOT TESTED. No model/speech/memory/summary implementation claim or APK delivery.
+
+Owner-local Windows setup instructions: `docs/signing/owner-windows-setup.ps1`; see current signing NEXT_STEPS. Do not run init or paste secrets into chat. Existing hourly automation unchanged; no overlapping code/Gradle work.
+
+
 ## Source checkpoint after actual usage stop — 2026-11-27 09:03 UTC
 
 No overlapping agent or Gradle work was active on resume. The previous native

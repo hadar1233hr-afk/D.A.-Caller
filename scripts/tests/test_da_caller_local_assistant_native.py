@@ -26,6 +26,15 @@ def raw_runtime():
         'INSTRUMENTATION_RESULT: stream=','Time: 2.0','OK (1 test)','INSTRUMENTATION_CODE: -1',''])
 
 
+def package_dump(state, package=gate.PACKAGE, user=0):
+    return ('Packages:\n  Package ['+package+'] (abcdef):\n'
+            '    requested permissions:\n      android.permission.READ_CONTACTS\n'
+            '    install permissions:\n      android.permission.READ_CONTACTS: granted=false\n'
+            '    User '+str(user)+': installed=true\n      runtime permissions:\n'+
+            '\n'.join('        '+permission+': granted='+str(granted).lower()+', flags=[ USER_SET]'
+                      for permission,granted in state.items())+'\n')
+
+
 def fixture(method,phase,images):
     light=phase=='runtime-denied' or method=='testAssistantProductionSearchDisambiguationAndCancel'
     amoled=not light and method!='testAssistantLocalHistoryBusinessAndUnsupportedCommands'
@@ -115,15 +124,32 @@ class AssistantNativeContracts(unittest.TestCase):
         with self.assertRaises(AssertionError):gate.one(self.root,'proof.json')
 
     def test_runtime_flag_and_appops_observations_require_actual_unambiguous_values(self):
-        valid='\n'.join(permission+': granted=true, flags=[]' for permission in gate.READ_PERMISSIONS)
+        valid=package_dump(dict.fromkeys(gate.READ_PERMISSIONS,True))
         self.assertEqual(dict.fromkeys(gate.READ_PERMISSIONS,True),gate.permission_flags(valid))
-        for raw in ('',valid.replace('granted=true','granted=unknown'),valid+'\nandroid.permission.READ_CONTACTS: granted=false'):
+        for raw in ('',valid.replace('granted=true','granted=unknown'),valid+'        android.permission.READ_CONTACTS: granted=false\n',
+                    valid+'        android.permission.READ_CONTACTS: granted=true\n',valid+valid,
+                    valid.replace('User 0:','User 10:'),valid.replace('runtime permissions:','install permissions:'),
+                    valid.replace('com.dacaller.app','com.dacaller.app.other'),valid.replace('android.permission.READ_CALL_LOG:', 'android.permission.OTHER:'),
+                    valid.replace('granted=true, flags=', 'granted=true, granted=false, flags=')):
             with self.subTest(raw=raw),self.assertRaises(AssertionError):gate.permission_flags(raw)
+        opposite=dict.fromkeys(gate.READ_PERMISSIONS,False)
+        extra_user=package_dump(opposite,user=10).split('    User 10:')[1]
+        multi=package_dump(opposite,package='com.other.app')+valid+'    User 10:'+extra_user
+        self.assertEqual(dict.fromkeys(gate.READ_PERMISSIONS,True),gate.permission_flags(multi))
+        duplicate_user=valid+'    User 0:'+extra_user
+        with self.assertRaises(AssertionError):gate.permission_flags(duplicate_user)
         for operation in gate.READ_PERMISSIONS.values():
-            self.assertEqual('allow',gate.appop_mode(operation+': allow; time=3s',operation))
-            self.assertEqual('default',gate.appop_mode('No operations.',operation))
-            for raw in ('Unknown package',operation+': unknown',operation+': allow\n'+operation+': ignore'):
-                with self.subTest(operation=operation,raw=raw),self.assertRaises(AssertionError):gate.appop_mode(raw,operation)
+            self.assertEqual({'package':'allow','uid':'allow'},gate.appop_modes([operation+': allow; time=3s','No operations.'],operation))
+            for empty in ('No operations.', 'No operations', 'No operations defined.', 'No operations.\nDefault mode: allow'):
+                self.assertEqual({'package':'allow','uid':'allow'},gate.appop_modes([empty,empty],operation))
+            mixed='Uid mode: '+operation+': ignore\n'+operation+': default; time=3s'
+            self.assertEqual({'package':'default','uid':'ignore'},gate.appop_modes([mixed,mixed],operation))
+            for raw in ('Unknown package',operation+': unknown',operation+': allow\n'+operation+': ignore',
+                        operation+': allow\n'+operation+': allow','No operations.\n'+operation+': allow',
+                        'Default mode: allow', 'Uid mode: '+operation+': allow\nUid mode: '+operation+': deny',
+                        'READ_SMS: allow', ''):
+                with self.subTest(operation=operation,raw=raw),self.assertRaises(AssertionError):gate.appop_modes([raw,raw],operation)
+            with self.assertRaises(AssertionError):gate.appop_modes([operation+': allow',operation+': ignore'],operation)
 
     def test_exact_fixture_cleanup_cannot_delete_missing_or_additional_rows(self):
         for method,phase in [(method,'main') for method in gate.METHODS]+[(gate.RUNTIME_METHOD,'runtime-denied')]:
@@ -140,36 +166,64 @@ class AssistantNativeContracts(unittest.TestCase):
 
     def test_real_phase_orchestration_restores_state_and_keeps_stdout_even_on_failure(self):
         # Mocked adb is a host control-flow contract only, never native proof.
-        for outcome in ('pass','native-failure','timeout'):
+        for outcome in ('pass','native-failure','timeout','uid-restore-failure'):
             destination=self.root/outcome;state=dict.fromkeys(gate.READ_PERMISSIONS,True)
-            operations={operation:'allow' for operation in gate.READ_PERMISSIONS.values()};calls=[]
+            original_ops={'READ_CONTACTS':{'package':'allow','uid':'foreground'},'READ_CALL_LOG':{'package':'default','uid':'ignore'}}
+            operations=copy.deepcopy(original_ops);calls=[]
             def adb(command,**kwargs):
                 calls.append(command)
                 args=command[1:]
                 if args==['shell','getprop','ro.kernel.qemu']:return '1\n'
                 if args==['shell','getprop','ro.build.version.sdk']:return '33\n'
-                if args==['shell','dumpsys','package',gate.PACKAGE]:return '\n'.join(permission+': granted='+str(granted).lower() for permission,granted in state.items())
-                if args[:4]==['shell','cmd','appops','get']:return args[-1]+': '+operations[args[-1]]
-                if args[:4]==['shell','cmd','appops','set']:operations[args[-2]]=args[-1];return ''
+                if args==['shell','dumpsys','package',gate.PACKAGE]:return package_dump(state)
+                if args[:4]==['shell','cmd','appops','get']:
+                    op=args[-1];return 'Uid mode: '+op+': '+operations[op]['uid']+'\n'+op+': '+operations[op]['package']
+                if args[:4]==['shell','cmd','appops','set']:
+                    if outcome!='uid-restore-failure' or '--uid' not in args:operations[args[-2]]['uid' if '--uid' in args else 'package']=args[-1]
+                    return ''
                 if args[:2]==['shell','pm']:
                     self.assertEqual(['--user','0',gate.PACKAGE],args[3:6]);state[args[-1]]=args[2]=='grant';return ''
                 if args==['shell','am','force-stop',gate.PACKAGE]:return ''
                 self.fail('Unexpected host command: '+repr(command))
-            raw=raw_runtime().encode() if outcome=='pass' else b'INSTRUMENTATION_FAILED: fixture failure\n'
+            raw=raw_runtime().encode() if outcome in ('pass','uid-restore-failure') else b'INSTRUMENTATION_FAILED: fixture failure\n'
             run=mock.Mock(return_value=gate.subprocess.CompletedProcess([],0,raw,b''))
-            if outcome=='timeout':run.side_effect=gate.subprocess.TimeoutExpired('adb',180,output=raw,stderr=b'fixture timeout')
+            def instrument(*args,**kwargs):
+                # Instrumentation may change both scopes; host must restore each.
+                for modes in operations.values():modes.update(package='deny',uid='deny')
+                if outcome=='timeout':raise gate.subprocess.TimeoutExpired('adb',180,output=raw,stderr=b'fixture timeout')
+                return gate.subprocess.CompletedProcess([],0,raw,b'')
+            run.side_effect=instrument
             with mock.patch.object(gate.subprocess,'check_output',side_effect=adb),mock.patch.object(gate.subprocess,'run',run):
                 if outcome=='pass':gate.run_runtime_phase(destination)
                 else:
                     with self.assertRaises((AssertionError,gate.subprocess.TimeoutExpired)):gate.run_runtime_phase(destination)
             self.assertEqual(dict.fromkeys(gate.READ_PERMISSIONS,True),state)
-            self.assertEqual(dict.fromkeys(gate.READ_PERMISSIONS.values(),'allow'),operations)
+            if outcome!='uid-restore-failure':self.assertEqual(original_ops,operations)
             self.assertEqual(raw,(destination/'runtime-permission-phase.txt').read_bytes())
             observed=json.loads((destination/'runtime-permission-host-phase.json').read_text())
-            self.assertTrue(observed['state_restored']);self.assertEqual(outcome=='pass',observed['native_status_passed'])
+            self.assertEqual(outcome!='uid-restore-failure',observed['state_restored']);self.assertEqual(outcome in ('pass','uid-restore-failure'),observed['native_status_passed'])
+            self.assertEqual(original_ops,gate.appop_observations(destination,'before'))
+            if outcome!='uid-restore-failure':self.assertEqual(original_ops,gate.appop_observations(destination,'restored'))
+            else:self.assertTrue(observed['cleanup_errors'])
             command=run.call_args.args[0]
             self.assertIn(gate.OWNER+'#'+gate.RUNTIME_METHOD,command);self.assertIn('runtime-denied',command)
             self.assertTrue(any(command[1:4]==['shell','pm','revoke'] for command in calls))
+            for command in calls:
+                if command[1:4]==['shell','cmd','appops']:self.assertEqual(['--user','0'],command[5:7])
+
+    def test_raw_permission_dump_is_retained_when_initial_parse_fails_before_mutation(self):
+        destination=self.root/'invalid-dump'
+        raw=package_dump(dict.fromkeys(gate.READ_PERMISSIONS,True)).replace('User 0:','User 10:')
+        def adb(command,**kwargs):
+            args=command[1:]
+            if args==['shell','getprop','ro.kernel.qemu']:return '1\n'
+            if args==['shell','getprop','ro.build.version.sdk']:return '33\n'
+            if args==['shell','dumpsys','package',gate.PACKAGE]:return raw
+            self.fail('No mutation allowed after invalid initial dump: '+repr(command))
+        with mock.patch.object(gate.subprocess,'check_output',side_effect=adb),mock.patch.object(gate.subprocess,'run') as run,self.assertRaises(AssertionError):
+            gate.run_runtime_phase(destination)
+        self.assertEqual(raw,(destination/'runtime-permission-before.txt').read_text())
+        run.assert_not_called()
 
     def test_runtime_phase_refuses_real_devices_before_any_permission_mutation(self):
         with mock.patch.object(gate.subprocess,'check_output',return_value='0\n') as adb,mock.patch.object(gate.subprocess,'run') as run,self.assertRaises(AssertionError):
