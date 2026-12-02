@@ -1,0 +1,20 @@
+{
+  "kind": "Explicit correction to historical partial visual review; original preserved",
+  "source_sha": "4c3701102ab013aee965521c0d7b890b5a7d81fa",
+  "workflow_run_id": 46282667886,
+  "artifact_id": 15319671206,
+  "original_review_path": "docs/evidence/da-intelligence-0.15.0/dec02-ci-repair/assistant-partial-visual-review.json",
+  "original_review_sha256": "62a6e5d3fcfe3a1d6295f53b74eed965a1b340c8fe2326069c5b37992ae274b2",
+  "frame": "assistant-confirmation-cancel-light-en.png",
+  "frame_sha256": "24c02b1589f795643756f311a5123b786155f8184b32723df6f924a0690008ed",
+  "prior_finding": "FAIL: English CANCEL and CALL appear joined without clear visual spacing",
+  "corrected_finding": "PASS for visible confirmation screenshot: original raw image shows distinctly separated CANCEL and CALL labels with clear space",
+  "method": "Root and independent read-only reviewer each reopened and actually inspected the authenticated original image",
+  "production_confirmation_buttons_changed": false,
+  "remaining_original_findings": [
+    "Initial English example hint visibly clipped",
+    "Unsupported response capture below viewport is incomplete"
+  ],
+  "full_visual_approval": false,
+  "current_source_native_visual_approval": false
+}

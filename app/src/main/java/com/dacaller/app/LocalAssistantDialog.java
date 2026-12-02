@@ -51,7 +51,13 @@ final class LocalAssistantDialog {
   TextView intro=label(tr("עוזר מקומי · פקודות טקסט ללא אינטרנט","Local assistant · offline text commands"),14,false);
   body.addView(intro);
   input=new EditText(host);input.setTag("assistant_input");input.setTextColor(NexPalette.ink(dark));
-  input.setHintTextColor(NexPalette.muted(dark));input.setHint(tr("לדוגמה: חפש איש קשר דוד","For example: find contact Dana"));
+  input.setHintTextColor(NexPalette.muted(dark));input.setHint(tr("שם או פקודה","Name or command"));
+  input.setAccessibilityDelegate(new View.AccessibilityDelegate(){
+   @Override public void onInitializeAccessibilityNodeInfo(View view,android.view.accessibility.AccessibilityNodeInfo info){
+    super.onInitializeAccessibilityNodeInfo(view,info);
+    info.setHintText(tr("לדוגמה: חפש איש קשר דוד","For example: find contact Dana"));
+   }
+  });
   input.setInputType(InputType.TYPE_CLASS_TEXT|InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
   input.setSingleLine(true);input.setImeOptions(android.view.inputmethod.EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING|android.view.inputmethod.EditorInfo.IME_ACTION_SEARCH);input.setTextSize(16);input.setPadding(dp(12),0,dp(12),0);
   input.setBackground(shape(NexPalette.surface(dark,amoled),18));AppAppearance.font(input,false);

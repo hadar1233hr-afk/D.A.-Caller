@@ -38,6 +38,7 @@ import org.robolectric.RuntimeEnvironment;
 import org.robolectric.Shadows;
 import org.robolectric.android.controller.ActivityController;
 import org.robolectric.annotation.Config;
+import org.robolectric.annotation.GraphicsMode;
 import org.robolectric.annotation.LooperMode;
 import org.robolectric.shadows.ShadowAlertDialog;
 import org.robolectric.shadows.ShadowContentResolver;
@@ -109,6 +110,31 @@ public class LocalAssistantDialogTest {
  private static AlertDialog select(AlertDialog assistant,int index){actions(assistant).get(index).performClick();return ShadowAlertDialog.getLatestAlertDialog();}
  private static void assertPermissionUnavailable(AlertDialog assistant){
   assertEquals(1,results(assistant).getChildCount());assertEquals("Permission is unavailable.",((TextView)results(assistant).getChildAt(0)).getText().toString());assertTrue(actions(assistant).isEmpty());
+ }
+ @Test @GraphicsMode(GraphicsMode.Mode.NATIVE) public void largeFontInputHintFitsNarrowFieldAndAccessibleExamplePreservesEditedValue(){
+  float previous=RuntimeEnvironment.getApplication().getResources().getConfiguration().fontScale;
+  try{
+   RuntimeEnvironment.setFontScale(1.3f);
+   for(String language:new String[]{"en","he"}){
+    RuntimeEnvironment.getApplication().getSharedPreferences("da_caller",Context.MODE_PRIVATE).edit().putString("language",language).commit();
+    try(ActivityController<RecordingHost> controller=Robolectric.buildActivity(RecordingHost.class).setup().visible()){
+     RecordingHost host=controller.get();AlertDialog assistant=open(host);EditText input=root(assistant).findViewWithTag("assistant_input");
+     float density=host.getResources().getDisplayMetrics().density;int width=Math.round(252*density),height=Math.round(56*density);
+     input.measure(View.MeasureSpec.makeMeasureSpec(width,View.MeasureSpec.EXACTLY),View.MeasureSpec.makeMeasureSpec(height,View.MeasureSpec.EXACTLY));input.layout(0,0,width,height);
+     int available=width-input.getCompoundPaddingLeft()-input.getCompoundPaddingRight();
+     assertTrue("Full hint must fit the 320dp/1.3-font dialog's narrow field",input.getPaint().measureText(input.getHint().toString())<=available);
+     assertTrue(input.getPaint().getFontSpacing()<=height-input.getCompoundPaddingTop()-input.getCompoundPaddingBottom());
+     assertEquals(language.equals("en")?"Name or command":"שם או פקודה",input.getHint().toString());
+     input.setText("call 0501234567");android.view.accessibility.AccessibilityNodeInfo node=input.createAccessibilityNodeInfo();
+     try{
+      assertEquals(language.equals("en")?"For example: find contact Dana":"לדוגמה: חפש איש קשר דוד",node.getHintText().toString());
+      assertEquals("call 0501234567",node.getText().toString());assertTrue(node.isEditable());
+     }finally{node.recycle();}
+     assertFalse(input.isSaveEnabled());assertTrue((input.getImeOptions()&android.view.inputmethod.EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING)!=0);
+     assertTrue(host.calls.isEmpty());assistant.dismiss();Shadows.shadowOf(Looper.getMainLooper()).idle();assertEquals("",input.getText().toString());
+    }
+   }
+  }finally{RuntimeEnvironment.setFontScale(previous);}
  }
  @Test public void toolbarOpensLocalAssistantAndDeniedReadDoesNotExposeData(){
   try(ActivityController<MainActivity> controller=Robolectric.buildActivity(MainActivity.class).setup().visible()){

@@ -48,7 +48,9 @@ def fixture(method,phase,images):
         fixture_contacts_deleted=0,fixture_call_rows_deleted=0,confirmed_call_rows_deleted=0,
         pointers=[dict(bounds='[24,80][456,152]',x=240,y=116,native_pointer=True,full_native_ax_geometry=True) for _ in range(3)],
         palette=dict(rtl=not light,dark=not light,amoled=amoled,background_argb=unsigned-(1<<32),input_state_saving_disabled=True,
-            ime_personalized_learning_request_disabled=True,external_keyboard_retention='NOT_TESTED'))
+            ime_personalized_learning_request_disabled=True,external_keyboard_retention='NOT_TESTED',
+            input_hint_text='Name or command' if light else 'שם או פקודה',input_hint_width_px=180,input_content_width_px=342,
+            input_accessible_hint_text='For example: find contact Dana' if light else 'לדוגמה: חפש איש קשר דוד'))
     names={gate.RUNTIME_FRAME} if phase=='runtime-denied' else gate.METHODS[method]
     value['captures']={name:dict(sha256=hashlib.sha256(images[name].read_bytes()).hexdigest(),width=480,height=854,method='UiAutomation.takeScreenshot') for name in names}
     if phase=='runtime-denied':value.update(read_contacts_granted=False,read_call_log_granted=False,no_sensitive_results=True,no_unconfirmed_call=True,live_same_process_runtime_revoke='NOT_TESTED_PROCESS_MAY_BE_KILLED')
@@ -56,6 +58,9 @@ def fixture(method,phase,images):
     elif method=='testAssistantLocalHistoryBusinessAndUnsupportedCommands':value.update(fixture_call_rows=2,fixture_call_rows_deleted=2,missed_filter_exact=True,callback_latest_incoming_or_missed=True,unsupported_honest=True,unicode_numeric_dial_refused=True,rtl=True,dark=True,no_unconfirmed_call=True,business_license='ODbL-1.0',business_source_url='https://example.invalid/source',business_source_date='2026-11-03')
     elif method==gate.RUNTIME_METHOD:value.update(runtime_read_contacts_flag_remained_granted=True,appops_denial_checked=True,cached_selection_refused=True,pending_confirmation_refused=True,call_log_effective_denial_refused=True,no_unconfirmed_call=True,rtl=True,amoled=True,fixture_contacts_deleted=1,live_same_process_runtime_revoke='NOT_TESTED_PROCESS_MAY_BE_KILLED')
     else:value.update(no_call_before_confirmation=True,same_call_ended_by_native_button=True,exactly_one_confirmed_call=True,confirmed_call_rows_deleted=1,rtl=True,amoled=True,number='0500099951',telecom_handle='0500099951',token='synthetic-schema-only-token',actual_outgoing_rows=[dict(id=42,number='0500099951',type=2)])
+    if method=='testAssistantLocalHistoryBusinessAndUnsupportedCommands' and phase=='main':
+        value['unsupported_response_visibility']=dict(bounds='[60,240][420,480]',full_native_ax_geometry=True,text_layout_complete=True,
+            text='לא זוהתה פקודה נתמכת. נסה חיפוש איש קשר, עסק או שיחות אחרונות.')
     return value
 
 
@@ -98,10 +103,24 @@ class AssistantNativeContracts(unittest.TestCase):
         for key,bad in [('bounds','[0,0][71,71]'),('bounds','[0,760][100,840]'),('x',0),('y',False),('native_pointer',False),('full_native_ax_geometry',False)]:
             value=copy.deepcopy(base);value['pointers'][0][key]=bad
             with self.subTest(pointer=key),self.assertRaises(AssertionError):gate.proof(value,method,'main',self.images,modern)
-        for key,bad in [('rtl',True),('dark',True),('amoled',True),('background_argb',-1),('input_state_saving_disabled',False),('ime_personalized_learning_request_disabled',False),('external_keyboard_retention','VERIFIED')]:
+        for key,bad in [('rtl',True),('dark',True),('amoled',True),('background_argb',-1),('input_state_saving_disabled',False),('ime_personalized_learning_request_disabled',False),('external_keyboard_retention','VERIFIED'),
+                        ('input_hint_text','For example: find contact Dana'),('input_accessible_hint_text','Name'),
+                        ('input_hint_width_px',343),('input_hint_width_px',True),('input_hint_width_px',0),
+                        ('input_content_width_px',False),('input_content_width_px',481),('input_content_width_px',179)]:
             value=copy.deepcopy(base);value['palette'][key]=bad
             with self.subTest(palette=key),self.assertRaises(AssertionError):gate.proof(value,method,'main',self.images,modern)
         value=copy.deepcopy(base);value['captures'][next(iter(value['captures']))]['sha256']='0'*64
+        with self.assertRaises(AssertionError):gate.proof(value,method,'main',self.images,modern)
+    def test_unsupported_capture_requires_complete_response_in_actual_native_bounds(self):
+        method='testAssistantLocalHistoryBusinessAndUnsupportedCommands';base=fixture(method,'main',self.images)
+        for key,bad in [('bounds','[60,700][420,850]'),('bounds','[0,0][0,0]'),('full_native_ax_geometry',False),
+                        ('text_layout_complete',False),('text','Unsupported'),('text','')]:
+            value=copy.deepcopy(base);value['unsupported_response_visibility'][key]=bad
+            with self.subTest(key=key),self.assertRaises(AssertionError):gate.proof(value,method,'main',self.images,modern)
+        for missing in ('input_hint_text','input_accessible_hint_text','input_hint_width_px','input_content_width_px'):
+            value=copy.deepcopy(base);del value['palette'][missing]
+            with self.subTest(missing=missing),self.assertRaises(AssertionError):gate.proof(value,method,'main',self.images,modern)
+        value=copy.deepcopy(base);del value['unsupported_response_visibility']
         with self.assertRaises(AssertionError):gate.proof(value,method,'main',self.images,modern)
     def test_confirmation_provider_scope_and_permission_phases_are_not_interchangeable(self):
         cases=[(method,'main') for method in gate.METHODS]+[(gate.RUNTIME_METHOD,'runtime-denied')]

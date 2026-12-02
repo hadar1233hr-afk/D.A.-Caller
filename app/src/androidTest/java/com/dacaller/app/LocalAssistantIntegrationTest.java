@@ -311,7 +311,16 @@ public final class LocalAssistantIntegrationTest extends InstrumentationTestCase
   ui(()->{try{boolean amoled=prefs.getBoolean("amoled",false),dark=prefs.getBoolean("dark",false)||amoled,rtl="he".equals(prefs.getString("language","he"));int color=((ColorDrawable)body.getBackground()).getColor();
    assertEquals(rtl?View.LAYOUT_DIRECTION_RTL:View.LAYOUT_DIRECTION_LTR,body.getLayoutDirection());assertEquals(NexPalette.background(dark,amoled),color);
    assertFalse(input.isSaveEnabled());assertTrue((input.getImeOptions()&android.view.inputmethod.EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING)!=0);
+   int hintWidth=(int)Math.ceil(input.getPaint().measureText(input.getHint().toString()));
+   int contentWidth=input.getWidth()-input.getCompoundPaddingLeft()-input.getCompoundPaddingRight();
+   assertTrue("Full input hint must fit the actual native field",hintWidth>0&&hintWidth<=contentWidth);
+   String accessibleHint=rtl?"לדוגמה: חפש איש קשר דוד":"For example: find contact Dana";
+   AccessibilityNodeInfo node=input.createAccessibilityNodeInfo();try{
+    assertEquals(accessibleHint,String.valueOf(node.getHintText()));
+    if(input.length()>0)assertEquals(input.getText().toString(),String.valueOf(node.getText()));
+   }finally{node.recycle();}
    value.set(new JSONObject().put("rtl",rtl).put("dark",dark).put("amoled",amoled).put("background_argb",color).put("input_state_saving_disabled",true)
+    .put("input_hint_text",input.getHint().toString()).put("input_hint_width_px",hintWidth).put("input_content_width_px",contentWidth).put("input_accessible_hint_text",accessibleHint)
     .put("ime_personalized_learning_request_disabled",true).put("external_keyboard_retention","NOT_TESTED"));
   }catch(Exception error){throw new RuntimeException(error);}});return value.get();
  }
@@ -334,12 +343,22 @@ public final class LocalAssistantIntegrationTest extends InstrumentationTestCase
   rows=query("חזור למתקשר האחרון");assertTrue(hasText(rows,FIRST));assertFalse(hasText(rows,SECOND));assertEquals(1,tagged("assistant_select_call").size());noCall();
   BusinessDirectory.Page businesses=BusinessDirectory.search(target,"1599",0);assertEquals(BusinessDirectory.Status.AVAILABLE,businesses.status);assertFalse(businesses.entries.isEmpty());
   rows=query("find business 1599");assertTrue(hasText(rows,businesses.entries.get(0).name));assertTrue(hasText(rows,businesses.manifest.sourceUrl));assertTrue(hasText(rows,businesses.manifest.license));noCall();reveal(tagged("assistant_result_row").get(0));capture("assistant-business-dark-he.png");
-  rows=query("send a message automatically");assertTrue(tagged("assistant_select_call").isEmpty());assertTrue(hasText(rows,"לא זוהתה")||hasText(rows,"Unsupported"));noCall();capture("assistant-unsupported-dark-he.png");
+  rows=query("send a message automatically");assertTrue(tagged("assistant_select_call").isEmpty());assertTrue(hasText(rows,"לא זוהתה")||hasText(rows,"Unsupported"));noCall();
+  assertEquals(1,rows.getChildCount());TextView unsupported=(TextView)rows.getChildAt(0);reveal(unsupported);Rect unsupportedBounds=geometry(unsupported);
+  ui(()->{android.text.Layout layout=unsupported.getLayout();assertNotNull(layout);assertTrue(layout.getLineCount()>0);
+   assertEquals(unsupported.length(),layout.getLineEnd(layout.getLineCount()-1));
+   assertTrue(layout.getHeight()<=unsupported.getHeight()-unsupported.getCompoundPaddingTop()-unsupported.getCompoundPaddingBottom());
+   // Visible text excludes trailing wrap whitespace, which may extend past
+   // the column without clipping any glyph. Keep full text/end/height checks.
+   for(int line=0;line<layout.getLineCount();line++){assertEquals(0,layout.getEllipsisCount(line));assertTrue(layout.getLineMax(line)<=unsupported.getWidth()-unsupported.getCompoundPaddingLeft()-unsupported.getCompoundPaddingRight());}
+  });
+  JSONObject unsupportedVisibility=new JSONObject().put("bounds",unsupportedBounds.toShortString()).put("full_native_ax_geometry",true).put("text_layout_complete",true).put("text",unsupported.getText().toString());
+  capture("assistant-unsupported-dark-he.png");
   rows=query("call ０５０１２３４５６７");assertTrue(tagged("assistant_select_call").isEmpty());assertTrue(hasText(rows,"לא זוהתה")||hasText(rows,"Unsupported"));noCall();
   assertEquals(View.LAYOUT_DIRECTION_RTL,requireTag("assistant_dialog_body").getLayoutDirection());
   result=base("Real call-log fixtures and packaged licensed directory; no cloud/model inference").put("palette",palette()).put("fixture_call_rows",2).put("missed_filter_exact",true).put("callback_latest_incoming_or_missed",true)
    .put("business_source_url",businesses.manifest.sourceUrl).put("business_license",businesses.manifest.license).put("business_source_date",businesses.manifest.updatedAt)
-   .put("unsupported_honest",true).put("unicode_numeric_dial_refused",true).put("rtl",true).put("dark",true).put("no_unconfirmed_call",true);
+   .put("unsupported_honest",true).put("unsupported_response_visibility",unsupportedVisibility).put("unicode_numeric_dial_refused",true).put("rtl",true).put("dark",true).put("no_unconfirmed_call",true);
  }
  public void testAssistantEffectivePermissionRevocationAndRuntimeDeniedPhase()throws Exception{
   assertScopedModeFixtures();

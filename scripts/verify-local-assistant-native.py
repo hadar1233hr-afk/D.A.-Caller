@@ -286,6 +286,12 @@ def proof(value, method, phase, images, modern):
     expected_palette = (False,False,False) if phase=="runtime-denied" or method=="testAssistantProductionSearchDisambiguationAndCancel" else (True,True,method!="testAssistantLocalHistoryBusinessAndUnsupportedCommands")
     require((palette["rtl"],palette["dark"],palette["amoled"]) == expected_palette, "Assistant theme/RTL matrix missing")
     flags(palette, ("input_state_saving_disabled", "ime_personalized_learning_request_disabled"))
+    require(palette.get('input_hint_text') == ('שם או פקודה' if palette['rtl'] else 'Name or command')
+            and palette.get('input_accessible_hint_text') == ('לדוגמה: חפש איש קשר דוד' if palette['rtl'] else 'For example: find contact Dana'),
+            'Short visible input hint and complete accessible example required')
+    require(integer(palette.get('input_hint_width_px')) and integer(palette.get('input_content_width_px'))
+            and 0 < palette['input_hint_width_px'] <= palette['input_content_width_px'] <= 480,
+            'Full hint must fit the measured native input content width')
     require(palette.get("external_keyboard_retention") == "NOT_TESTED", "Do not claim external keyboard behavior")
     expected_color=0xff000000 if palette["amoled"] else 0xff241a17 if palette["dark"] else 0xfff6f0e8
     require(integer(palette.get("background_argb")) and palette["background_argb"] & 0xffffffff == expected_color, "Assistant actual NEX/AMOLED background differs")
@@ -309,6 +315,11 @@ def proof(value, method, phase, images, modern):
     elif method == "testAssistantLocalHistoryBusinessAndUnsupportedCommands":
         require(integer(value.get("fixture_call_rows")) and value["fixture_call_rows"] == value["fixture_call_rows_deleted"] == 2, "Actual history fixtures/cleanup missing")
         flags(value, ("missed_filter_exact", "callback_latest_incoming_or_missed", "unsupported_honest", "unicode_numeric_dial_refused", "rtl", "dark", "no_unconfirmed_call"))
+        response = value.get('unsupported_response_visibility', {})
+        require(type(response) is dict, 'Actual unsupported response visibility proof missing')
+        flags(response, ('full_native_ax_geometry','text_layout_complete'))
+        rectangle(response.get('bounds'))
+        require(response.get('text') == 'לא זוהתה פקודה נתמכת. נסה חיפוש איש קשר, עסק או שיחות אחרונות.', 'Full honest unsupported response required in the native viewport')
         require(value.get("business_license") == "ODbL-1.0" and str(value.get("business_source_url", "")).startswith("https://")
                 and value.get("business_source_date") == "2026-11-03", "Actual licensed offline source/date required")
     elif method == RUNTIME_METHOD:
