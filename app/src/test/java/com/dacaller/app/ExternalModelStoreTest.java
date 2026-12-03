@@ -51,7 +51,7 @@ public class ExternalModelStoreTest {
  }
  private ExternalModelStore.Result put(ExternalModelStore.Spec spec)throws Exception {return put(store,spec,new ExternalModelStore.Transfer());}
  private ExternalModelStore.Result put(ExternalModelStore into,ExternalModelStore.Spec spec,ExternalModelStore.Transfer transfer)throws Exception {
-  return into.importModel(spec,ExternalModelStore.LicenseReceipt.confirmed(spec),a->new ByteArrayInputStream(data.get(a.id)),transfer);
+  return into.importModel(spec,into.selectedGeneration(spec.slot),ExternalModelStore.LicenseReceipt.confirmed(spec),a->new ByteArrayInputStream(data.get(a.id)),transfer);
  }
  private void failure(ExternalModelStore.Code code,Action action)throws Exception {
   try{action.run();fail("Expected "+code);}catch(ExternalModelStore.Failure actual){assertEquals(code,actual.code);}
@@ -85,8 +85,8 @@ public class ExternalModelStoreTest {
  }
  @Test public void license_receipt_is_bound_to_exact_reviewed_spec_before_opening_any_source()throws Exception {
   ExternalModelStore.Spec a=spec(ExternalModelStore.Slot.AI,"a","weights"),b=spec(ExternalModelStore.Slot.AI,"b","weights");AtomicInteger opened=new AtomicInteger();
-  failure(ExternalModelStore.Code.LICENSE,()->store.importModel(b,ExternalModelStore.LicenseReceipt.confirmed(a),x->{opened.incrementAndGet();return null;},new ExternalModelStore.Transfer()));
-  failure(ExternalModelStore.Code.LICENSE,()->store.importModel(b,null,x->{opened.incrementAndGet();return null;},new ExternalModelStore.Transfer()));assertEquals(0,opened.get());
+  failure(ExternalModelStore.Code.LICENSE,()->store.importModel(b,store.selectedGeneration(b.slot),ExternalModelStore.LicenseReceipt.confirmed(a),x->{opened.incrementAndGet();return null;},new ExternalModelStore.Transfer()));
+  failure(ExternalModelStore.Code.LICENSE,()->store.importModel(b,store.selectedGeneration(b.slot),null,x->{opened.incrementAndGet();return null;},new ExternalModelStore.Transfer()));assertEquals(0,opened.get());
  }
  @Test public void spec_has_bounded_immutable_unique_artifacts_and_https_license_source()throws Exception {
   ExternalModelStore.Spec valid=spec(ExternalModelStore.Slot.AI,"good","weights");ExternalModelStore.Artifact artifact=valid.artifacts.get(0);
@@ -103,7 +103,7 @@ public class ExternalModelStoreTest {
   ExternalModelStore.Spec next=spec(ExternalModelStore.Slot.AI,"next","weights");byte[] bytes=data.get("weights");
   for(int delta:new int[]{-1,1,-bytes.length,0}){
    byte[] changed=Arrays.copyOf(bytes,bytes.length+delta);if(delta==0)changed[changed.length-1]^=1;
-   failure(delta==0?ExternalModelStore.Code.HASH:ExternalModelStore.Code.SIZE,()->store.importModel(next,ExternalModelStore.LicenseReceipt.confirmed(next),a->new ByteArrayInputStream(changed),new ExternalModelStore.Transfer()));unchanged(old,before);
+   failure(delta==0?ExternalModelStore.Code.HASH:ExternalModelStore.Code.SIZE,()->store.importModel(next,store.selectedGeneration(next.slot),ExternalModelStore.LicenseReceipt.confirmed(next),a->new ByteArrayInputStream(changed),new ExternalModelStore.Transfer()));unchanged(old,before);
   }
  }
  @Test public void every_artifact_is_validated_before_selection_and_failed_bundle_keeps_prior()throws Exception {
@@ -121,7 +121,7 @@ public class ExternalModelStoreTest {
  @Test public void insufficient_initial_space_never_opens_source()throws Exception {
   ExternalModelStore.Spec next=spec(ExternalModelStore.Slot.AI,"next","weights");AtomicInteger opened=new AtomicInteger();
   ExternalModelStore full=new ExternalModelStore(root,validator,f->ExternalModelStore.RESERVE_BYTES,atomic);
-  failure(ExternalModelStore.Code.DISK,()->full.importModel(next,ExternalModelStore.LicenseReceipt.confirmed(next),a->{opened.incrementAndGet();return null;},new ExternalModelStore.Transfer()));assertEquals(0,opened.get());assertNull(store.selected(next.slot));
+  failure(ExternalModelStore.Code.DISK,()->full.importModel(next,full.selectedGeneration(next.slot),ExternalModelStore.LicenseReceipt.confirmed(next),a->{opened.incrementAndGet();return null;},new ExternalModelStore.Transfer()));assertEquals(0,opened.get());assertNull(store.selected(next.slot));
  }
  @Test public void space_exhaustion_during_stream_preserves_prior_selection()throws Exception {
   ExternalModelStore.Stored old=put(spec(ExternalModelStore.Slot.AI,"old","weights")).stored;Map<String,byte[]> before=captured(old);
@@ -145,7 +145,7 @@ public class ExternalModelStoreTest {
    public void close(){closed.countDown();}
   };
   try{
-   Future<?> result=worker.submit(()->{try{store.importModel(next,ExternalModelStore.LicenseReceipt.confirmed(next),a->blocked,transfer);throw new AssertionError("Cancelled import published");}catch(ExternalModelStore.Failure e){assertEquals(ExternalModelStore.Code.CANCELLED,e.code);}catch(IOException e){throw new AssertionError(e);}});
+   Future<?> result=worker.submit(()->{try{store.importModel(next,store.selectedGeneration(next.slot),ExternalModelStore.LicenseReceipt.confirmed(next),a->blocked,transfer);throw new AssertionError("Cancelled import published");}catch(ExternalModelStore.Failure e){assertEquals(ExternalModelStore.Code.CANCELLED,e.code);}catch(IOException e){throw new AssertionError(e);}});
    assertTrue(entered.await(5,TimeUnit.SECONDS));assertTrue(transfer.cancel());result.get(5,TimeUnit.SECONDS);unchanged(old,before);
   }finally{closed.countDown();worker.shutdownNow();}
  }
@@ -215,6 +215,33 @@ public class ExternalModelStoreTest {
   assertNotEquals(old.generation,replacement.generation);failure(ExternalModelStore.Code.STALE,()->store.delete(next.slot,old.generation));assertEquals(replacement.generation,store.selected(next.slot).generation);
   failure(ExternalModelStore.Code.STALE,()->store.delete(next.slot,null));
  }
+ @Test public void empty_import_confirmation_cannot_overwrite_a_later_selection()throws Exception {
+  ExternalModelStore.Spec next=spec(ExternalModelStore.Slot.AI,"next","weights");
+  String displayedEmpty=store.selectedGeneration(next.slot);assertNull(displayedEmpty);
+  ExternalModelStore other=new ExternalModelStore(root,validator);
+  ExternalModelStore.Stored intervening=put(other,next,new ExternalModelStore.Transfer()).stored;Map<String,byte[]> original=captured(intervening);AtomicInteger opened=new AtomicInteger();
+  failure(ExternalModelStore.Code.STALE,()->store.importModel(next,displayedEmpty,ExternalModelStore.LicenseReceipt.confirmed(next),a->{opened.incrementAndGet();return null;},new ExternalModelStore.Transfer()));
+  assertEquals(0,opened.get());unchanged(intervening,original);
+ }
+ @Test public void import_confirmation_is_stale_even_after_an_identical_replacement()throws Exception {
+  ExternalModelStore.Spec model=spec(ExternalModelStore.Slot.AI,"model","weights");ExternalModelStore.Stored displayed=put(model).stored;
+  ExternalModelStore.Stored intervening=put(new ExternalModelStore(root,validator),model,new ExternalModelStore.Transfer()).stored;
+  assertNotEquals(displayed.generation,intervening.generation);Map<String,byte[]> original=captured(intervening);AtomicInteger opened=new AtomicInteger();
+  ExternalModelStore.Spec next=spec(ExternalModelStore.Slot.AI,"next","weights");
+  failure(ExternalModelStore.Code.STALE,()->store.importModel(next,displayed.generation,ExternalModelStore.LicenseReceipt.confirmed(next),a->{opened.incrementAndGet();return null;},new ExternalModelStore.Transfer()));
+  assertEquals(0,opened.get());unchanged(intervening,original);
+  ExternalModelStore.Result confirmed=store.importModel(next,intervening.generation,ExternalModelStore.LicenseReceipt.confirmed(next),a->new ByteArrayInputStream(data.get(a.id)),new ExternalModelStore.Transfer());
+  assertEquals(next.fingerprint,confirmed.stored.spec.fingerprint);assertFalse(intervening.files.get("weights").exists());
+ }
+ @Test public void deleted_or_invalid_expected_selection_never_opens_an_import_source()throws Exception {
+  ExternalModelStore.Stored otherSlot=put(spec(ExternalModelStore.Slot.STT,"speech","tokens")).stored;Map<String,byte[]> otherBytes=captured(otherSlot);
+  ExternalModelStore.Spec model=spec(ExternalModelStore.Slot.AI,"model","weights");ExternalModelStore.Stored displayed=put(model).stored;
+  new ExternalModelStore(root,validator).delete(model.slot,displayed.generation);AtomicInteger opened=new AtomicInteger();
+  ExternalModelStore.Source source=a->{opened.incrementAndGet();return null;};
+  failure(ExternalModelStore.Code.STALE,()->store.importModel(model,displayed.generation,ExternalModelStore.LicenseReceipt.confirmed(model),source,new ExternalModelStore.Transfer()));
+  try{store.importModel(model,"../other",ExternalModelStore.LicenseReceipt.confirmed(model),source,new ExternalModelStore.Transfer());fail();}catch(IllegalArgumentException expected){}
+  assertEquals(0,opened.get());assertNull(store.selected(model.slot));unchanged(otherSlot,otherBytes);
+ }
  @Test public void scoped_delete_tombstone_survives_reopen_without_touching_other_slot()throws Exception {
   ExternalModelStore.Stored ai=put(spec(ExternalModelStore.Slot.AI,"ai","weights")).stored;ExternalModelStore.Stored speech=put(spec(ExternalModelStore.Slot.STT,"speech","tokens")).stored;Map<String,byte[]> speechBytes=captured(speech);
   ExternalModelStore.Result deleted=store.delete(ExternalModelStore.Slot.AI,ai.generation);assertNull(deleted.stored);assertFalse(deleted.cleanupPending);assertNull(new ExternalModelStore(root,validator).selected(ExternalModelStore.Slot.AI));unchanged(speech,speechBytes);
@@ -234,7 +261,7 @@ public class ExternalModelStoreTest {
  }
  @Test public void separate_instances_cannot_overlap_an_import_transaction()throws Exception {
   ExternalModelStore.Spec next=spec(ExternalModelStore.Slot.AI,"next","weights");ExternalModelStore second=new ExternalModelStore(root,validator);AtomicBoolean busy=new AtomicBoolean();
-  store.importModel(next,ExternalModelStore.LicenseReceipt.confirmed(next),a->{try{second.selected(next.slot);fail();}catch(ExternalModelStore.Failure expected){assertEquals(ExternalModelStore.Code.BUSY,expected.code);busy.set(true);}return new ByteArrayInputStream(data.get(a.id));},new ExternalModelStore.Transfer());
+  store.importModel(next,store.selectedGeneration(next.slot),ExternalModelStore.LicenseReceipt.confirmed(next),a->{try{second.selected(next.slot);fail();}catch(ExternalModelStore.Failure expected){assertEquals(ExternalModelStore.Code.BUSY,expected.code);busy.set(true);}return new ByteArrayInputStream(data.get(a.id));},new ExternalModelStore.Transfer());
   assertTrue(busy.get());assertEquals(next.fingerprint,second.selected(next.slot).spec.fingerprint);
  }
  @Test public void recovery_removes_only_strictly_owned_staging_and_preserves_unknown_entries()throws Exception {

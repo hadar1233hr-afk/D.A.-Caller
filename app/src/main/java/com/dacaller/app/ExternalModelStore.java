@@ -149,12 +149,18 @@ final class ExternalModelStore {
  String selectedGeneration(Slot slot)throws IOException {
   try(Guard ignored=new Guard()){return pointerGeneration(slot);}
  }
- Result importModel(Spec spec,LicenseReceipt receipt,Source source,Transfer transfer)throws IOException {
+ /** Bind confirmation to the exact displayed selection. Null explicitly means
+  * the slot was empty; it must never authorize replacing a newly stored model.
+  * Check under the transaction lock before opening any external source. */
+ Result importModel(Spec spec,String expectedGeneration,LicenseReceipt receipt,Source source,Transfer transfer)throws IOException {
   if(spec==null||source==null||transfer==null)throw new IllegalArgumentException("Import dependencies required");
+  if(expectedGeneration!=null&&!expectedGeneration.matches(GENERATION))throw new IllegalArgumentException("Invalid expected selection");
   if(receipt==null||!spec.fingerprint.equals(receipt.fingerprint))throw new Failure(Code.LICENSE);
   try(Guard ignored=new Guard()){
    transfer.begin();
-   String prior=pointerGeneration(spec.slot);Path slot=slot(spec.slot);String nonce=nonce();Path stage=slot.resolve("stage-"+nonce);
+   String prior=pointerGeneration(spec.slot);
+   if(!java.util.Objects.equals(prior,expectedGeneration))throw new Failure(Code.STALE);
+   Path slot=slot(spec.slot);String nonce=nonce();Path stage=slot.resolve("stage-"+nonce);
    String generation="g-"+spec.fingerprint+"-"+nonce;Path published=slot.resolve(generation);
    Path pointer=slot.resolve("pointer-"+nonce);boolean promoted=false,committed=false;Throwable pending=null;
    try{

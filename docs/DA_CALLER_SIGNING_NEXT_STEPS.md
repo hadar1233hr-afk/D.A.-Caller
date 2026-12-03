@@ -1,5 +1,11 @@
 # Remaining signing work after 0.12.0 — 2026-11-12
 
+## Fresh tested0.15 baseline — 3 December2026 UTC
+
+CI47020354420 on db4b543 is SUCCESS. The actual native-tested0.15/code24 APK is1386325bytes/SHA256aba0e12c699fc08e0788afd44c6d89fcceced36cd0efd3771e2f6bb500e99922, approved permanent RSA3072 c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe. Root independently verified the actual downloaded APK and pulled installed bytes. The same-key0.15.0-upgrade.test.1/code25 actually installed with adb install-r and preserved exact owned contacts/Data IDs, six typed settings, archive/unrelated-row hash, private sentinel/journal and UID; raw cleanup/restoration passed. This supersedes old pending-execution notices below for this exact baseline/candidate, not for future versions, old0.14 or real model-file retention.
+
+All3 secrets are accepted; never request re-upload or create a second key without a new demonstrated failure. Independent private owner backup is still unconfirmed. Full282image review completed with6stocknotification-shade navigation-contrast caveats and0app-contentfailures; full visual/OS-chrome approval remains false. Native-tested artifact15679896834 may be supplied only as a test candidate under the owner's explicit request, not an official release. All historical guards/pins/publication policies remain closed/unchanged. See [actual evidence](evidence/da-intelligence-0.15.0/dec03-tested-permanent-baseline/README.md). Later source changes require their own fresh CI; don't attach this proof to different bytes.
+
 ## Actual same-key baseline proof — 3 December2026 UTC
 
 CI46963819643 on94d8673 succeeded after one bounded retry following Maven429 cooldown. It built and actually exercised the permanent-signed0.15/code24 APK, then built0.15.0-upgrade.test.1/code25 with the same existing key and performed real adb install-r on the disposable API33 emulator. Raw seed/verify/install/cleanup reports prove preservation of owned ContactsProvider raw/Data IDs and values, six typed settings, archive/unrelated-row hash, private sentinel/ownership journal and UID; cleanup and unchanged baseline bytes passed. This is concrete baseline-to-test-candidate proof, not a claim that future0.16 or old0.14 was tested.

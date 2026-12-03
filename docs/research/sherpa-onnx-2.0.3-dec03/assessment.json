@@ -1,0 +1,101 @@
+{
+  "assessed_at_utc": "2026-12-03",
+  "scope": "Independent published AAR bytes/ZIP contents/compiled API/ELF metadata inspected; no app integration/load/inference/model download",
+  "upstream": "https://github.com/k2-fsa/sherpa-onnx",
+  "tag": "v2.0.3",
+  "source_commit_reference": "38016c6e0622e90bf417c35e8b47e0eb805af417",
+  "published_aar_sha256": "4c766e2e74c9d33d595338c21fe3b305c73ba45d47e96a235675c33142a2ec50",
+  "actual_aar_sha256": "4c766e2e74c9d33d595338c21fe3b305c73ba45d47e96a235675c33142a2ec50",
+  "actual_aar_bytes": 52411426,
+  "zip_crc_verified": true,
+  "manifest_min_sdk": 21,
+  "manifest_permissions": [],
+  "license_or_notice_files_in_aar": [],
+  "standalone_model_weight_entries_in_aar": [],
+  "abis_with_four_native_libraries_each": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+  ],
+  "independently_inspected_elf_abis": [
+    "arm64-v8a",
+    "x86_64"
+  ],
+  "all_inspected_elf_load_alignments_at_least_16k": true,
+  "16k_android_device_load_verified": false,
+  "compiled_java_api_external_assetmanager_constructor": true,
+  "compiled_java_api_has_cancel_method": false,
+  "kotlin_stdlib_dependency_required_by_compiled_api": true,
+  "license_closure": "PENDING: AAR ships no license/notice files; sherpa source is Apache-2.0, bundled ORT source reference is v1.28.2/MIT, exact transitive notices and redistribution obligations still to collect and verify before app packaging",
+  "actual_model_format_parser_verified": false,
+  "actual_engine_load_verified": false,
+  "actual_hebrew_inference_verified": false,
+  "8gb_device_measurement_verified": false,
+  "app_dependencies_or_permissions_changed": false,
+  "app_weights_bundled": false,
+  "model_source_ELCH_identity_license_verified": false,
+  "evidence_files": [
+    {
+      "name": "aar-inventory.json",
+      "bytes": 3739,
+      "sha256": "ee3c49ef62e13c252af0ed521c0cd55ca1150548ace7fc947c7a438c03c596dd"
+    },
+    {
+      "name": "classes-inventory.json",
+      "bytes": 7686,
+      "sha256": "b203589be02fcb46f912379cd2239fb440d0e4ec68cfb2fa111d87654084fb2f"
+    },
+    {
+      "name": "elf-audit.json",
+      "bytes": 4887,
+      "sha256": "bbbced969b6852d690628f9bda70119288191d2a4d507b8d4e16055ae7dda952"
+    },
+    {
+      "name": "javap-api.txt",
+      "bytes": 7998,
+      "sha256": "59e63708bb263640ed77c59b7b9e20afa5a22d7c5ea7983885fc9b07458db034"
+    },
+    {
+      "name": "upstream-Apache-2.0.txt",
+      "bytes": 11359,
+      "sha256": "8c6db340475136df3c1201d458fa5755698eace76e510471ecc9d857d6083dac"
+    },
+    {
+      "name": "upstream-CMakeLists.txt",
+      "bytes": 24006,
+      "sha256": "564ba7f42b5793194ba6eb01592506cd8a7d1925da5a08e0eedd451c39dec458"
+    },
+    {
+      "name": "upstream-build.gradle.kts",
+      "bytes": 1063,
+      "sha256": "5a13bb80e9f573d1e7982341e98620de6221606377807133074be8780dc2e896"
+    },
+    {
+      "name": "upstream-csrc-CMakeLists.txt",
+      "bytes": 29462,
+      "sha256": "80f46b9647bf7bdde8e108b1fe083907f95e34c1302d4ad4a2aa4155e2d46b25"
+    },
+    {
+      "name": "upstream-onnxruntime-android-aarch64.cmake",
+      "bytes": 2455,
+      "sha256": "bc5253ec7e66bf7337ea3eba20ea14efc960f15fe8b55708c5791ddaf73eea00"
+    }
+  ],
+  "runtime_boundary_prerequisites": [
+    "Treat System.loadLibrary/linkage/init failures as engine unavailable; no inference-ready claim from hashes or files",
+    "Serialize recognizer/stream creation/decode/reset/result/free; compiled wrappers expose raw ptr and no closed/synchronized guard",
+    "Cancellation stops microphone, invalidates result generation and waits for native worker completion; thread interrupt is not native cancellation",
+    "Release stream before recognizer only when worker has completed; no call/release races",
+    "Java exceptions cannot contain native SIGSEGV/abort; actual crash containment requires separately tested process boundary",
+    "License/third-party notice closure and exact format/tokens/model identity verification still required before packaging/loading"
+  ],
+  "model_center_ui_prerequisites": [
+    "No production synthetic test entries or arbitrary caller-created trusted Spec/LicenseReceipt",
+    "Current catalog disabled: tokens.txt SHA and exact preferred ELCH identity/license unverified",
+    "Future inspection must be labelled inspection only, bounded size/hash/header and no retention/activation; valid header alone is not a real model format validator",
+    "Stored/missing/corrupt per-slot state and exact generation-bound deletion are viable; import/replace remains unavailable until complete authenticated compatible catalog/real validator",
+    "At engine inspection db4 lacked import expected-generation binding. The subsequent reviewed29-case follow-up now binds it under Guard before Source.open; future UI must pass the generation displayed at confirmation, including expected-empty."
+  ],
+  "tts_dependency_observation": "Pinned v2.0.3 source defaults TTS enabled; actual AAR has OfflineTts APIs. Reviewed v2 source link closure has no eSpeak/Piper dependency, and reviewer found actual arm64 JNI strings saying eSpeak-ng no longer used/external phonemizer. This is not a full official binary SBOM or blanket license closure."
+}
