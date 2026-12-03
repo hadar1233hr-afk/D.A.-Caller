@@ -4,5 +4,7 @@
   <!-- Isolated document fixture installed only with the Android test APK. -->
   <provider android:name="com.dacaller.app.BackupDocumentProvider"
     android:authorities="com.dacaller.app.instrumentation.backupfixture" android:exported="true"/>
+  <provider android:name="com.dacaller.app.ModelInspectionDocumentProvider"
+    android:authorities="com.dacaller.app.instrumentation.modelfixture" android:exported="true"/>
  </application>
 </manifest>

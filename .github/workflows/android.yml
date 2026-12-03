@@ -27,6 +27,7 @@ on:
       - 'scripts/verify-callback-business-matrix.py'
       - 'scripts/verify-modern-features-native.py'
       - 'scripts/verify-local-assistant-native.py'
+      - 'scripts/verify-model-center-native.py'
       - 'scripts/verify-upgrade-baseline-015.py'
       - 'scripts/verify-native-retained-install.py'
       - 'docs/evidence/callback-business-2026-11-04/**'
@@ -64,6 +65,7 @@ on:
       - 'scripts/verify-callback-business-matrix.py'
       - 'scripts/verify-modern-features-native.py'
       - 'scripts/verify-local-assistant-native.py'
+      - 'scripts/verify-model-center-native.py'
       - 'scripts/verify-upgrade-baseline-015.py'
       - 'scripts/verify-native-retained-install.py'
       - 'docs/evidence/callback-business-2026-11-04/**'
@@ -256,6 +258,8 @@ jobs:
                       assert b'Lcom/dabusinessbook/' not in dex and b'Lcom/dacaller/offline/' not in dex
                       assert b'Lcom/dacaller/app/BackupDocumentProvider;' not in dex
                       assert b'Lcom/dacaller/app/UpgradeFixtureInstrumentation;' not in dex
+                      assert b'Lcom/dacaller/app/ModelCenterNativeProbe;' not in dex
+                      assert b'Lcom/dacaller/app/ModelInspectionDocumentProvider;' not in dex
           upgrade = json.loads(Path('app/build/upgrade-baseline-015/upgrade-verification.json').read_text())
           assert upgrade['passed'] is True and upgrade['actual_install_r_verified'] is True
           assert upgrade['higher_code_same_key_upgrade_verified'] is True and upgrade['fixture_cleanup_verified'] is True
@@ -281,6 +285,7 @@ jobs:
             app/build/ui-snapshots/
             app/build/ui-modern-snapshots/
             app/build/ui-assistant-snapshots/
+            app/build/ui-model-center/
             app/build/upgrade-baseline-015/
             app/build/ui-device-config.txt
             app/build/emulator-call-driver.*

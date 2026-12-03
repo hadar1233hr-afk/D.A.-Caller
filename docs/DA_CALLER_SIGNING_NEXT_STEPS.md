@@ -1,5 +1,9 @@
 # Remaining signing work after 0.12.0 — 2026-11-12
 
+## c055 automated evidence audited; new model screen pending — 3 December2026 UTC
+
+c055a4b/CI47065151401 passed523host,44main native plus restarted-denied/restoration/nine gates and actual same-keycode24->testcode25 upgrade/data preservation/cleanup. Independent actual SDK verification/pulled-byte equality: baseline1386397bytes/SHA256a7102c040ba144fb946bbe173e0fade746e852b23b4988fe74ed39b445cb803c, approved c48c08f7…efd4fe. No fresh fullvisual review or delivery of those bytes is claimed. The db4 test-only link was already actually delivered in the prior final; do not resend it. All3secrets accepted; owner-private independent backup still unconfirmed. New model-status/file-inspection UI requires its own CI/native/new visual proof; previous signing/upgrade evidence cannot authorize changed bytes. Historical policy/pins remain unchanged and official publication closed. See [model-center evidence](evidence/da-intelligence-0.15.0/dec03-model-center-local/README.md).
+
 ## Fresh tested0.15 baseline — 3 December2026 UTC
 
 CI47020354420 on db4b543 is SUCCESS. The actual native-tested0.15/code24 APK is1386325bytes/SHA256aba0e12c699fc08e0788afd44c6d89fcceced36cd0efd3771e2f6bb500e99922, approved permanent RSA3072 c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe. Root independently verified the actual downloaded APK and pulled installed bytes. The same-key0.15.0-upgrade.test.1/code25 actually installed with adb install-r and preserved exact owned contacts/Data IDs, six typed settings, archive/unrelated-row hash, private sentinel/journal and UID; raw cleanup/restoration passed. This supersedes old pending-execution notices below for this exact baseline/candidate, not for future versions, old0.14 or real model-file retention.

@@ -81,6 +81,11 @@ adb pull /sdcard/Download/DA-CALLER-assistant-snapshots/ app/build/ui-assistant-
 if [ "$permission_status" -ne 0 ]; then exit "$permission_status"; fi
 python3 scripts/verify-local-assistant-native.py app/build/ui-snapshots app/build/ui-modern-snapshots app/build/ui-assistant-snapshots app/build/outputs/androidTest-results
 
+# Separate explicit model-center phase; retain all44 main cases and all9 gates.
+# The host saves/restores actual airplane/Wi-Fi/font settings, while native code
+# reads real local fixture descriptors and captures honest storage/inspection UI.
+python3 scripts/verify-model-center-native.py app/build app/build/ui-model-center --run-phase
+
 # Separate real replacement install after all44 cases and denied/restoration.
 # The exact baseline is retained; a version-only, same-key candidate builds in
 # an isolated disposable worktree. No JUnit case or historical gate is removed.

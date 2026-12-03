@@ -36,14 +36,18 @@ public final class UpgradeFixtureInstrumentation extends InstrumentationTestRunn
  private static final String[] KEYS={"language","dark","amoled","call_theme","archive_extra","island_background_opacity"};
  private Bundle arguments;
  private boolean fixtureMode;
+ private boolean modelCenterMode;
  private Context target;
  private String stage="guard";
  @Override public void onCreate(Bundle values){
+  modelCenterMode=values!=null&&values.containsKey("model_center_phase");
+  if(modelCenterMode){arguments=values;start();return;}
   fixtureMode=values!=null&&values.containsKey("fixture_phase");
   if(!fixtureMode){super.onCreate(values);return;}
   arguments=values;start();
  }
  @Override public void onStart(){
+  if(modelCenterMode){runModelCenter();return;}
   if(!fixtureMode){super.onStart();return;}
   Bundle result=new Bundle();
   try{
@@ -67,6 +71,19 @@ public final class UpgradeFixtureInstrumentation extends InstrumentationTestRunn
    // No provider data, file contents or exception text enter instrumentation logs.
    result.putString("da_upgrade_error",failure.getClass().getSimpleName());result.putString("da_upgrade_error_stage",stage);finish(Activity.RESULT_CANCELED,result);
   }
+ }
+ private void runModelCenter(){
+  Bundle result=new Bundle();
+  try{
+   target=getTargetContext();String nonce=arguments.getString("model_center_nonce");
+   require(!arguments.containsKey("fixture_phase")&&"inspect".equals(arguments.getString("model_center_phase")),"Explicit model-center phase only");
+   require(nonce!=null&&nonce.matches("[a-f0-9]{32}"),"Invalid model-center nonce");
+   require(Build.VERSION.SDK_INT==33&&("ranchu".equals(Build.HARDWARE)||"goldfish".equals(Build.HARDWARE)),"Disposable API33 emulator required");
+   JSONObject identity=installed();require(identity.getInt("version_code")==24&&"0.15.0".equals(identity.getString("version_name")),"Exact model-center baseline required");
+   require(!SettingsBackup.hasPendingRestore(target),"Pending backup recovery must not be touched");
+   JSONObject proof=ModelCenterNativeProbe.execute(this,nonce).put("installed",identity);
+   result.putString("da_model_center_json",proof.toString());finish(Activity.RESULT_OK,result);
+  }catch(Throwable failure){result.putString("da_model_center_error",failure.getClass().getSimpleName());result.putString("da_model_center_stage",ModelCenterNativeProbe.stage);finish(Activity.RESULT_CANCELED,result);}
  }
  private static void require(boolean value,String message){if(!value)throw new AssertionError(message);}
  private static String sha(byte[] bytes)throws Exception{StringBuilder hex=new StringBuilder();for(byte b:MessageDigest.getInstance("SHA-256").digest(bytes))hex.append(String.format(java.util.Locale.ROOT,"%02x",b&255));return hex.toString();}
