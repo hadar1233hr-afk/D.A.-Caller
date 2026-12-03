@@ -1,5 +1,27 @@
 # DA CALLER continuation state
 
+## 3 December2026 — actual44/44 and denied/restoration; model host setup repair
+
+ad2c03f/CI47131214716 completed FAILURE only after actual543host/50classes,
+160CI+68business/permanent signature and main44/44/restarteddenied1/permission-
+UID-package-AppOps restoration PASS. Root replayed all9gates from cleanad2,
+with exact report equality/282automatic PNGs. The current ACTIVE call frame was
+actually viewed: full hangup/separated labels; no full282review or connecting
+layout claim. Its model host failed at the direct airplane broadcast(exit255)
+before model instrumentation; restore broadcast also failed. Raw settings match
+the original0/1/1.0 but `state_restored:false` correctly rejects the phase. No18
+model frames/upgrade/new delivery. Authentic evidence and limits:
+[dec03-airplane-control](evidence/da-intelligence-0.15.0/dec03-airplane-control/README.md).
+
+CurrentPython-only repair uses ConnectivityService's airplane command and actual
+before/during/restored service queries. Raw stdout/stderr/command/status/timeout
+bytes are saved before checking; all restoration steps remain independent and
+any error still fails despite matching final settings. Actual10focused/164CI
+contracts PASS. App/238inputs and all9old/signing/upgrade helpers unchanged;
+ad2 host/build/lint/native evidence remains scoped to that run, not a new model
+phase. Fresh wholeCI/model-center18/upgrade/visual is required. Owner backup,
+official release, real model/engine/import/download/inference/8GB work remain open.
+
 ## 3 December2026 — actual native transition failure and bounded repair
 
 CI47125337937/31bb648 completed FAILURE: validate542host/50classes,

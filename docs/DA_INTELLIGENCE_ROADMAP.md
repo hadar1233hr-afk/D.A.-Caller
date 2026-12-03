@@ -10,6 +10,14 @@ Owner explicitly authorized implementation on 2026-11-26 after receiving the 0.1
 
 ## Phase 1 in progress
 
+Newestad2c03f/CI47131214716 actually passes543host/44main native/restarted denied
+and restoration, with9independently replayed gates/282automatic PNGs. Model
+instrumentation/18captures and upgrade did not execute: direct airplane setup
+and restore broadcasts failed. A Python-only supported ConnectivityService
+control/raw-command-evidence repair now passes10focused/164CI contracts; actual
+API33/model/upgrade/fullvisual still pending. App/old9/signing/upgrade unchanged.
+See dec03-airplane-control. No newAPK, real import/inference or release claim.
+
 Newest actual31bb648/CI47125337937:542host validation/signing PASS but43/44main
 native; assistant confirmed-call geometry failed during the observed Telecom
 DIALING->ACTIVE transition. The restarted denied/model-center/upgrade phases

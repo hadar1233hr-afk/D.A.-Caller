@@ -31,6 +31,16 @@ CHECKS={f'palette_{palette}' for palette in PALETTES}|{
     'non_content_rejected_no_models_stored','delete_cancel_preserves_selection','stale_confirmation_rejected',
     'scoped_delete_other_slot_and_private_sentinel_preserved'}
 STATE={'airplane_mode_on':('global','[01]'),'wifi_on':('global','[01]'),'font_scale':('system',r'(?:null|[0-9]+(?:\.[0-9]+)?)')}
+AIRPLANE=('shell','cmd','connectivity','airplane-mode')
+
+
+def controls(before):
+    return {'set-airplane':(*AIRPLANE,'enable'),'set-wifi':('shell','svc','wifi','disable'),
+            'set-font':('shell','settings','put','system','font_scale','1.3'),'set-force-stop':('shell','am','force-stop',PACKAGE),
+            'restore-force-stop':('shell','am','force-stop',PACKAGE),
+            'restore-airplane':(*AIRPLANE,'enable' if before['airplane_mode_on']=='1' else 'disable'),
+            'restore-wifi':('shell','svc','wifi','enable' if before['wifi_on']=='1' else 'disable'),
+            'restore-font':('shell','settings','delete','system','font_scale') if before['font_scale']=='null' else ('shell','settings','put','system','font_scale',before['font_scale'])}
 
 
 def require(value,message):
@@ -86,11 +96,22 @@ def verify(root,output):
     require(host.get('restore_command_errors')==[] and 'restore_failure' not in host and 'pull_failure' not in host,'Host cleanup or actual capture pull failed')
     nonce=host['nonce'];value=native_result((output/'instrumentation.txt').read_bytes(),nonce)
     before=host.get('before');require(type(before) is dict and set(before)==set(STATE),'Actual host initial state missing')
+    require(host.get('airplane_control_method')=='cmd connectivity airplane-mode','Supported system-service airplane control required')
+    commands={}
     for label,expected in [('before',before),('during',dict(airplane_mode_on='1',wifi_on='0',font_scale='1.3')),('restored',before)]:
         actual={}
         for key,(_,pattern) in STATE.items():
             raw=(output/f'state-{label}-{key}.txt').read_text().strip();require(re.fullmatch(pattern,raw),'Raw state must be singular/valid');actual[key]=raw
         require(actual==expected,'Raw host airplane/Wi-Fi/font observations do not prove exact '+label)
+        mode=(output/f'state-{label}-connectivity.stdout.txt').read_text().strip()
+        require(mode==('enabled' if actual['airplane_mode_on']=='1' else 'disabled'),'Actual connectivity-service airplane observation differs')
+        commands['state-'+label+'-connectivity']=AIRPLANE
+    commands.update(controls(before));command_hashes={}
+    for label,args in commands.items():
+        path=output/(label+'.command.json');command_record=json.loads(path.read_text(),object_pairs_hook=signing.strict_pairs)
+        require(command_record.get('args')==list(args) and type(command_record.get('returncode')) is int and command_record['returncode']==0 and command_record.get('timeout') is False,'Actual device command failed, timed out or differs: '+label)
+        for suffix in ('.command.json','.stdout.txt','.stderr.txt'):
+            path=output/(label+suffix);command_hashes[path.name]=digest(path)
     images=list((output/'png').rglob('*.png'));require(len(images)==len(FRAMES) and {p.name for p in images}==FRAMES,'Exactly18 pulled native PNGs required')
     spec=importlib.util.spec_from_file_location('model_center_png',ROOT/'scripts/verify-modern-features-native.py');modern=importlib.util.module_from_spec(spec);spec.loader.exec_module(modern)
     for path in images:
@@ -100,6 +121,7 @@ def verify(root,output):
                 native_main_cases=44,original_nine_gates_preserved=True,actual_model_center_checks=len(CHECKS),actual_model_center_pngs=18,
                 total_automatic_pngs=300,actual_restarted_model_center_phase=True,airplane_and_wifi_restored=True,
                 native_raw_sha256=digest(output/'instrumentation.txt'),host_phase_sha256=digest(output/'host-phase.json'),
+                control_command_sha256=command_hashes,airplane_control_method='cmd connectivity airplane-mode',
                 frames_sha256={p.name:digest(p) for p in sorted(images)},manual_documents_ui_verified=False,model_import_verified=False,
                 inference_verified=False,full_visual_review=False,publication_allowed=False)
 
@@ -110,6 +132,17 @@ def run_phase(root,output):
     serial=run(['adb','get-serialno']).stdout.decode().strip();require(re.fullmatch('emulator-[0-9]+',serial),'Disposable emulator serial required')
     def adb(*args,**kwargs):return run(['adb','-s',serial,*args],**kwargs)
     require(adb('shell','getprop','ro.kernel.qemu').stdout.strip()==b'1' and adb('shell','getprop','ro.build.version.sdk').stdout.strip()==b'33','Refuse real/nonAPI33 device')
+    def recorded(label,*args):
+        # Persist verbatim output/status before checking any command result.
+        # These fixed emulator-control arguments contain no user data/secrets.
+        try:
+            result=adb(*args,check=False)
+            (output/(label+'.stdout.txt')).write_bytes(result.stdout);(output/(label+'.stderr.txt')).write_bytes(result.stderr)
+            (output/(label+'.command.json')).write_text(json.dumps(dict(args=list(args),returncode=result.returncode,timeout=False))+'\n')
+        except subprocess.TimeoutExpired as error:
+            (output/(label+'.stdout.txt')).write_bytes(error.output or b'');(output/(label+'.stderr.txt')).write_bytes(error.stderr or b'')
+            (output/(label+'.command.json')).write_text(json.dumps(dict(args=list(args),returncode=None,timeout=True))+'\n');raise
+        result.check_returncode();return result
     def snapshot(label):
         result={}
         for key,(namespace,pattern) in STATE.items():
@@ -119,18 +152,23 @@ def run_phase(root,output):
             # one as the result: both during/restored still require exact targets.
             if key=='wifi_on' and label!='before':pattern='[0-3]'
             text=raw.decode().strip();require(re.fullmatch(pattern,text),'Unexpected actual '+key+'; raw retained');result[key]=text
+        mode=recorded('state-'+label+'-connectivity',*AIRPLANE).stdout.decode().strip()
+        require(mode==('enabled' if result['airplane_mode_on']=='1' else 'disabled'),'Connectivity-service mode differs; raw retained')
         return result
-    before=snapshot('before');nonce=uuid.uuid4().hex;report=dict(emulator_only=True,serial=serial,nonce=nonce,before=before,state_restored=False)
+    before=snapshot('before');nonce=uuid.uuid4().hex;report=dict(emulator_only=True,serial=serial,nonce=nonce,before=before,state_restored=False,airplane_control_method='cmd connectivity airplane-mode')
+    commands=controls(before)
     mutated=False;failure=None
     try:
-        mutated=True;adb('shell','settings','put','global','airplane_mode_on','1');adb('shell','am','broadcast','-a','android.intent.action.AIRPLANE_MODE','--ez','state','true')
-        adb('shell','svc','wifi','disable');adb('shell','settings','put','system','font_scale','1.3')
+        # ConnectivityService owns both the setting and protected broadcast.
+        # Shell must use its supported command, never impersonate the sender.
+        mutated=True
+        for label in ('set-airplane','set-wifi','set-font'):recorded(label,*commands[label])
         for attempt in range(40):
             during=snapshot('during')
             if during==dict(airplane_mode_on='1',wifi_on='0',font_scale='1.3'):break
             time.sleep(.1)
         require(during==dict(airplane_mode_on='1',wifi_on='0',font_scale='1.3'),'Actual airplane/Wi-Fi/font state did not settle')
-        adb('shell','am','force-stop',PACKAGE)
+        recorded('set-force-stop',*commands['set-force-stop'])
         args=['shell','am','instrument','--user','0','-w','-r','-e','model_center_phase','inspect','-e','model_center_nonce',nonce,RUNNER]
         try:
             result=adb(*args,check=False,timeout=180);(output/'instrumentation.txt').write_bytes(result.stdout);(output/'instrumentation.stderr.txt').write_bytes(result.stderr)
@@ -151,13 +189,9 @@ def run_phase(root,output):
         finally:
           if mutated:
             try:
-                commands=[('shell','am','force-stop',PACKAGE),('shell','settings','put','global','airplane_mode_on',before['airplane_mode_on']),
-                          ('shell','am','broadcast','-a','android.intent.action.AIRPLANE_MODE','--ez','state','true' if before['airplane_mode_on']=='1' else 'false'),
-                          ('shell','svc','wifi','enable' if before['wifi_on']=='1' else 'disable')]
-                commands.append(('shell','settings','delete','system','font_scale') if before['font_scale']=='null' else ('shell','settings','put','system','font_scale',before['font_scale']))
                 errors=[]
-                for command in commands:
-                    try:adb(*command)
+                for label in ('restore-force-stop','restore-airplane','restore-wifi','restore-font'):
+                    try:recorded(label,*commands[label])
                     except BaseException as error:errors.append(type(error).__name__)
                 for attempt in range(40):
                     restored=snapshot('restored')

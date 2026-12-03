@@ -1,5 +1,16 @@
 # Remaining signing work after 0.12.0 — 2026-11-12
 
+## Latest3December — actual44/44, publication still closed
+
+ad2c03f/CI47131214716 passes543host and actual44main+restarteddenied/restoration,
+with an independently signature-verified permanent APK and9gate replay. The new
+model host fails before instrumentation at airplane setup/restore commands;
+matching raw settings alone correctly do not approve restoration. No current
+upgrade or full visual proof/new APK delivery. The Python-only supported-control/
+raw-command evidence repair passes164tooling locally, freshCI pending. App bytes
+and existing signer/old pins remain unchanged. Independent owner backup is still
+unconfirmed; accepted secrets need no re-upload and no new key may be generated.
+
 ## Latest3December native status — permanent identity accepted, release closed
 
 31bb648/CI47125337937 validates the actual downloaded APK against the approved
