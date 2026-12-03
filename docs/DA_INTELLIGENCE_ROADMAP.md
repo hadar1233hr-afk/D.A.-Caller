@@ -10,7 +10,9 @@ Owner explicitly authorized implementation on 2026-11-26 after receiving the 0.1
 
 ## Phase 1 in progress
 
-Latest continuation: the offline text dialog and actual permission-aware provider/business reads are implemented in PR8.55bd1c0 has a genuinely permanent-signed APK and44/44 main native tests, but restarted denied/restoration and upgrade remain blocked by post-suite UTP cleanup; a source repair is being validated. Full native/visual release gates remain mandatory. No model/speech/summary capability is claimed. Continue the optional external model center after the native installation handoff is repaired; research and privacy/storage design may proceed without overlapping code work.
+Latest continuation:94d8673/CI46963819643 genuinely passes493host,44main native, restarted denied/restoration, nine gates/282frames and same-key0.15/code24 -> test-onlycode25 install-r/data preservation. Full visual review of all282 original frames found280PASS/1FAIL/1INCOMPLETE; native navigation contrast and denied-response capture are being strengthened, so no visual/release approval or APK delivery. No model/speech/summary capability is claimed.
+
+ExternalModelStore now provides a package-private, transport-independent storage foundation with26 synthetic host transaction cases: exact multi-file sizes/hashes, reviewed-spec-bound license receipt, disk/cancellation, complete generation audits, atomic selection/readback, conservative uncertain-publication handling, stale-confirmation-safe deletion and scoped staging recovery. It is not wired to UI, SAF, a catalog or an engine. A format validator must be supplied; the test validator recognizes only explicit synthetic fixtures. State is STORED_HASH_VERIFIED_ENGINE_UNAVAILABLE, never inference-ready. Actual SAF/Android-filesystem/airplane-mode/model-format/inference/model-data upgrade checks remain pending. Before attaching engines, coordinate active readers with replacement/deletion; paths currently have no reader lease.
 
 ## External model center implementation sequence
 

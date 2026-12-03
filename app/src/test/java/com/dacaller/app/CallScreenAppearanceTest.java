@@ -58,6 +58,20 @@ public class CallScreenAppearanceTest {
   return controller.get();
  }
  private View tag(String value){View found=root.findViewWithTag(value);assertNotNull(value,found);return found;}
+ @Test public void nativeBarAppearanceFollowsCurrentPaletteAfterWindowFocusReturns(){
+  int legacy=View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR|View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
+  int modern=android.view.WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS|android.view.WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS;
+  for(String style:CallThemes.IDS)for(boolean dark:new boolean[]{false,true}){
+   prefs.edit().putBoolean("dark",dark).putBoolean("amoled",false).commit();
+   CallScreenActivity activity=open(style,"audio","en","Dana");
+   android.view.WindowInsetsController bars=activity.getWindow().getInsetsController();assertNotNull(bars);
+   activity.getWindow().getDecorView().setSystemUiVisibility(dark?legacy:0);bars.setSystemBarsAppearance(dark?modern:0,modern);
+   activity.onWindowFocusChanged(true);
+   assertEquals(dark?0:legacy,activity.getWindow().getDecorView().getSystemUiVisibility()&legacy);
+   assertEquals(dark?0:modern,bars.getSystemBarsAppearance()&modern);
+   assertTrue(root.findViewWithTag("call-action-audio").isShown());
+  }
+ }
  private Rect bounds(View view){
   // TextView's single-line RTL scrolling can be enormous. Map its viewport,
   // rather than mistaking its internal text origin for the physical control.

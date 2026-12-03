@@ -263,6 +263,15 @@ public final class LocalAssistantIntegrationTest extends InstrumentationTestCase
   });Rect r=candidate.get();if(r==null){last.set(null);return false;}if(!r.equals(last.get())){last.set(r);return false;}accepted.set(r);return true;},"Native target must have full stable exact physical/global/AX bounds");return accepted.get();
  }
  private void reveal(View view)throws Exception{ui(()->view.requestRectangleOnScreen(new Rect(0,0,view.getWidth(),view.getHeight()),true));settle();}
+ private JSONObject responseVisibility(TextView response)throws Exception{
+  reveal(response);Rect bounds=geometry(response);
+  ui(()->{android.text.Layout layout=response.getLayout();assertNotNull(layout);assertTrue(layout.getLineCount()>0);
+   assertEquals(response.length(),layout.getLineEnd(layout.getLineCount()-1));
+   assertTrue(layout.getHeight()<=response.getHeight()-response.getCompoundPaddingTop()-response.getCompoundPaddingBottom());
+   for(int line=0;line<layout.getLineCount();line++){assertEquals(0,layout.getEllipsisCount(line));assertTrue(layout.getLineMax(line)<=response.getWidth()-response.getCompoundPaddingLeft()-response.getCompoundPaddingRight());}
+  });
+  return new JSONObject().put("bounds",bounds.toShortString()).put("full_native_ax_geometry",true).put("text_layout_complete",true).put("text",response.getText().toString());
+ }
  private JSONObject tap(View view)throws Exception{
   reveal(view);Rect r=geometry(view);assertTrue("At least48dp native action",r.width()>=dp(48)&&r.height()>=dp(48));long time=SystemClock.uptimeMillis();
   for(int action:new int[]{MotionEvent.ACTION_DOWN,MotionEvent.ACTION_UP}){MotionEvent e=MotionEvent.obtain(time,SystemClock.uptimeMillis(),action,r.centerX(),r.centerY(),0);
@@ -344,15 +353,7 @@ public final class LocalAssistantIntegrationTest extends InstrumentationTestCase
   BusinessDirectory.Page businesses=BusinessDirectory.search(target,"1599",0);assertEquals(BusinessDirectory.Status.AVAILABLE,businesses.status);assertFalse(businesses.entries.isEmpty());
   rows=query("find business 1599");assertTrue(hasText(rows,businesses.entries.get(0).name));assertTrue(hasText(rows,businesses.manifest.sourceUrl));assertTrue(hasText(rows,businesses.manifest.license));noCall();reveal(tagged("assistant_result_row").get(0));capture("assistant-business-dark-he.png");
   rows=query("send a message automatically");assertTrue(tagged("assistant_select_call").isEmpty());assertTrue(hasText(rows,"לא זוהתה")||hasText(rows,"Unsupported"));noCall();
-  assertEquals(1,rows.getChildCount());TextView unsupported=(TextView)rows.getChildAt(0);reveal(unsupported);Rect unsupportedBounds=geometry(unsupported);
-  ui(()->{android.text.Layout layout=unsupported.getLayout();assertNotNull(layout);assertTrue(layout.getLineCount()>0);
-   assertEquals(unsupported.length(),layout.getLineEnd(layout.getLineCount()-1));
-   assertTrue(layout.getHeight()<=unsupported.getHeight()-unsupported.getCompoundPaddingTop()-unsupported.getCompoundPaddingBottom());
-   // Visible text excludes trailing wrap whitespace, which may extend past
-   // the column without clipping any glyph. Keep full text/end/height checks.
-   for(int line=0;line<layout.getLineCount();line++){assertEquals(0,layout.getEllipsisCount(line));assertTrue(layout.getLineMax(line)<=unsupported.getWidth()-unsupported.getCompoundPaddingLeft()-unsupported.getCompoundPaddingRight());}
-  });
-  JSONObject unsupportedVisibility=new JSONObject().put("bounds",unsupportedBounds.toShortString()).put("full_native_ax_geometry",true).put("text_layout_complete",true).put("text",unsupported.getText().toString());
+  assertEquals(1,rows.getChildCount());JSONObject unsupportedVisibility=responseVisibility((TextView)rows.getChildAt(0));
   capture("assistant-unsupported-dark-he.png");
   rows=query("call ０５０１２３４５６７");assertTrue(tagged("assistant_select_call").isEmpty());assertTrue(hasText(rows,"לא זוהתה")||hasText(rows,"Unsupported"));noCall();
   assertEquals(View.LAYOUT_DIRECTION_RTL,requireTag("assistant_dialog_body").getLayoutDirection());
@@ -364,8 +365,9 @@ public final class LocalAssistantIntegrationTest extends InstrumentationTestCase
   assertScopedModeFixtures();
   if(runtimeDenied){
    launch(false,false,"en");open();LinearLayout rows=query("find contact "+PREFIX);assertTrue(hasText(rows,"Permission")||hasText(rows,"הרשאה"));assertTrue(tagged("assistant_select_call").isEmpty());noCall();
-   rows=query("missed calls");assertTrue(hasText(rows,"Permission")||hasText(rows,"הרשאה"));assertTrue(tagged("assistant_select_call").isEmpty());noCall();capture("assistant-runtime-permissions-denied.png");
-   result=base("Actual runtime flags revoked by host BETWEEN instrumentation processes").put("palette",palette()).put("read_contacts_granted",false).put("read_call_log_granted",false).put("no_sensitive_results",true).put("no_unconfirmed_call",true).put("live_same_process_runtime_revoke","NOT_TESTED_PROCESS_MAY_BE_KILLED");return;
+   rows=query("missed calls");assertTrue(hasText(rows,"Permission")||hasText(rows,"הרשאה"));assertTrue(tagged("assistant_select_call").isEmpty());noCall();
+   assertEquals(1,rows.getChildCount());JSONObject deniedVisibility=responseVisibility((TextView)rows.getChildAt(0));capture("assistant-runtime-permissions-denied.png");
+   result=base("Actual runtime flags revoked by host BETWEEN instrumentation processes").put("palette",palette()).put("read_contacts_granted",false).put("read_call_log_granted",false).put("no_sensitive_results",true).put("no_unconfirmed_call",true).put("denied_response_visibility",deniedVisibility).put("live_same_process_runtime_revoke","NOT_TESTED_PROCESS_MAY_BE_KILLED");return;
   }
   contact(PREFIX+" Revoked",FIRST);launch(true,true,"he");open();query("find contact "+PREFIX);assertFalse(tagged("assistant_select_call").isEmpty());noCall();
   View old=tagged("assistant_select_call").get(0);appOp("READ_CONTACTS","ignore");assertEquals(PackageManager.PERMISSION_GRANTED,target.checkSelfPermission(Manifest.permission.READ_CONTACTS));

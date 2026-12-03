@@ -53,7 +53,8 @@ def fixture(method,phase,images):
             input_accessible_hint_text='For example: find contact Dana' if light else 'לדוגמה: חפש איש קשר דוד'))
     names={gate.RUNTIME_FRAME} if phase=='runtime-denied' else gate.METHODS[method]
     value['captures']={name:dict(sha256=hashlib.sha256(images[name].read_bytes()).hexdigest(),width=480,height=854,method='UiAutomation.takeScreenshot') for name in names}
-    if phase=='runtime-denied':value.update(read_contacts_granted=False,read_call_log_granted=False,no_sensitive_results=True,no_unconfirmed_call=True,live_same_process_runtime_revoke='NOT_TESTED_PROCESS_MAY_BE_KILLED')
+    if phase=='runtime-denied':value.update(read_contacts_granted=False,read_call_log_granted=False,no_sensitive_results=True,no_unconfirmed_call=True,live_same_process_runtime_revoke='NOT_TESTED_PROCESS_MAY_BE_KILLED',
+        denied_response_visibility=dict(bounds='[60,400][420,620]',full_native_ax_geometry=True,text_layout_complete=True,text='Permission is required in dialer settings. No data was read.'))
     elif method=='testAssistantProductionSearchDisambiguationAndCancel':value.update(fixture_contacts=2,actual_contact_rows=2,fixture_contacts_deleted=2,no_call_before_confirmation=True,cancel_did_not_dial=True,edit_invalidated_results=True)
     elif method=='testAssistantLocalHistoryBusinessAndUnsupportedCommands':value.update(fixture_call_rows=2,fixture_call_rows_deleted=2,missed_filter_exact=True,callback_latest_incoming_or_missed=True,unsupported_honest=True,unicode_numeric_dial_refused=True,rtl=True,dark=True,no_unconfirmed_call=True,business_license='ODbL-1.0',business_source_url='https://example.invalid/source',business_source_date='2026-11-03')
     elif method==gate.RUNTIME_METHOD:value.update(runtime_read_contacts_flag_remained_granted=True,appops_denial_checked=True,cached_selection_refused=True,pending_confirmation_refused=True,call_log_effective_denial_refused=True,no_unconfirmed_call=True,rtl=True,amoled=True,fixture_contacts_deleted=1,live_same_process_runtime_revoke='NOT_TESTED_PROCESS_MAY_BE_KILLED')
@@ -74,6 +75,45 @@ class AssistantNativeContracts(unittest.TestCase):
         for method in gate.METHODS:
             with self.subTest(method=method):gate.proof(fixture(method,'main',self.images),method,'main',self.images,modern)
         gate.proof(fixture(gate.RUNTIME_METHOD,'runtime-denied',self.images),gate.RUNTIME_METHOD,'runtime-denied',self.images,modern)
+    def test_denied_capture_requires_complete_visible_permission_response(self):
+        base=fixture(gate.RUNTIME_METHOD,'runtime-denied',self.images)
+        for key,bad in [('bounds','[60,700][420,850]'),('full_native_ax_geometry',False),('text_layout_complete',False),('text','Permission')]:
+            value=copy.deepcopy(base);value['denied_response_visibility'][key]=bad
+            with self.subTest(key=key),self.assertRaises(AssertionError):gate.proof(value,gate.RUNTIME_METHOD,'runtime-denied',self.images,modern)
+        del base['denied_response_visibility']
+        with self.assertRaises(AssertionError):gate.proof(base,gate.RUNTIME_METHOD,'runtime-denied',self.images,modern)
+    def bar_fixture(self,dark=False):
+        background=0 if dark else 246;foreground=245 if dark else 99
+        rows=[bytearray([background]*480*3) for _ in range(854)]
+        def paint(left,right,top,bottom,color):
+            for y in range(top,bottom):
+                for x in range(left,right):rows[y][x*3:x*3+3]=bytes([color]*3)
+        paint(10,30,10,15,foreground)
+        for x in (120,240,360):paint(x-10,x+10,808,828,foreground)
+        name='call-pixel-'+('dark' if dark else 'light')+'-normal-standard.png'
+        record=dict(filename=name,dark=dark,capture_method='UiAutomation.takeScreenshot',required_pixels=40,required_stable_samples=3,
+                    consecutive_valid_samples=3,sample_count=3,status_top_px=36,navigation_bottom_px=72,status_pixels=100,navigation_button_pixels=[400,400,400])
+        return name,record,(rows,3),paint,background
+    def test_actual_native_bar_regions_are_recomputed_for_both_palettes(self):
+        # Tiny drawn rectangles are synthetic pixel contracts, never native icons.
+        for dark in (False,True):
+            name,record,decoded,_,_=self.bar_fixture(dark)
+            self.assertEqual(dict(status_pixels=100,navigation_button_pixels=[400,400,400]),gate.call_bar_proof(record,name,decoded))
+    def test_white_on_light_and_any_single_missing_navigation_glyph_are_rejected(self):
+        for button in (120,240,360):
+            name,record,decoded,paint,background=self.bar_fixture()
+            paint(button-10,button+10,808,828,background)
+            with self.subTest(button=button),self.assertRaises(AssertionError):gate.call_bar_proof(record,name,decoded)
+        name,record,decoded,paint,_=self.bar_fixture();paint(0,480,782,854,255)
+        with self.assertRaises(AssertionError):gate.call_bar_proof(record,name,decoded)
+    def test_bar_metadata_cannot_forge_pixels_theme_geometry_or_stability(self):
+        name,base,decoded,_,_=self.bar_fixture()
+        for key,bad in [('dark',True),('filename','other.png'),('capture_method','shell-screencap'),('required_pixels',True),
+                        ('required_stable_samples',2),('consecutive_valid_samples',2),('sample_count',51),('sample_count',True),
+                        ('status_top_px',35),('navigation_bottom_px',71),('status_pixels',101),('navigation_button_pixels',[400,400]),
+                        ('navigation_button_pixels',[400,400,400.0]),('navigation_button_pixels',[401,400,400])]:
+            record=copy.deepcopy(base);record[key]=bad
+            with self.subTest(key=key,bad=bad),self.assertRaises(AssertionError):gate.call_bar_proof(record,name,decoded)
     def test_real_runtime_statuses_require_one_exact_started_passed_case(self):
         self.assertEqual(1,gate.runtime_log(raw_runtime())['tests'])
         changes=[raw_runtime().replace('STATUS_CODE: 0','STATUS_CODE: -2'),raw_runtime().replace('OK (1 test)','FAILURES!!!'),

@@ -104,11 +104,23 @@ public final class CallScreenActivity extends Activity {
  @Override protected void onSaveInstanceState(Bundle out){out.putString("call_panel",panel);super.onSaveInstanceState(out);}
  @Override protected void onNewIntent(Intent intent){super.onNewIntent(intent);setIntent(intent);if(preview())panel=initialPanel();drawnState="";refreshSafely();}
  @Override protected void onResume(){super.onResume();PhoneSessionService.setScreenVisible(true);clockHandler.removeCallbacks(tickTask);clockHandler.post(tickTask);drawnState="";refreshSafely();}
+ @Override public void onWindowFocusChanged(boolean focused){super.onWindowFocusChanged(focused);if(focused)applySystemBars();}
  @Override protected void onPause(){cancelSheetAnimation();clockHandler.removeCallbacks(tickTask);clockHandler.removeCallbacks(stopTone);stopTone.run();PhoneSessionService.setScreenVisible(false);super.onPause();}
- private void createShell(){
-  theme=new CallThemes(this);themeKey=currentThemeKey();
+ private void applySystemBars(){
+  if(theme==null)return;
   getWindow().setStatusBarColor(theme.background);getWindow().setNavigationBarColor(theme.style==1?theme.surface:theme.background);
   getWindow().getDecorView().setSystemUiVisibility(theme.dark?0:View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR|View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
+  // Window ownership can change while switching call previews or returning
+  // from another Activity. Apply the current palette after focus is acquired.
+  if(Build.VERSION.SDK_INT>=30){
+   android.view.WindowInsetsController controller=getWindow().getInsetsController();
+   int mask=android.view.WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS|android.view.WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS;
+   if(controller!=null)controller.setSystemBarsAppearance(theme.dark?0:mask,mask);
+  }
+ }
+ private void createShell(){
+  theme=new CallThemes(this);themeKey=currentThemeKey();
+  applySystemBars();
   shell=new FrameLayout(this);shell.setTag("call-root");shell.setLayoutDirection(I18n.direction(this));shell.setBackgroundColor(theme.background);
   if(theme.style==2&&!theme.amoled){
    GradientDrawable glass=new GradientDrawable(GradientDrawable.Orientation.TL_BR,new int[]{theme.background,theme.dark?0xFF344451:0xFFD9E4EF,theme.background});shell.setBackground(glass);

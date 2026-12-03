@@ -70,6 +70,57 @@ def rectangle(value):
     return left, top, right, bottom
 
 
+def call_bar_pixels(decoded, dark):
+    rows, channels = decoded
+    require(type(dark) is bool and channels in (3, 4) and len(rows) == 854
+            and all(len(row) == 480*channels for row in rows), 'Pinned actual call compositor geometry required')
+    def count(left, right, top, bottom):
+        total = 0
+        for y in range(top, bottom):
+            for x in range(left, right):
+                pixel = rows[y][x*channels:(x+1)*channels]
+                require(channels == 3 or pixel[3] == 255, 'Native bar samples must be opaque')
+                total += (sum(pixel[:3]) > 600) if dark else (sum(pixel[:3]) < 384)
+        return total
+    # Actual API33 three-button 480x854/240dpi bar geometry, also required by
+    # the original matrix gate. Inspect every glyph, not only a combined count.
+    return count(0, 240, 0, 36), [count(x-18, x+18, 800, 836) for x in (120, 240, 360)]
+
+
+def call_bar_proof(record, name, decoded):
+    require(type(record) is dict and record.get('filename') == name
+            and record.get('capture_method') == 'UiAutomation.takeScreenshot', 'Exact call capture method/file required')
+    dark = '-dark-' in name
+    require(('-dark-' in name) != ('-light-' in name) and record.get('dark') is dark, 'Call filename/theme mismatch')
+    require(record.get('required_pixels') == 40 and integer(record.get('required_pixels'))
+            and record.get('required_stable_samples') == 3 and integer(record.get('required_stable_samples'))
+            and integer(record.get('consecutive_valid_samples')) and integer(record.get('sample_count'))
+            and 3 <= record['consecutive_valid_samples'] <= record['sample_count'] <= 50
+            and integer(record.get('status_top_px')) and record['status_top_px'] == 36
+            and integer(record.get('navigation_bottom_px')) and record['navigation_bottom_px'] == 72, 'Native call stable bar constraints differ')
+    status, buttons = call_bar_pixels(decoded, dark)
+    require(integer(record.get('status_pixels')) and record['status_pixels'] == status and status >= 40,
+            'Actual call status-bar pixels must prove contrast')
+    reported = record.get('navigation_button_pixels')
+    require(type(reported) is list and len(reported) == 3 and all(integer(n) for n in reported)
+            and reported == buttons and all(n >= 40 for n in buttons), 'Every native navigation glyph must have actual contrast')
+    return dict(status_pixels=status, navigation_button_pixels=buttons)
+
+
+def call_bars(baseline, modern):
+    matrix = load(one(baseline, 'matrix-verification.json'))
+    names = sorted(name for name in matrix['all_files'] if re.match(r'call-(?:pixel|ivory|frost|emerald|graphite)-(?:light|dark)-',name) and name.endswith('.png'))
+    require(len(names) == len(set(names)) == 101, 'All101 actual call matrix/long-name/English frames required')
+    result = {}
+    for name in names:
+        path = one(baseline, name)
+        proof_path = one(baseline, 'call-bars-'+name[:-4]+'.json')
+        observed = call_bar_proof(load(proof_path), name, modern.png(path.read_bytes(), name, decode=True))
+        result[name] = dict(observed, png_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
+                            native_proof_sha256=hashlib.sha256(proof_path.read_bytes()).hexdigest())
+    return result
+
+
 def permission_flags(package_dump):
     def block(lines, pattern, label):
         matches = [(i, re.fullmatch(pattern, line)) for i, line in enumerate(lines)]
@@ -307,6 +358,10 @@ def proof(value, method, phase, images, modern):
     if phase == "runtime-denied":
         require(value.get("read_contacts_granted") is False and value.get("read_call_log_granted") is False, "Actual revoked runtime flags must be absent")
         flags(value, ("no_sensitive_results", "no_unconfirmed_call"))
+        response=value.get('denied_response_visibility',{})
+        require(type(response) is dict, 'Actual denied response visibility missing')
+        flags(response, ('full_native_ax_geometry','text_layout_complete'));rectangle(response.get('bounds'))
+        require(response.get('text') == 'Permission is required in dialer settings. No data was read.', 'Complete honest denied response must be visible')
         require(value.get("live_same_process_runtime_revoke") == "NOT_TESTED_PROCESS_MAY_BE_KILLED", "Do not confuse restarted runtime denial with live flag revocation")
     elif method == "testAssistantProductionSearchDisambiguationAndCancel":
         require(integer(value.get("fixture_contacts")) and integer(value.get("actual_contact_rows"))
@@ -339,6 +394,7 @@ def verify(baseline, modern_root, assistant, junit_root):
     spec=importlib.util.spec_from_file_location("assistant_legacy_modern",repo/"scripts/verify-modern-features-native.py");modern=importlib.util.module_from_spec(spec);spec.loader.exec_module(modern)
     prior=load(one(modern_root,"modern-features-verification.json"));require(modern.verify(baseline,modern_root,junit_root)==prior,"Original eight native gates must remain exact and source-bound")
     require(prior["native_junit"]["tests"]==44,"All40legacy+4assistant cases must pass")
+    native_call_bars=call_bars(baseline,modern)
     images={p.name:p for p in assistant.rglob("*.png")};require(set(images)==REQUIRED and len(list(assistant.rglob("*.png")))==len(REQUIRED),"Exactly10 actual assistant compositor captures required")
     proofs={}
     for method in METHODS:
@@ -366,6 +422,7 @@ def verify(baseline, modern_root, assistant, junit_root):
     return {"source_sha":source,"app_tree":tree,"workflow_run_id":os.environ.get("GITHUB_RUN_ID"),"api":33,"package":"com.dacaller.app","version_name":"0.15.0","version_code":24,
             "legacy_native_cases":40,"assistant_native_cases":4,"native_junit":prior["native_junit"],"runtime_denied_restarted_phase":runtime,
             "runtime_host_observations_sha256":host_observations,
+            "call_native_bar_contrast":native_call_bars,
             "prior_functional_pngs":272,"required_real_png_files":10,"total_functional_pngs":282,"sha256":{n:hashlib.sha256(p.read_bytes()).hexdigest() for n,p in sorted(images.items())},
             "proof_sha256":proofs,"original_modern_report_sha256":hashlib.sha256(one(modern_root,"modern-features-verification.json").read_bytes()).hexdigest(),
             "all_prior_gates_preserved":True,"full_visual_review":"NOT_ESTABLISHED_BY_THIS_AUTOMATIC_GATE","live_same_process_runtime_flag_revocation":"NOT_TESTED_PROCESS_MAY_BE_KILLED","physical_carrier_audio_verified":False,"matching_key_upgrade_verified":False}

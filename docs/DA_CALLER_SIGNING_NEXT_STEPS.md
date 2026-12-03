@@ -1,5 +1,11 @@
 # Remaining signing work after 0.12.0 — 2026-11-12
 
+## Actual same-key baseline proof — 3 December2026 UTC
+
+CI46963819643 on94d8673 succeeded after one bounded retry following Maven429 cooldown. It built and actually exercised the permanent-signed0.15/code24 APK, then built0.15.0-upgrade.test.1/code25 with the same existing key and performed real adb install-r on the disposable API33 emulator. Raw seed/verify/install/cleanup reports prove preservation of owned ContactsProvider raw/Data IDs and values, six typed settings, archive/unrelated-row hash, private sentinel/ownership journal and UID; cleanup and unchanged baseline bytes passed. This is concrete baseline-to-test-candidate proof, not a claim that future0.16 or old0.14 was tested.
+
+Root independently verified downloaded baseline bytes/signature and replayed the original9gates. Baseline1373145bytes SHA2560e5ca442dab3ddbc025a7ec7bfa3129e9826d1084691fd28a275a82d737b26ce, approved permanent cert c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe. All3 secrets are accepted; do not ask for re-upload or create another key. Independent owner backup is still unconfirmed. Full282 visual inspection found1failure/1incomplete capture, so publication and APK delivery remain closed. Changed source requires fresh native/upgrade/visual evidence. Concrete proof is retained separately from the unchanged fail-closed policy; no historical pin/guard was altered.
+
 ## Latest owner/CI state — 2 December2026,20UTC
 
 The owner confirms that `gh secret list` shows all3 repository Actions secrets uploaded. Do not request re-upload without a new demonstrated failure. CI46858627541 validate at55bd1c0 now passes permanent-key preparation, build/test/lint and actual APK signature verification. The downloaded native-failure candidate was independently verified with apksigner: approved public SHA256 `c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe`, RSA3072, exact APK SHA256 `44fe7e839358a55c09701865659c1b48f50e651c43577d62e103a00428d21a17`. Evidence: [retained-install repair](evidence/da-intelligence-0.15.0/dec02-retained-install/README.md).

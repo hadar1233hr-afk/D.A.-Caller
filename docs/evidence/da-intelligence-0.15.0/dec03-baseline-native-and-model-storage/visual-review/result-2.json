@@ -1,0 +1,565 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/signed_visual_2",
+  "review_date_utc": "2026-12-03",
+  "source_sha": "94d867374839afdb1562992c52d3e25ab3b81e9b",
+  "workflow_run_id": 46963819643,
+  "input_roster_sha256": "8ee1d597098b2b9b2a1a6a411257b842ca7ef8b243d73d65f697ef89df16b689",
+  "method": "Every NEW original PNG individually opened with view_image; no generated/montage substitute or unseen-frame inference. Index63 original opened twice to confirm contrast failure.",
+  "counts": {
+    "assigned": 68,
+    "reviewed": 68,
+    "passed": 67,
+    "failed": 1,
+    "unreviewed": 0
+  },
+  "results": [
+    {
+      "index": 0,
+      "file": "call-frost-light-more-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-frost-light-more-standard.png",
+      "sha256": "f477fce3ce94414bf3cfa6a9fd9e01d40d60d63e7ef0ae59d48e51df54917d08",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font."
+    },
+    {
+      "index": 1,
+      "file": "call-frost-light-normal-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-frost-light-normal-largefont.png",
+      "sha256": "020bc909b30b47386798841742b2456efcf622bb1e4384682c22fa30718011fe",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed."
+    },
+    {
+      "index": 2,
+      "file": "call-frost-light-normal-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-frost-light-normal-standard.png",
+      "sha256": "e87cd60a1ba110a0268db4bade244782978f4224f689062a9378a9aa53f71ffb",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed."
+    },
+    {
+      "index": 3,
+      "file": "call-graphite-dark-audio-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-audio-largefont.png",
+      "sha256": "ed99eff92b10502c1ee30889a429dc5c71180420ed36b9847fe0928008adeb0f",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font."
+    },
+    {
+      "index": 4,
+      "file": "call-graphite-dark-audio-longname-en.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-audio-longname-en.png",
+      "sha256": "6d68521eed3b2575442d8e0b8edfc706c089c4a5ab82e01e78085ca3c7adbbeb",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable."
+    },
+    {
+      "index": 5,
+      "file": "call-graphite-dark-audio-longname-he.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-audio-longname-he.png",
+      "sha256": "9215cba7b6289b18f32cb0a53c1eda940ee546905e07363e7eeb9fb110c67750",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable."
+    },
+    {
+      "index": 6,
+      "file": "call-graphite-dark-audio-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-audio-standard.png",
+      "sha256": "b1f46b8c08d562c2f27663754186e783273a314ffbf8ce8a2fdba2981221f6a4",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font."
+    },
+    {
+      "index": 7,
+      "file": "call-graphite-dark-keypad-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-keypad-largefont.png",
+      "sha256": "fed9f7cb9c452bca43b1839caa2cf8f53b34dc7cdaf14fa6c8886396d750af68",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed."
+    },
+    {
+      "index": 8,
+      "file": "call-graphite-dark-keypad-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-keypad-standard.png",
+      "sha256": "d09cd829ac1daa6a70b1d2d86e98db4d12c2c460b1a94d19ca476f7ca7dd4948",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed."
+    },
+    {
+      "index": 9,
+      "file": "call-graphite-dark-more-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-more-largefont.png",
+      "sha256": "01fdf772de4e52ba829b8e95bac3f1ab76bf4f1d54fa95b4ff08dcad32238482",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font."
+    },
+    {
+      "index": 10,
+      "file": "call-graphite-dark-more-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-more-standard.png",
+      "sha256": "4eba522972b7b63a653f444680d44800bb2a4eabd23167a1488296913e8f3976",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font."
+    },
+    {
+      "index": 11,
+      "file": "call-graphite-dark-normal-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-normal-largefont.png",
+      "sha256": "7a93e16ca442f03cc5011052addfd12c740289da19932452765ad0742f5feffe",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed."
+    },
+    {
+      "index": 12,
+      "file": "call-graphite-dark-normal-longname-en.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-normal-longname-en.png",
+      "sha256": "d018ddfc210d008db7fd83dea0d8fd1879d439293f9293301a32a78e1f5d23ad",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable."
+    },
+    {
+      "index": 13,
+      "file": "call-graphite-dark-normal-longname-he.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-normal-longname-he.png",
+      "sha256": "fb22581ea9502e5791cb5c92af3c51aa706baeee45c77f40dba5397118d26888",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable."
+    },
+    {
+      "index": 14,
+      "file": "call-graphite-dark-normal-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-normal-standard.png",
+      "sha256": "de8aeee180bdae45aed231871ef61fc57fb071b7e0c9ca28e0eeb7a5882b73fc",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed."
+    },
+    {
+      "index": 15,
+      "file": "call-graphite-light-audio-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-graphite-light-audio-largefont.png",
+      "sha256": "f7392578b2b940a8aec845f47e117feba27fe2414831036210ac667b5519ed3c",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font."
+    },
+    {
+      "index": 16,
+      "file": "call-graphite-light-audio-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-graphite-light-audio-standard.png",
+      "sha256": "d6925dd88c1c922a951f912e8c63a120f1e7ae5ae007ba983c86699dba473ca9",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font."
+    },
+    {
+      "index": 17,
+      "file": "call-graphite-light-keypad-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-graphite-light-keypad-largefont.png",
+      "sha256": "038ed8a7e7470189df965623c546b5833ead94613a7092a7bd93fc4ca4d4d89b",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed."
+    },
+    {
+      "index": 18,
+      "file": "call-graphite-light-keypad-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-graphite-light-keypad-standard.png",
+      "sha256": "835b0094e5880a76545a230c242a4fe9cc007b300da21cd074c2886709761a1b",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed."
+    },
+    {
+      "index": 19,
+      "file": "call-graphite-light-more-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-graphite-light-more-largefont.png",
+      "sha256": "ddfb79798d39ba97e77bfd312383822287ba98915ebad89ef020a47f1fb6ba17",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font."
+    },
+    {
+      "index": 20,
+      "file": "call-graphite-light-more-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-graphite-light-more-standard.png",
+      "sha256": "61bcf8a2f34e9c75e4ad29edf0dd4e410609a6223a6e89a87f5841b2f696932f",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font."
+    },
+    {
+      "index": 21,
+      "file": "call-graphite-light-normal-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-graphite-light-normal-largefont.png",
+      "sha256": "dc6ab90e5559c68751b89f0ec6a1bad1d4590ac419b10ca5450ef30753e251b8",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed."
+    },
+    {
+      "index": 22,
+      "file": "call-graphite-light-normal-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-graphite-light-normal-standard.png",
+      "sha256": "53faf6e3eb3f7d75b482138d01488859b7af48dccae918c968d21928ea25ddb9",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed."
+    },
+    {
+      "index": 23,
+      "file": "call-integration-notification-active-private-en.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-integration-notification-active-private-en.png",
+      "sha256": "146d05b41bd1cea5a6a5dc7397327b8e084791ee5cb6646326c0f636be884c73",
+      "result": "PASS",
+      "observation": "Actual Android call notification shows distinct caller/state text and separate native call/audio/end or answer actions; no app-content collision observed."
+    },
+    {
+      "index": 24,
+      "file": "call-integration-notification-active-private-he.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-integration-notification-active-private-he.png",
+      "sha256": "f23aa776328a9282b20b6838d6a32414bdc33b97ba072def1867241613b4a7c4",
+      "result": "PASS",
+      "observation": "Actual Android call notification shows distinct caller/state text and separate native call/audio/end or answer actions; no app-content collision observed."
+    },
+    {
+      "index": 25,
+      "file": "call-integration-notification-active-speaker-en.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-integration-notification-active-speaker-en.png",
+      "sha256": "c68e18fa8237f1c3f1e30f6883dbc9d4f3c74ab677faa0e8b5856314d3c981fc",
+      "result": "PASS",
+      "observation": "Actual Android call notification shows distinct caller/state text and separate native call/audio/end or answer actions; no app-content collision observed."
+    },
+    {
+      "index": 26,
+      "file": "call-integration-notification-active-speaker-he.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-integration-notification-active-speaker-he.png",
+      "sha256": "b3c16a4c2c1fae28f47d07ae2b293372e5416445ad3825f339dacb1992010eae",
+      "result": "PASS",
+      "observation": "Actual Android call notification shows distinct caller/state text and separate native call/audio/end or answer actions; no app-content collision observed."
+    },
+    {
+      "index": 27,
+      "file": "call-integration-notification-incoming-he.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-integration-notification-incoming-he.png",
+      "sha256": "f7390212ecea4af78b4d6120234db947624796059fa0d2973418ce7ca89bee06",
+      "result": "PASS",
+      "observation": "Actual Android call notification shows distinct caller/state text and separate native call/audio/end or answer actions; no app-content collision observed."
+    },
+    {
+      "index": 28,
+      "file": "call-integration-notification-outgoing-he.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-integration-notification-outgoing-he.png",
+      "sha256": "6f7caac4e4d306f341ff606fc4cc0d5ab3f2d928fb95c22ad1274675f7da566e",
+      "result": "PASS",
+      "observation": "Actual Android call notification shows distinct caller/state text and separate native call/audio/end or answer actions; no app-content collision observed."
+    },
+    {
+      "index": 29,
+      "file": "call-integration-return-contacts.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-integration-return-contacts.png",
+      "sha256": "b657b2428ee3c38fd671025a4aa796228489b735ca1d4a72220457daac827247",
+      "result": "PASS",
+      "observation": "Returned Hebrew contacts list, query, phone/star actions and bottom navigation remain visible and separate; long row labels use ellipsis."
+    },
+    {
+      "index": 30,
+      "file": "call-integration-return-settings.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-integration-return-settings.png",
+      "sha256": "d4d4c32f7bedc84d06f4dfe6d2a32cd88b2101a00a39be5a567c0fad2783f268",
+      "result": "PASS",
+      "observation": "Returned scrolled Hebrew Settings viewport has readable rows and separate bottom navigation; partial rows at scroll viewport edges are expected."
+    },
+    {
+      "index": 31,
+      "file": "call-ivory-dark-audio-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-audio-largefont.png",
+      "sha256": "2a55365f74e1149230c30b8fa3e62201b801707aecf644e02a56c8974a62c113",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font."
+    },
+    {
+      "index": 32,
+      "file": "call-ivory-dark-audio-longname-en.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-audio-longname-en.png",
+      "sha256": "dc954e16f445838bc33c57312e366ea7d28b1e475ac8965853dc206888b2f97e",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable."
+    },
+    {
+      "index": 33,
+      "file": "call-ivory-dark-audio-longname-he.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-audio-longname-he.png",
+      "sha256": "7c62f5fe4a073878e962b48227c1781ae2a01b8292e9dbd8a3d1423b4eebc083",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable."
+    },
+    {
+      "index": 34,
+      "file": "call-ivory-dark-audio-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-audio-standard.png",
+      "sha256": "c55999fb39dfa1c163b5ed948dab1d9e6cefdcb9f8c6e33b388b96f4e7e608f5",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font."
+    },
+    {
+      "index": 35,
+      "file": "call-ivory-dark-keypad-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-keypad-largefont.png",
+      "sha256": "97bfec6fb01d2c97884101daf8a3f5d8a5e8fbdde491782c4c0b98ae56017736",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed."
+    },
+    {
+      "index": 36,
+      "file": "call-ivory-dark-keypad-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-keypad-standard.png",
+      "sha256": "caa44071f2ace166783f1c36e25759fe47979ab2a1a1a9bd6370d17cb4ff24f7",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed."
+    },
+    {
+      "index": 37,
+      "file": "call-ivory-dark-more-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-more-largefont.png",
+      "sha256": "3c127efd282b83880b9c95991baebfefdfeffce291acbfcee9969ae89a1c2f9b",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font."
+    },
+    {
+      "index": 38,
+      "file": "call-ivory-dark-more-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-more-standard.png",
+      "sha256": "401e91daaaefd85d326789b24d409cc9cf50c6d11929b7a40de966fc0474ec5a",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font."
+    },
+    {
+      "index": 39,
+      "file": "call-ivory-dark-normal-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-normal-largefont.png",
+      "sha256": "dc93114d99fb80109ee0a2203344193f843ec013ed56acb5ed11f5e43787078c",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed."
+    },
+    {
+      "index": 40,
+      "file": "call-ivory-dark-normal-longname-en.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-normal-longname-en.png",
+      "sha256": "28b020a8160855e68e505d57b252d5cd3359c255f92b8aa3d95b58df171465ba",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable."
+    },
+    {
+      "index": 41,
+      "file": "call-ivory-dark-normal-longname-he.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-normal-longname-he.png",
+      "sha256": "13f9785003cb2a9124ae5d1c7c0b32f5625949b377d04b47aa0467d9288b0836",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable."
+    },
+    {
+      "index": 42,
+      "file": "call-ivory-dark-normal-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-normal-standard.png",
+      "sha256": "369f36c68388d39c766f6d0c3778a155f5bd21407bd0df2521f825cbc2692bee",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed."
+    },
+    {
+      "index": 43,
+      "file": "call-ivory-light-audio-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-ivory-light-audio-largefont.png",
+      "sha256": "176d0f8e94231038d95c40f07d10050df35cef95e377585a150105333434896a",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font."
+    },
+    {
+      "index": 44,
+      "file": "call-ivory-light-audio-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-ivory-light-audio-standard.png",
+      "sha256": "8d7aa352eb0c0bdf7881fd3d98a7066824e9298eba91adab58215be3906fdd7e",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font."
+    },
+    {
+      "index": 45,
+      "file": "call-ivory-light-keypad-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-ivory-light-keypad-largefont.png",
+      "sha256": "a017ce0cbf3e72b6378fb84ecd6617bd4294e5a5f1a3c8637183a7305c244ed5",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed."
+    },
+    {
+      "index": 46,
+      "file": "call-ivory-light-keypad-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-ivory-light-keypad-standard.png",
+      "sha256": "9d2d335e84ec551df0471b44f45f4d2baf29b7e4a198dfe6d2179dd1f08de473",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed."
+    },
+    {
+      "index": 47,
+      "file": "call-ivory-light-more-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-ivory-light-more-largefont.png",
+      "sha256": "33576b46c957df1ef69d1f678635022fea54e3b6ca037f2cd395ef9f8d959d5a",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font."
+    },
+    {
+      "index": 48,
+      "file": "call-ivory-light-more-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-ivory-light-more-standard.png",
+      "sha256": "faa3db41c10c86221f1d7886b33974c6e5c63cd8d7a5f84a950061d3932b3fb4",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font."
+    },
+    {
+      "index": 49,
+      "file": "call-ivory-light-normal-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-ivory-light-normal-largefont.png",
+      "sha256": "60032e585e856fac7c51f05abd22b498df83ab169a2ae24e8aa2c0a2978cb81d",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed."
+    },
+    {
+      "index": 50,
+      "file": "call-ivory-light-normal-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-ivory-light-normal-standard.png",
+      "sha256": "f2add18c4328cb6db62ec327959564f35016c6c7e17fc5b46c3b5785f7bda8a0",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed."
+    },
+    {
+      "index": 51,
+      "file": "call-pixel-dark-audio-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-audio-largefont.png",
+      "sha256": "95109bfaa0faab449b618df18bad726f2fb2c94d9e4e88e290f99cf0a62f5476",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font."
+    },
+    {
+      "index": 52,
+      "file": "call-pixel-dark-audio-longname-en.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-audio-longname-en.png",
+      "sha256": "204835ca2fb9ea80cd512c12d75da138fb8569bf3a0ccd786ba1bbaddb08f66b",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable."
+    },
+    {
+      "index": 53,
+      "file": "call-pixel-dark-audio-longname-he.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-audio-longname-he.png",
+      "sha256": "f0e0e34ff43bf4f3616263b26bc8ac0c3d2db5ccacbc3ad617934a6d83d0e04a",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable."
+    },
+    {
+      "index": 54,
+      "file": "call-pixel-dark-audio-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-audio-standard.png",
+      "sha256": "4bd10d495c10d872ddfd736c6722162dac1981e5ff6f778d676791988614cc98",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font."
+    },
+    {
+      "index": 55,
+      "file": "call-pixel-dark-keypad-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-keypad-largefont.png",
+      "sha256": "0385ac9fa89a9358c41ce033684e52c87c0135dab702ef9a53f7e5ed383d5074",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed."
+    },
+    {
+      "index": 56,
+      "file": "call-pixel-dark-keypad-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-keypad-standard.png",
+      "sha256": "bccc8e786ea3654a3d99e9f5f373f9665e0637b9ff9adea48a60042fe42536a7",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed."
+    },
+    {
+      "index": 57,
+      "file": "call-pixel-dark-more-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-more-largefont.png",
+      "sha256": "5e6ac9765d8bc554830f53f1b7cf4b3bc0ed21d2aacabbc690af6c3c3e2035b8",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font."
+    },
+    {
+      "index": 58,
+      "file": "call-pixel-dark-more-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-more-standard.png",
+      "sha256": "5942e048d68d4ba553a4fc18478e1ada745984d79a67582fd3b66cd8456bded6",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font."
+    },
+    {
+      "index": 59,
+      "file": "call-pixel-dark-normal-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-normal-largefont.png",
+      "sha256": "c8d3d1bdf4477dc67d97f2331fc5483ae511edaf86fb27a5ddf22100e7316aa2",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed."
+    },
+    {
+      "index": 60,
+      "file": "call-pixel-dark-normal-longname-en.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-normal-longname-en.png",
+      "sha256": "329ef6428688b317448f96a572c99b42c44bec356ccbb7c569dfe7116d03fa7e",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable."
+    },
+    {
+      "index": 61,
+      "file": "call-pixel-dark-normal-longname-he.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-normal-longname-he.png",
+      "sha256": "2b04d21b14771b504b57a4b1eb4ab0c2122231f705f9bdc740556e7f08093741",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable."
+    },
+    {
+      "index": 62,
+      "file": "call-pixel-dark-normal-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-normal-standard.png",
+      "sha256": "d5352b275aebdd04fdf37e679ad8e54f5f4d15fa2c05cd05207fcf4ed90143b6",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed."
+    },
+    {
+      "index": 63,
+      "file": "call-pixel-light-audio-english-no-bluetooth.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-pixel-light-audio-english-no-bluetooth.png",
+      "sha256": "d5793f6050e8b97a07200e7ba6834279308dec19fb19646e65994ba40926b494",
+      "result": "FAIL",
+      "observation": "Android Back/Home/Recents glyphs at the bottom navigation bar are white on a near-white background and barely visible. Reopened the original to confirm; neighboring light audio/keypad frames show readable gray navigation glyphs. The app audio-sheet text/actions themselves fit. Cause is not established by this visual review."
+    },
+    {
+      "index": 64,
+      "file": "call-pixel-light-audio-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-pixel-light-audio-largefont.png",
+      "sha256": "9f2f468c1505782760925a0778193319198b3749815e2781872d8a694b8183d0",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font."
+    },
+    {
+      "index": 65,
+      "file": "call-pixel-light-audio-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-pixel-light-audio-standard.png",
+      "sha256": "d698ff101e560a1ec036e9adbcd87d693b4ff176136ab68ee6b95429f268700b",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font."
+    },
+    {
+      "index": 66,
+      "file": "call-pixel-light-keypad-largefont.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-pixel-light-keypad-largefont.png",
+      "sha256": "6cfa6c857be9463c687ec5451834f3d4ed6afe0b77772ad4f95f793a782b75e9",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed."
+    },
+    {
+      "index": 67,
+      "file": "call-pixel-light-keypad-standard.png",
+      "relative_path": "ui-snapshots/DA-CALLER-snapshots/call-pixel-light-keypad-standard.png",
+      "sha256": "0b395d5fa8b122a269aa90a5f29a8623e693f367b1af76927e411126be776b27",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed."
+    }
+  ],
+  "full_282_frame_visual_approval": false,
+  "functional_native_or_device_claim": false,
+  "publication_allowed": false
+}

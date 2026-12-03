@@ -1,0 +1,20 @@
+{
+  "reviewed94_failure": {
+    "sha256": "d5793f6050e8b97a07200e7ba6834279308dec19fb19646e65994ba40926b494",
+    "status_pixels": 249,
+    "navigation_button_pixels": [
+      0,
+      0,
+      0
+    ]
+  },
+  "historical55_readable": {
+    "sha256": "31841c1936c4234d53a86ffc2a2b82ac1d92ef60a19b682fbbea2c9eb5eff463",
+    "status_pixels": 257,
+    "navigation_button_pixels": [
+      328,
+      468,
+      480
+    ]
+  }
+}
