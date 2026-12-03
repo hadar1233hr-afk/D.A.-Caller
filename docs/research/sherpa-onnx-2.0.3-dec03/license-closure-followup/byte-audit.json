@@ -1,0 +1,219 @@
+{
+  "actual_exact_blob_documents": 34,
+  "new_documents": [
+    {
+      "path": "upstream/csukuangfj/kaldi-native-fbank/v1.23.1/cmake/eigen.cmake",
+      "bytes": 1409,
+      "sha256": "8239d74b44e37e1bb05be2e1c86f6b1e931f0daca93b325fb2e0b6d6e996b2ed",
+      "git_blob_verified": true
+    },
+    {
+      "path": "upstream/csukuangfj/kaldi-hmm-gmm/v1.2.1/cmake/eigen.cmake",
+      "bytes": 1307,
+      "sha256": "462fe54139904f73f57c65214d771e833dbe88e4935d7764937b0fc018212243",
+      "git_blob_verified": true
+    },
+    {
+      "path": "upstream/k2-fsa/sherpa-onnx/38016c6e0622e90bf417c35e8b47e0eb805af417/.github/workflows/android.yaml",
+      "bytes": 10541,
+      "sha256": "be31f04f0dd0c4adc64dd231b442e6d9c5eb30b5b00922618b4a9d68b3668929",
+      "git_blob_verified": true
+    },
+    {
+      "path": "upstream/k2-fsa/sherpa-onnx/38016c6e0622e90bf417c35e8b47e0eb805af417/.github/workflows/android-fdroid-reproducible-aar.yaml",
+      "bytes": 5724,
+      "sha256": "cf58f1afc9195d5a91d0d5fff46713782385dd938693f38a88afcecf6feb391b",
+      "git_blob_verified": true
+    },
+    {
+      "path": "upstream/csukuangfj/onnxruntime-libs/v1.28.2/README.md",
+      "bytes": 469,
+      "sha256": "4d8ebc3d1bd04fad61b32bfa191e4248fc132438cf5666400cbfdd6a24fd51ee",
+      "git_blob_verified": true
+    },
+    {
+      "path": "upstream/k2-fsa/sherpa-onnx/38016c6e0622e90bf417c35e8b47e0eb805af417/build-android-arm64-v8a.sh",
+      "bytes": 9750,
+      "sha256": "3dc0e938694ba3d570aca1e629c8ddad4adb3cdc3f669c14b3295eefba79954a",
+      "git_blob_verified": true
+    },
+    {
+      "path": "upstream/k2-fsa/sherpa-onnx/38016c6e0622e90bf417c35e8b47e0eb805af417/android/fdroid-reproducible-builds.md",
+      "bytes": 4998,
+      "sha256": "2ff13c7b7b41a295ce9da78a4e9ff411ac1d4d34dee4b37ba969adef8129027f",
+      "git_blob_verified": true
+    },
+    {
+      "path": "upstream/csukuangfj/onnxruntime-libs/5cc3d2e84d9eade2562cf29a93fa3a520a75ca57/.github/workflows/android-shared.yaml",
+      "bytes": 7470,
+      "sha256": "6d62d67c90d582dccef81b5b963c38eac02926e91e9bbecbb10fc873dd74399b",
+      "git_blob_verified": true
+    }
+  ],
+  "previous_exact_blob_audit": {
+    "actual_source_documents": 26,
+    "git_blob_matches_verified": true,
+    "documents": [
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/cmake/kaldi-native-fbank.cmake",
+        "bytes": 2835,
+        "sha256": "5e537447422ce9714a25f89c685b72cca33933e381e18c4704c4826b7e199dd1",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/cmake/utf8proc.cmake",
+        "bytes": 4831,
+        "sha256": "896c50491a365882ccdcbfd3c1af00140814591468d2182f5bff4ae02e22d0ed",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/cmake/kaldi-decoder.cmake",
+        "bytes": 2503,
+        "sha256": "d8331396a7219e10680c8ea763f91f490b987b1d1347552563f27acec11179d6",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/cmake/kaldi-hmm-gmm.cmake",
+        "bytes": 2648,
+        "sha256": "68aa5c1ddd00734da05ff0eaa96d9990ba8f7c10016414b8629c2bf5fa2caa69",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/cmake/simple-sentencepiece.cmake",
+        "bytes": 8113,
+        "sha256": "9cdda9bd30bdde64c4c266c3530b42f98250ceedb8e1e670766bb179428e46fb",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/cmake/kaldi-native-io.cmake",
+        "bytes": 2490,
+        "sha256": "dcccc8c34cdeff21c78402daae7c61c6edbeee6877b37e1564fd5745b7f9ce05",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/cmake/kissfft.cmake",
+        "bytes": 3542,
+        "sha256": "5fa598097442d43c03dadd1b74373176e991f88cb4b1de253b530a5cc0a855e7",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/cmake/openfst.cmake",
+        "bytes": 2894,
+        "sha256": "7a5393bcae65454d2f32b685fd91f2ee7ca9611b75c8fad2f1a120a51386eb83",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/cmake/kaldifst.cmake",
+        "bytes": 2536,
+        "sha256": "c6e9bdf7480892f72743e8921bc54a34e21eaf21c266f53501bb346a17b1195f",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/cmake/json.cmake",
+        "bytes": 1362,
+        "sha256": "91a26bbf5ccc2cae46e84558744a0e010736408b52c762129c151c335dc8bb19",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/cmake/hclust-cpp.cmake",
+        "bytes": 1987,
+        "sha256": "cc015c3362fc112dbbbf5aee3035781dc50fc2c77d467f183013acc98f286847",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/csukuangfj/kaldi-native-fbank/v1.23.1/LICENSE",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/JuliaStrings/utf8proc/v2.12.0/LICENSE.md",
+        "bytes": 5125,
+        "sha256": "3b510150d34f248a221bb88e1d811238d6c6c18b51231822c42974c39bb07256",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/k2-fsa/kaldi-decoder/v0.4.0/LICENSE",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/csukuangfj/kaldi-hmm-gmm/v1.2.1/LICENSE",
+        "bytes": 11728,
+        "sha256": "a682d6efd1ee5dee08a8e405c233c2c198ea70ae0718129daa83ab58cfe31c5d",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/pkufool/simple-sentencepiece/v0.7/LICENSE",
+        "bytes": 11357,
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/csukuangfj/kaldi_native_io/v1.23.2/LICENSE",
+        "bytes": 11728,
+        "sha256": "a682d6efd1ee5dee08a8e405c233c2c198ea70ae0718129daa83ab58cfe31c5d",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/mborgerding/kissfft/febd4caeed32e33ad8b2e0bb5ea77542c40f18ec/COPYING",
+        "bytes": 246,
+        "sha256": "a2840585f8411be8e6826a31ef15ae65c950bd74a2437a73b013398a934ad0c6",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/csukuangfj/openfst/v1.8.5-2026-07-09/COPYING",
+        "bytes": 559,
+        "sha256": "4300529197035fd3452350718a0b8cee984e9412c9932d7f35fcde849fc97a4b",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/k2-fsa/kaldifst/v1.9.0/LICENSE",
+        "bytes": 11728,
+        "sha256": "a682d6efd1ee5dee08a8e405c233c2c198ea70ae0718129daa83ab58cfe31c5d",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/nlohmann/json/v3.12.0/LICENSE.MIT",
+        "bytes": 1076,
+        "sha256": "46a65cffd1ea955132d95a8dd921640714a8d6b537d2e4e482d31145ae95b603",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/csukuangfj/hclust-cpp/2026-02-25/LICENSE",
+        "bytes": 1483,
+        "sha256": "e361d842da1d290351860ad6dcce2673a1e42e4f873a3ae1ff4eb92c6adaa882",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/mborgerding/kissfft/febd4caeed32e33ad8b2e0bb5ea77542c40f18ec/LICENSES/BSD-3-Clause",
+        "bytes": 1830,
+        "sha256": "4d6bcab46f27d6d0c878e8305d4bdcfe040d52bf6656b9771f04c9fb9902c0ed",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/pkufool/simple-sentencepiece/v0.7/CMakeLists.txt",
+        "bytes": 2315,
+        "sha256": "926695f5eb4692023960083d811428bd1486c4e7609666ee07e2b40a9102ac39",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/csukuangfj/kaldi-hmm-gmm/v1.2.1/CMakeLists.txt",
+        "bytes": 3522,
+        "sha256": "7b68f5f90159cce557247ad27180b7c58cbd27af2c8dd9ecf29e167a8016de51",
+        "git_blob_verified": true
+      },
+      {
+        "path": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/csukuangfj/kaldi-native-fbank/v1.23.1/CMakeLists.txt",
+        "bytes": 3984,
+        "sha256": "f162de97cdea13b2347cf11e56f70e194ec85e2b87bc40712bccb392b73489c7",
+        "git_blob_verified": true
+      }
+    ],
+    "binary_provenance_verified": false,
+    "complete_license_closure": false
+  },
+  "complete_license_closure": false,
+  "binary_provenance_verified": false
+}

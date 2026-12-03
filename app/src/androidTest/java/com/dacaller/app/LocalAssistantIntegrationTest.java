@@ -248,9 +248,27 @@ public final class LocalAssistantIntegrationTest extends InstrumentationTestCase
  private boolean hasText(View v,String expected){if(v instanceof TextView&&((TextView)v).getText().toString().contains(expected))return true;
   if(v instanceof ViewGroup)for(int n=0;n<((ViewGroup)v).getChildCount();n++)if(hasText(((ViewGroup)v).getChildAt(n),expected))return true;return false;}
  private boolean textInWindows(String expected){for(View root:WindowInspector.getGlobalWindowViews())if(root.isShown()&&hasText(root,expected))return true;return false;}
+ private void geometryFailure(View view,AssertionError failure){
+  try{AtomicReference<String> diagnostic=new AtomicReference<>();ui(()->{
+   // Only numeric geometry/ownership flags: never dump view text, contacts or queries.
+   StringBuilder out=new StringBuilder("target_present=").append(view!=null).append('\n');
+   if(view!=null){View root=view.getRootView();int[] xy=new int[2];view.getLocationOnScreen(xy);Rect visible=new Rect();boolean hasVisible=view.getGlobalVisibleRect(visible);
+    out.append("target_identity=").append(System.identityHashCode(view)).append(" attached=").append(view.isAttachedToWindow()).append(" shown=").append(view.isShown())
+     .append(" window_focus=").append(view.hasWindowFocus()).append(" layout_requested=").append(view.isLayoutRequested()).append(" root_layout_requested=").append(root.isLayoutRequested())
+     .append(" physical=").append(new Rect(xy[0],xy[1],xy[0]+view.getWidth(),xy[1]+view.getHeight()).toShortString()).append(" global_visible=").append(hasVisible).append(':').append(visible.toShortString()).append('\n');
+    AccessibilityNodeInfo node=view.createAccessibilityNodeInfo();if(node!=null)try{Rect ax=new Rect();node.getBoundsInScreen(ax);out.append("ax_window=").append(node.getWindowId()).append(" ax_bounds=").append(ax.toShortString()).append('\n');}finally{node.recycle();}
+   }
+   View currentEnd=callScreen==null?null:find(callScreen.getWindow().getDecorView(),"call-end");
+   out.append("current_end_present=").append(currentEnd!=null).append(" current_end_identity=").append(currentEnd==null?0:System.identityHashCode(currentEnd))
+    .append(" target_is_current_end=").append(view!=null&&view==currentEnd).append(" same_owned_call=").append(ownedCall!=null&&ownedCall==PhoneSessionService.current)
+    .append(" owned_call_state=").append(ownedCall==null?-1:ownedCall.getState()).append('\n');
+   for(AccessibilityWindowInfo window:getInstrumentation().getUiAutomation().getWindows())try{out.append("window=").append(window.getId()).append(" focused=").append(window.isFocused()).append(" active=").append(window.isActive()).append('\n');}finally{window.recycle();}
+   diagnostic.set(out.toString());
+  });write("assistant-geometry-failed-"+getName()+".txt",diagnostic.get());}catch(Throwable diagnostic){failure.addSuppressed(diagnostic);}
+ }
  private Rect geometry(View view)throws Exception{
   AtomicReference<Rect> last=new AtomicReference<>(),accepted=new AtomicReference<>();
-  await(()->{AtomicReference<Rect> candidate=new AtomicReference<>();ui(()->{
+  try{await(()->{AtomicReference<Rect> candidate=new AtomicReference<>();ui(()->{
    if(!view.isShown()||!view.isAttachedToWindow()||!view.hasWindowFocus()||view.isLayoutRequested()||view.getRootView().isLayoutRequested()||view.getWidth()<=0||view.getHeight()<=0)return;
    int[] xy=new int[2],rs=new int[2],rw=new int[2];view.getLocationOnScreen(xy);View root=view.getRootView();root.getLocationOnScreen(rs);root.getLocationInWindow(rw);
    Rect physical=new Rect(xy[0],xy[1],xy[0]+view.getWidth(),xy[1]+view.getHeight()),visible=new Rect();
@@ -261,6 +279,17 @@ public final class LocalAssistantIntegrationTest extends InstrumentationTestCase
     }finally{window.recycle();}
    }finally{node.recycle();}
   });Rect r=candidate.get();if(r==null){last.set(null);return false;}if(!r.equals(last.get())){last.set(r);return false;}accepted.set(r);return true;},"Native target must have full stable exact physical/global/AX bounds");return accepted.get();
+  }catch(AssertionError failure){geometryFailure(view,failure);throw failure;}
+ }
+ private View activeOwnedCallEnd()throws Exception{
+  // Telecom replaces the dock on DIALING -> ACTIVE. Resolve its current button
+  // only after that actual transition; a detached earlier View cannot recover.
+  await(()->{assertSame("Keep the exact confirmed call",ownedCall,PhoneSessionService.current);
+   assertTrue("Keep its exact session token",PhoneSessionService.commandMatches(ownedCall,ownedToken));
+   return ownedCall.getState()==Call.STATE_ACTIVE;},"Confirmed emulator call must actually become ACTIVE before the hangup proof");
+  AtomicReference<View> current=new AtomicReference<>();ui(()->{assertNotNull(callScreen);assertFalse(callScreen.isFinishing());assertFalse(callScreen.isDestroyed());
+   assertSame(ownedCall,PhoneSessionService.current);assertEquals(Call.STATE_ACTIVE,ownedCall.getState());assertTrue(PhoneSessionService.commandMatches(ownedCall,ownedToken));
+   current.set(find(callScreen.getWindow().getDecorView(),"call-end"));assertNotNull(current.get());});return current.get();
  }
  private void reveal(View view)throws Exception{ui(()->view.requestRectangleOnScreen(new Rect(0,0,view.getWidth(),view.getHeight()),true));settle();}
  private JSONObject responseVisibility(TextView response)throws Exception{
@@ -385,10 +414,12 @@ public final class LocalAssistantIntegrationTest extends InstrumentationTestCase
   confirmedCall=true;tap(requireTag("assistant_confirm_call"));await(()->PhoneSessionService.current!=null&&PhoneSessionService.current.getDetails()!=null&&PhoneSessionService.current.getDetails().getHandle()!=null,"Confirmed production action must reach Android Telecom");
   ownedCall=PhoneSessionService.current;assertEquals(FIRST,ownedCall.getDetails().getHandle().getSchemeSpecificPart());assertTrue(ownedCall.getState()==Call.STATE_DIALING||ownedCall.getState()==Call.STATE_CONNECTING||ownedCall.getState()==Call.STATE_ACTIVE);
   CallIslandState state=PhoneSessionService.islandSnapshot();assertNotNull(state);ownedToken=state.token;assertTrue(PhoneSessionService.commandMatches(ownedCall,ownedToken));
-  await(()->callScreen!=null&&find(callScreen.getWindow().getDecorView(),"call-end")!=null,"Actual production call screen required");capture("assistant-real-call-confirmed.png");
-  tap(find(callScreen.getWindow().getDecorView(),"call-end"));await(()->ownedCall.getState()==Call.STATE_DISCONNECTED&&PhoneSessionService.current==null&&PhoneSessionService.instance==null,"Native hangup must end exact owned call");
+  await(()->callScreen!=null&&find(callScreen.getWindow().getDecorView(),"call-end")!=null,"Actual production call screen required");
+  Rect confirmedEndBounds=geometry(activeOwnedCallEnd());capture("assistant-real-call-confirmed.png");
+  tap(activeOwnedCallEnd());await(()->ownedCall.getState()==Call.STATE_DISCONNECTED&&PhoneSessionService.current==null&&PhoneSessionService.instance==null,"Native hangup must end exact owned call");
   await(()->newOutgoingRows().length()==1,"Telecom must persist exactly one real outgoing row");JSONArray rows=newOutgoingRows();assertEquals(FIRST,rows.getJSONObject(0).getString("number"));
   result=base("Explicit native confirmation -> production dialFromList -> actual Android Telecom").put("palette",actualPalette).put("number",FIRST).put("telecom_handle",FIRST).put("token",ownedToken)
-   .put("actual_outgoing_rows",rows).put("no_call_before_confirmation",true).put("same_call_ended_by_native_button",true).put("exactly_one_confirmed_call",true).put("amoled",true).put("rtl",true);
+   .put("actual_outgoing_rows",rows).put("no_call_before_confirmation",true).put("same_call_ended_by_native_button",true).put("exactly_one_confirmed_call",true).put("amoled",true).put("rtl",true)
+   .put("active_owned_call_verified_before_end",true).put("confirmed_end_bounds_before_capture",confirmedEndBounds.toShortString());
  }
 }

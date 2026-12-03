@@ -1,5 +1,17 @@
 # Remaining signing work after 0.12.0 — 2026-11-12
 
+## Latest3December native status — permanent identity accepted, release closed
+
+31bb648/CI47125337937 validates the actual downloaded APK against the approved
+c48c08f7…efd4fe permanent certificate and passes542host cases. Its main native
+suite fails1of44 at assistant end-button geometry; restarted denied, model-center
+and upgrade phases did not execute. Current synchronization repair is locally
+built/tested/linted; fresh native/upgrade/visual proof is required. No APK from
+this failed run is approved for delivery or publication. Do not request the
+already-accepted secrets again or create another key. Independent private owner
+backup remains unconfirmed. Prior actual same-key code24->testcode25 proofs stay
+scoped to their own tested bytes, never to this failed source or future0.16.
+
 ## c055 automated evidence audited; new model screen pending — 3 December2026 UTC
 
 c055a4b/CI47065151401 passed523host,44main native plus restarted-denied/restoration/nine gates and actual same-keycode24->testcode25 upgrade/data preservation/cleanup. Independent actual SDK verification/pulled-byte equality: baseline1386397bytes/SHA256a7102c040ba144fb946bbe173e0fade746e852b23b4988fe74ed39b445cb803c, approved c48c08f7…efd4fe. No fresh fullvisual review or delivery of those bytes is claimed. The db4 test-only link was already actually delivered in the prior final; do not resend it. All3secrets accepted; owner-private independent backup still unconfirmed. New model-status/file-inspection UI requires its own CI/native/new visual proof; previous signing/upgrade evidence cannot authorize changed bytes. Historical policy/pins remain unchanged and official publication closed. See [model-center evidence](evidence/da-intelligence-0.15.0/dec03-model-center-local/README.md).

@@ -1,5 +1,30 @@
 # DA CALLER continuation state
 
+## 3 December2026 — actual native transition failure and bounded repair
+
+CI47125337937/31bb648 completed FAILURE: validate542host/50classes,
+160CI+68business/signing PASS; Android main43/44. Only the assistant confirmed
+call's end-button geometry failed. Original44-case JUnit/raw failing-case logcat
+and both actual screenshots were downloaded, digest/CRC checked and retained in
+[dec03-native-call-transition](evidence/da-intelligence-0.15.0/dec03-native-call-transition/README.md).
+The connecting frame is incomplete; the later ACTIVE frame has full controls.
+Raw DIALING->ACTIVE transition and production dock replacement support a stale
+target hypothesis; no original per-view attachment/AX dump exists. Current
+test repair waits exact owned Call/token ACTIVE, resolves the current end for
+strict geometry/capture and again for native touch, and retains safe numeric
+failure diagnostics. Original geometry/44IDs/nine verifiers/signing/upgrade
+guards remain. Actual20focused host/all5styles regression,160tooling/builds/
+lint0errors19warnings PASS; fresh full host/native/denied/restoration/model-center/
+upgrade and actual visual review are still pending. The model-center phase has
+not executed and no new APK may be delivered from this failed run.
+
+34 exact public engine source/notice documents were collected and Git-blob
+verified; see research/sherpa-onnx-2.0.3-dec03/license-closure-followup. Complete
+binary/dependency license closure, ELCH/model identity/license/tokens, real
+import/download/engine/Hebrew inference/8GB proof remain open. Existing permanent
+secrets are accepted; owner-independent backup remains unconfirmed and official
+publication remains blocked. Last delivered db4 test APK must not be resent.
+
 ## Model status/file-inspection screen; fresh native phase pending — 2026-12-03 UTC
 
 Remote parent c055a4b904cf61f468c9c71e71f34d2ce1c2b04a / CI47065151401 actually succeeds523host/48classes,154CItooling+68business,44native + restarted-denied/restoration,9gates/282automaticPNGs and same-permanent-key baselinecode24 -> test-onlycode25 upgrade/data preservation/cleanup. An independent auditor downloaded/checked all3archives, actual APK/candidate and pulled installed bytes/signatures, raw protocols and clean c055 nine-gate replay. Baseline1386397bytes/SHA256a7102c040ba144fb946bbe173e0fade746e852b23b4988fe74ed39b445cb803c; candidate1386413bytes/SHA2561eb2f89f51bffd9144c9d6519bb54f316465f25c8eba87b973777ba2afa52c12. Approved c48c08f7…efd4fe, no new key/re-upload. No fresh full c055 visual review or delivery. The last test APK link was actually sent in the previous final: db4b543/artifact15679896834/aba0e12c…e99922; do not resend or attach that proof to newer bytes. Backup/fullvisual/publication remain unconfirmed/closed.

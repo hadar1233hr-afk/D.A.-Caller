@@ -96,6 +96,18 @@ public class CallScreenActivityTest {
    }
   }
  }
+ @Test public void dialingToActiveReplacesTheDockAndCurrentHangupStillEndsTheSameCall(){
+  for(String theme:CallThemes.IDS){
+   clearInvocations(call);preferences.edit().putString("call_theme",theme).commit();when(call.getState()).thenReturn(Call.STATE_DIALING);
+   CallScreenActivity activity=open();View dialingEnd=tagged(activity,"call-end");assertNotNull(theme,dialingEnd);
+   when(call.getState()).thenReturn(Call.STATE_ACTIVE);PhoneSessionService.notifyViews();
+   org.robolectric.Shadows.shadowOf(android.os.Looper.getMainLooper()).idle();
+   View activeEnd=tagged(activity,"call-end");assertNotNull(theme,activeEnd);
+   assertNotSame("The connecting screen's View cannot be retained across Telecom's state transition: "+theme,dialingEnd,activeEnd);
+   assertSame(call,PhoneSessionService.current);verify(call,never()).disconnect();assertTrue(activeEnd.performClick());verify(call).disconnect();
+   controller.pause().stop().destroy();controller=null;
+  }
+ }
  @Test public void emergencyCallControlsHaveCallEndAction(){
   when(call.getState()).thenReturn(Call.STATE_DIALING);
   CallScreenActivity activity=open();

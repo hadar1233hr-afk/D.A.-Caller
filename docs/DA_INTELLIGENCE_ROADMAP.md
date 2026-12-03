@@ -10,6 +10,16 @@ Owner explicitly authorized implementation on 2026-11-26 after receiving the 0.1
 
 ## Phase 1 in progress
 
+Newest actual31bb648/CI47125337937:542host validation/signing PASS but43/44main
+native; assistant confirmed-call geometry failed during the observed Telecom
+DIALING->ACTIVE transition. The restarted denied/model-center/upgrade phases
+did not run. Current bounded same-owned-active-call/current-end synchronization
+and numeric-only failure diagnostics retain all original geometry/44IDs/nine
+gates;20focusedhost/all5styles transition case,160tooling/builds/lint PASS, fresh
+native/visual pending. No300frame/model-center/inference/newAPK claim. See
+dec03-native-call-transition and the34document license-closure-followup audit;
+complete engine binary/model/license/inference proof remains open.
+
 Current model-center slice is implemented: nonexported Settings screen, actual asynchronous private-slot status, generation-bound confirmed deletion and read-only SAF file inspection with bounds/EOF SHA/cancellation/lifecycle protection. Import/download/catalog/real-format validation and engines remain unavailable; prefix detection never means readiness. Actual542host/50classes+196Python/builds/lint0err19warn PASS. Separate model-center native phase is implemented but NOT executed: original44/nine gates preserved,13newchecks/18PNGs after airplane/WiFi/font setup/restoration; manual DocumentsUI/real-model import/inference/8GB remain unproved. See dec03-model-center-local. c055 parent CI47065151401 independently audited PASS44/denied/upgrade, no fresh fullvisual claim or new APK delivery; do not resend the already-delivered db4 test APK.
 
 Latest actual checkpoint: db4b543/CI47020354420 succeeds520host/48classes,44main native + restarted denied/restoration,9gates/282PNGs and permanent same-key baselinecode24 -> test-onlycode25 install-r with exact test-data/UID preservation and cleanup. Independent downloaded/installed byte/signature/raw-protocol/gate replay PASS. All282originals actually viewed:276PASS +6app-content passes with explicit stocknotification-shade navigation-contrast caveats,0app-contentfail/0unreviewed; no blanket fullvisual/official-release approval. Both prior app-owned callbar/deniedfeedback defects are fixed. Owner backup remains unconfirmed. Following source additionally binds import confirmation to the displayed generation before opening sources;29focused storage cases and full local523host/48classes+190Python/debug+Androidtest/lint0err19warn pass; fresh new-source CI remains required. See dec03-tested-permanent-baseline.
