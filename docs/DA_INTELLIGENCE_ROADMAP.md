@@ -10,6 +10,16 @@ Owner explicitly authorized implementation on 2026-11-26 after receiving the 0.1
 
 ## Phase 1 in progress
 
+3Dec22UTC: c7390da CIattempt2 blocked at Robolectric SDK HTTP429 (85/543pass,
+458bootstrapfailures,0skip). Verified public four-SDK cache/CI-only offline
+workers now actually pass543host/177tooling/68business/builds/lint0err19warn
+locally without registry requests. App/old9/signing/upgrade unchanged. Save
+checkpoint; do not advance PR8/triggerCI before chosen23:06:57UTC backoff and
+fresh noactive/HEAD check. Actualad2 visual282review now complete274PASS+8
+explicit OSshade caveats, no blanketGO. Fresh CI/model18/upgrade remain open.
+Real external model import/download/engine/inference/ELCH/license/8GB work
+still pending; no capability or release claim. See dec03-robolectric-cache.
+
 Newestad2c03f/CI47131214716 actually passes543host/44main native/restarted denied
 and restoration, with9independently replayed gates/282automatic PNGs. Model
 instrumentation/18captures and upgrade did not execute: direct airplane setup

@@ -1,5 +1,18 @@
 # Remaining signing work after 0.12.0 — 2026-11-12
 
+## Latest3December22UTC — offline build is not new permanent-signing proof
+
+Current c7390da/CI47137866298attempt2 is blocked at runtime-SDK HTTP429;
+no new permanent APK/native/upgrade executed. The CI-only cache repair now
+actually passes543host/177tooling/68business/builds/lint0err19warn offline;
+all app/signing/pins/upgrade unchanged. Local debug signing does not prove
+the permanent key. Existing permanent-signed ad2 APK remains independently
+verified; its282-frame review is now complete with8explicit Android shade
+caveats and no blanketvisualGO. Fresh CI/model18/upgrade and independent
+owner backup still required before publication. Do not re-upload accepted
+secrets or generate a key. See the
+[checkpoint and cooldown boundary](evidence/da-intelligence-0.15.0/dec03-robolectric-cache/README.md).
+
 ## Latest3December — actual44/44, publication still closed
 
 ad2c03f/CI47131214716 passes543host and actual44main+restarteddenied/restoration,

@@ -1,5 +1,26 @@
 # DA CALLER continuation state
 
+## 3December22UTC — actual offline543; public runtime SDK cache checkpoint
+
+Latest actual c7390da/CI47137866298attempt2 FAILURE reports543host cases:
+85PASS/458runtime-SDK HTTP429/0skip; native/model/upgrade did not execute.
+New CI-only verified four-jar cache and offline Test-worker configuration
+actually pass543uniquehost/50classes,177tooling including13new contracts,
+68business, debug+Androidtest builds and lint0errors/19warnings. All76Gradle
+tasks were rerun offline; no registry request or newCI. App/old9/signing/pins/
+upgrade unchanged. Save GitHub commit/checkpoint without advancing PR8 until
+selected23:06:57UTC backoff, then freshHEAD/noactive check and one CI; no gate
+skip, endpoint switch or rate-limit bypass. Read [actual evidence and exact next
+step](evidence/da-intelligence-0.15.0/dec03-robolectric-cache/README.md).
+
+The actualad2 full282-original visual review is now completed:274PASS plus8
+app-content passes with explicit Android shade-navigation contrast caveats.
+Fullledger retained; no blanketvisualGO/connecting-layout/model18/upgrade proof.
+This supersedes only the earlier incomplete-review checkpoint. No new APK
+delivery/release or owner-backup confirmation. Optional external model import,
+downloads/format/engine/inference/ELCH license/8GB proof remain open. No changes
+to schedule, PR7, other products or existing permanent key/secrets.
+
 ## 3 December2026 — actual44/44 and denied/restoration; model host setup repair
 
 ad2c03f/CI47131214716 completed FAILURE only after actual543host/50classes,

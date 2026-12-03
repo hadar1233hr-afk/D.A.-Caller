@@ -30,6 +30,9 @@ on:
       - 'scripts/verify-model-center-native.py'
       - 'scripts/verify-upgrade-baseline-015.py'
       - 'scripts/verify-native-retained-install.py'
+      - 'scripts/prepare-robolectric-sdk.py'
+      - 'scripts/robolectric-sdk-lock.json'
+      - 'scripts/robolectric-offline.init.gradle'
       - 'docs/evidence/callback-business-2026-11-04/**'
       - 'docs/DA_CALLER_SIGNING_POLICY.json'
       - 'docs/evidence/2026-10-25/**'
@@ -68,6 +71,9 @@ on:
       - 'scripts/verify-model-center-native.py'
       - 'scripts/verify-upgrade-baseline-015.py'
       - 'scripts/verify-native-retained-install.py'
+      - 'scripts/prepare-robolectric-sdk.py'
+      - 'scripts/robolectric-sdk-lock.json'
+      - 'scripts/robolectric-offline.init.gradle'
       - 'docs/evidence/callback-business-2026-11-04/**'
       - 'docs/DA_CALLER_SIGNING_POLICY.json'
   workflow_dispatch:
@@ -131,8 +137,24 @@ jobs:
           set -euo pipefail
           mkdir -p app/build/tooling-checks
           python3 -m unittest discover -s scripts/business-directory -p 'test_*.py' -v 2>&1 | tee app/build/tooling-checks/business-data-tests.txt
+      - name: Restore public Robolectric test SDKs (no signing material)
+        id: robolectric-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/da-caller-robolectric-sdk
+          key: da-caller-robolectric-4.14.1-${{ runner.os }}-${{ hashFiles('scripts/robolectric-sdk-lock.json') }}
+      - name: Verify test SDK cache; one attempt per missing jar
+        run: python3 scripts/prepare-robolectric-sdk.py --cache-dir "$RUNNER_TEMP/da-caller-robolectric-sdk" --report app/build/tooling-checks/robolectric-sdk.json --allow-download
+      - name: Save only verified public test SDKs in the trusted repository scope
+        if: steps.robolectric-cache.outputs.cache-hit != 'true' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/da-caller-robolectric-sdk
+          key: ${{ steps.robolectric-cache.outputs.cache-primary-key }}
       - name: Build, test and lint DA CALLER only
-        run: ./gradlew --no-daemon :app:testDebugUnitTest :app:lintDebug :app:assembleDebug
+        env:
+          DA_CALLER_ROBOLECTRIC_SDK_DIR: ${{ runner.temp }}/da-caller-robolectric-sdk
+        run: ./gradlew --no-daemon -I scripts/robolectric-offline.init.gradle :app:testDebugUnitTest :app:lintDebug :app:assembleDebug
       - name: Verify APK identity, version and signature
         id: metadata
         shell: bash
