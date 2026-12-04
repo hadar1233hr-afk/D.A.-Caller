@@ -1,0 +1,1701 @@
+{
+  "source_sha": "55bd1c044d142ca72c90fb533c92a55f27e3c027",
+  "artifact_id": 15644506907,
+  "workflow_run_id": 46858627541,
+  "actual_original_pngs_opened": 281,
+  "passed": 280,
+  "failed": 1,
+  "unreviewed_present_frames": 0,
+  "missing_required_frame": "assistant-runtime-permissions-denied.png",
+  "required_matrix_size": 282,
+  "full_visual_approval": false,
+  "files": {
+    "modern-archive-merged.png": {
+      "sha256": "573704737aeb8bfb86e23c4daa56d45ce04c0555c54b12d510b65da29882b3a4",
+      "result": "PASS",
+      "observation": "Success summary, conflict count and Close are readable; lower privacy note continues in scrollable viewport.",
+      "review_group": "1"
+    },
+    "modern-archive-restore-off.png": {
+      "sha256": "8e29e60236debf728d2c88e0f483795299e58e666f67f1967a34143b997be765",
+      "result": "PASS",
+      "observation": "Restore confirmation message readable with fixed separate CANCEL/RESTORE buttons and visible scroll affordance.",
+      "review_group": "1"
+    },
+    "modern-archive-restore-on.png": {
+      "sha256": "d6289346712f99a58b7a265c93110626fd017c7cb86477a9169ea71bbbbd3347",
+      "result": "PASS",
+      "observation": "Archive merge explanation and explicit checked opt-in remain readable above separated CANCEL/RESTORE actions.",
+      "review_group": "1"
+    },
+    "modern-backup-options-off.png": {
+      "sha256": "0fd82e84aca3a2046c7403415c2c3b634ff2972c30599ac7846c42a779a68576",
+      "result": "PASS",
+      "observation": "Archive export unchecked state and both full action labels are visible without overlap.",
+      "review_group": "1"
+    },
+    "modern-backup-options-on.png": {
+      "sha256": "b036f2b14cba87db0ed3b4d590d1430f554bf2ca5bd1e768a6144e634589581c",
+      "result": "PASS",
+      "observation": "Archive export checked state and both full action labels are visible without overlap.",
+      "review_group": "1"
+    },
+    "modern-bottom-dialpad-dark-he.png": {
+      "sha256": "1028cb2f9e34ef73efebc008643a613bdb2cd675b6511d65b8f46a6d2921f01e",
+      "result": "PASS",
+      "observation": "Dark Hebrew bottom dialpad has complete RTL prompt, twelve keys, dismiss/backspace/contact and call controls with clear separation.",
+      "review_group": "1"
+    },
+    "modern-bottom-dialpad-light-en.png": {
+      "sha256": "55e22a898aadb9b338154d4c562267ee387e9a01dc8a06b6b6f3fb5cc15603c9",
+      "result": "PASS",
+      "observation": "Light English bottom dialpad shows full prompt, key legends, dismiss and separate call/contact/backspace controls.",
+      "review_group": "1"
+    },
+    "modern-icons-all-nine-dark-he.png": {
+      "sha256": "e82fbf41060425eb55d308ec742fd58fce41dc779c6c22879e4c15468b403e98",
+      "result": "PASS",
+      "observation": "Dark RTL icon chooser lower scroll position shows distinct icon previews/radio targets, readable labels and Cancel; top row is partly scrolled under fixed title.",
+      "review_group": "1"
+    },
+    "modern-icons-all-nine-light-en.png": {
+      "sha256": "6df7d6d2d6f887d51e39e880d701aebffc2e98d5391b4358c2ec55b0cc54ce7c",
+      "result": "PASS",
+      "observation": "Light English icon chooser lower scroll position has readable wrapping labels and separate radio targets/Cancel; first row partly scrolled under title.",
+      "review_group": "1"
+    },
+    "modern-island-below-inapp.png": {
+      "sha256": "b5a0946aa762ebea4eaced08c03829ff27916b395f8188a630d8d7a2154dd806",
+      "result": "PASS",
+      "observation": "Compact in-app call island is separated from toolbar/content; caller and list summaries use visible ellipsis, controls remain distinct.",
+      "review_group": "1"
+    },
+    "modern-island-composition-background.png": {
+      "sha256": "54998bbf9ba6497ae021fd3877713694c346fee7e6806fdf8daf2752181ae3b6",
+      "result": "PASS",
+      "observation": "Call-list background has readable recent numbers and separate navigation; ellipsis is visibly intentional in compact summaries.",
+      "review_group": "1"
+    },
+    "modern-island-dragged.png": {
+      "sha256": "1d55836b2f5f5aab633fb57c37cbcd85fc0d1e2e643c8c134ce818173a724c73",
+      "result": "PASS",
+      "observation": "Dragged expanded external island retains caller/state/time and readable, separated Mute/Hold/End/Open/Hide controls on launcher.",
+      "review_group": "1"
+    },
+    "modern-island-hide-home.png": {
+      "sha256": "8aebec3d159e5d76dbc77a6aadd86fe1899b92ef26c0af391b57148627cd6b57",
+      "result": "PASS",
+      "observation": "Launcher is unobstructed by the hidden DA CALLER island; Android native ongoing-call chip remains visible.",
+      "review_group": "1"
+    },
+    "modern-island-new-call-shown.png": {
+      "sha256": "7c06d083f5fd0a88944768d9b11e6ecb077880228adc759f5812621179fe6f9b",
+      "result": "PASS",
+      "observation": "Native new-call heads-up and compact island are separated; call state/time and explicit Hang Up/Call actions are readable.",
+      "review_group": "1"
+    },
+    "modern-island-opacity-0.png": {
+      "sha256": "b4f96b54281c2fd357f9cd92039e6f809e9d566cf6d326920fefcc0aa03b15fb",
+      "result": "PASS",
+      "observation": "Zero-opacity island has transparent body while opaque caller/state/time chips remain readable; underlying list shows through as intended.",
+      "review_group": "1"
+    },
+    "modern-island-opacity-100.png": {
+      "sha256": "b9b1d8a4c3f3b3a1fd822b2634dbef450c703236052a1218c801243de0d7a73f",
+      "result": "PASS",
+      "observation": "Opaque compact island remains legible with distinct caller, active state, timer and waveform.",
+      "review_group": "1"
+    },
+    "modern-island-opacity-35.png": {
+      "sha256": "b3cd0a6b6eed02a2b67f17d91542119d43f2600370cc8c731f818d27e4d543d1",
+      "result": "PASS",
+      "observation": "Partial-opacity compact island preserves readable backed caller/state/time chips over the list.",
+      "review_group": "1"
+    },
+    "modern-island-restore-home.png": {
+      "sha256": "12a9d0ae69964d03ba3515a459364675b13368769fac285d8bc520d7ae3a2e8c",
+      "result": "PASS",
+      "observation": "Restored compact island and native explanatory toast are readable and do not overlap each other.",
+      "review_group": "1"
+    },
+    "modern-island-status-external.png": {
+      "sha256": "540c15143000161306e4f80873f8b8ad4675cc586094a99bc31ae690dba0a4d4",
+      "result": "PASS",
+      "observation": "External compact island sits below native status bar; caller/state/time retain readable contrast over launcher.",
+      "review_group": "1"
+    },
+    "modern-island-status-inapp.png": {
+      "sha256": "6c732e5e2184f1fc20435ce4abf8382d5b90d3442e893553e9ae5a5c6588586a",
+      "result": "PASS",
+      "observation": "In-app compact island does not overlap toolbar or first content card; timer and active state are readable.",
+      "review_group": "1"
+    },
+    "modern-nex-island-active-he.png": {
+      "sha256": "e57e91b8cffec3f86d251e0b30af68daf610efad9517ecf49023e535f19e080a",
+      "result": "PASS",
+      "observation": "Hebrew active-state compact island has legible RTL text, avatar, timer and waveform; underlying list/navigation remain distinct.",
+      "review_group": "1"
+    },
+    "modern-nex-widget-amoled-en.png": {
+      "sha256": "7490c320207276811ef3ea2c037419c4ada9a5b4fa08ec85e2785e898a82ae62",
+      "result": "PASS",
+      "observation": "AMOLED contact picker has full English search hint, readable wrapped title, Back and honest No results.",
+      "review_group": "1"
+    },
+    "modern-nex-widget-light-he.png": {
+      "sha256": "536efa5b0d9706ca241b6166c821c0148d8b5e4044036847faeac3dd04147edc",
+      "result": "PASS",
+      "observation": "Light RTL contact picker has complete Hebrew title/hint/empty state and clear Back affordance.",
+      "review_group": "1"
+    },
+    "modern-recents-inline-dark-he.png": {
+      "sha256": "2aaa4a99a8d3555012365f7d41a8eaad3468ff47844b9e0837ec7c5e1b2282f8",
+      "result": "PASS",
+      "observation": "Dark Hebrew expanded recent row shows all four action labels within separate tiles and readable details.",
+      "review_group": "1"
+    },
+    "modern-recents-inline-light-en.png": {
+      "sha256": "4721cd66f48be39481532f0b1860887d3667e65d8780e8c4b9f080621e27144f",
+      "result": "FAIL",
+      "observation": "FAIL: Expanded recent Message action wraps mid-word as Messag / e. Call, Add contact and Details remain readable; needs whole-word fitting.",
+      "review_group": "1"
+    },
+    "modern-wine-controls-dark-he.png": {
+      "sha256": "a2e13889256d0d10739a5fff1c5f10bcd4e1b126b188c5aa37dcffc284dcbad9",
+      "result": "PASS",
+      "observation": "Dark Hebrew dynamic-island settings have full descriptions, separated wine on/off controls and readable RTL title.",
+      "review_group": "1"
+    },
+    "modern-wine-controls-light-en.png": {
+      "sha256": "f35680e444cffc9d1f2069f7d0a1b78fcd80c9d621469dae6fbad6987b978621",
+      "result": "PASS",
+      "observation": "Light English dynamic-island settings title/description and first switch are readable; later settings continue below scroll viewport.",
+      "review_group": "1"
+    },
+    "business-detail.png": {
+      "sha256": "8333d0e40b711ab93b793fe7fee10aa9bd0a95063e77bc337a803319a685fefc",
+      "result": "PASS",
+      "observation": "Business detail has readable Hebrew name, number/address, provenance/license/date and separate source/close/dial buttons.",
+      "review_group": "1"
+    },
+    "business-search.png": {
+      "sha256": "8f2fc05fc7ae57f5090e19a6b061fff636488b1fd458dcdb7dd810a6428ce40c",
+      "result": "PASS",
+      "observation": "Business search result shows exact entered number and distinct call/details controls with source attribution readable.",
+      "review_group": "1"
+    },
+    "business-tab-dark.png": {
+      "sha256": "16a898b7561c65a62ce629244ba02c563b52c39eadcafbc720878661b24676d9",
+      "result": "PASS",
+      "observation": "Dark business tab shows full search prompt, source attribution, readable wrapped business name/phone and separate call control.",
+      "review_group": "1"
+    },
+    "business-tab-light.png": {
+      "sha256": "5e2ed4c09feb423d9846d7c4d17234e8bd9b9a83ddb52607fac57c24558ec2b2",
+      "result": "PASS",
+      "observation": "Light business tab has readable search hint, provenance, names/numbers and separate call controls above navigation.",
+      "review_group": "1"
+    },
+    "call-emerald-dark-audio-largefont.png": {
+      "sha256": "c89e756fd74e19a27cb032eda9bb21d29f00a469b1d3161a08494761881d95a1",
+      "result": "PASS",
+      "observation": "Emerald dark large-font audio panel has full caller/number, readable Bluetooth/device/speaker/phone rows and separated core controls/End.",
+      "review_group": "1"
+    },
+    "call-emerald-dark-audio-longname-en.png": {
+      "sha256": "a965892acde8c6512bdc05c735de7653315ed9a0440901e4962dac785f2667d4",
+      "result": "PASS",
+      "observation": "Emerald dark English long caller uses visible ellipsis without overlapping number; audio choices and core action labels fit.",
+      "review_group": "1"
+    },
+    "call-emerald-dark-audio-longname-he.png": {
+      "sha256": "9ec97f63223f6f2230f7e8f6a65b4bec86c235aceea9f71d56e1a726b02c6434",
+      "result": "PASS",
+      "observation": "Emerald dark Hebrew long caller ellipsizes at RTL edge; number and audio/core action labels remain distinct.",
+      "review_group": "1"
+    },
+    "call-emerald-dark-audio-standard.png": {
+      "sha256": "fca9f98e8d84d1751a8fdf6625ba99138205787bf4a5a8a17cf8356aa5bb9d8b",
+      "result": "PASS",
+      "observation": "Emerald dark standard audio sheet is readable with clear selected device and distinct speaker/phone choices.",
+      "review_group": "1"
+    },
+    "call-emerald-dark-keypad-largefont.png": {
+      "sha256": "b3cb6fbbdd2b2804e4e7cb079341d95a677f0f73485a7174807367b6af0191b9",
+      "result": "PASS",
+      "observation": "Emerald dark large-font keypad has all twelve distinct keys/legends, complete core labels and unobstructed End.",
+      "review_group": "1"
+    },
+    "call-emerald-dark-keypad-standard.png": {
+      "sha256": "e7e1e974b82d908f4c9c4ba28512ab3c5cefca667e5564d3240b12a54769e813",
+      "result": "PASS",
+      "observation": "Emerald dark standard keypad has twelve clear keys, distinct selected keypad toggle and complete action labels/End.",
+      "review_group": "1"
+    },
+    "call-emerald-dark-more-largefont.png": {
+      "sha256": "169cd77807b3173d63aab27513898f8ab6a2e58b69ab1bcc921909f63bab33e0",
+      "result": "PASS",
+      "observation": "Emerald dark large-font More sheet shows full title, New call/Hold rows and separated core controls/End.",
+      "review_group": "1"
+    },
+    "call-emerald-dark-more-standard.png": {
+      "sha256": "ec4460e3575babc2ddd9275f96d4688de944cd9b1ec127c742236f947a6305f5",
+      "result": "PASS",
+      "observation": "Emerald dark standard More sheet has readable title/options with no collision against caller or bottom controls.",
+      "review_group": "1"
+    },
+    "call-emerald-dark-normal-largefont.png": {
+      "sha256": "a48d397cdd93a5fd8633ac5dc400affb6865932c7de9d76a207cc81e55beef36",
+      "result": "PASS",
+      "observation": "Emerald dark large-font normal screen has readable caller/number/timer and all six action labels without overlap.",
+      "review_group": "1"
+    },
+    "call-emerald-dark-normal-longname-en.png": {
+      "sha256": "bbb236456482dcffcacd61d46d4b5418b09c9acb0ca2b76c29fb4930bc155054",
+      "result": "PASS",
+      "observation": "Emerald dark English long name uses visible ellipsis; avatar, number/timer and six action labels remain clear.",
+      "review_group": "1"
+    },
+    "call-emerald-dark-normal-longname-he.png": {
+      "sha256": "2293a8c386ef578f8bdadaf8e1ad0389ed9c864e103b7d604f5578217561303f",
+      "result": "PASS",
+      "observation": "Emerald dark Hebrew long name uses RTL ellipsis; number/timer and six full Hebrew action labels remain clear.",
+      "review_group": "1"
+    },
+    "call-emerald-dark-normal-standard.png": {
+      "sha256": "3e22a404cb10209152dfefa45714635e7411132725d68320b26842d727c39aa7",
+      "result": "PASS",
+      "observation": "Emerald dark normal screen has complete caller/number/state/timer and separate six-action grid/End.",
+      "review_group": "1"
+    },
+    "call-emerald-light-audio-largefont.png": {
+      "sha256": "150c8ec73deb0176da0b774789458a4301c3d10e490cdd2193a1af05cb9168f1",
+      "result": "PASS",
+      "observation": "Emerald light large-font audio sheet shows readable selected device/speaker/phone choices and full core labels.",
+      "review_group": "1"
+    },
+    "call-emerald-light-audio-standard.png": {
+      "sha256": "291926e73de367fc969280e89b7fab66f46979c5d489fa0344a8a3bbd1174b3d",
+      "result": "PASS",
+      "observation": "Emerald light standard audio sheet keeps caller and all choices readable with clear selected-device check.",
+      "review_group": "1"
+    },
+    "call-emerald-light-keypad-largefont.png": {
+      "sha256": "7de89dd3482816c119f354c2928400d9006e64bf53a86a9a5f0a09b35d840559",
+      "result": "PASS",
+      "observation": "Emerald light large-font keypad has full digits/legends and unobstructed complete core labels and End.",
+      "review_group": "1"
+    },
+    "call-emerald-light-keypad-standard.png": {
+      "sha256": "63418f8a23737d4d3d3612657bae41c7baf790b65df4538863ed6e5b8682d4f2",
+      "result": "PASS",
+      "observation": "Emerald light standard keypad has clear complete keys and separated bottom controls/End.",
+      "review_group": "1"
+    },
+    "call-emerald-light-more-largefont.png": {
+      "sha256": "e7e0df201c5986db44d3d3ede9126bfbca6ff0fca10c465c59ce94b8b41e2d89",
+      "result": "PASS",
+      "observation": "Emerald light large-font More sheet has complete Hebrew title/options and readable bottom labels.",
+      "review_group": "1"
+    },
+    "call-emerald-light-more-standard.png": {
+      "sha256": "a4f1da350df78ea632da9498833609a659973401976b45693007ff7ff4762c99",
+      "result": "PASS",
+      "observation": "Emerald light standard More sheet title/New call/Hold and bottom controls are complete and separated.",
+      "review_group": "1"
+    },
+    "call-emerald-light-normal-largefont.png": {
+      "sha256": "0aad528c33bf5058aadbd0b39fdd21309d3b078f3f22383db9f229367e462e91",
+      "result": "PASS",
+      "observation": "Emerald light large-font caller/number/timer and six-action labels fit above clear End button.",
+      "review_group": "1"
+    },
+    "call-emerald-light-normal-standard.png": {
+      "sha256": "3fe31dacf2f27a0356cfefa31a2e2199d9f19fb16923eb16ef867dad4bb8978c",
+      "result": "PASS",
+      "observation": "Emerald light standard active-call screen has readable caller/state/time and complete six-action grid.",
+      "review_group": "1"
+    },
+    "call-frost-dark-audio-largefont.png": {
+      "sha256": "a5cd31405added1e00f04bd3838764700cc3f99daf3eafb4286d1de4b63b0bdf",
+      "result": "PASS",
+      "observation": "Frost dark large-font audio panel has complete caller/number and Bluetooth/device/speaker/phone rows above clear controls/End.",
+      "review_group": "1"
+    },
+    "call-frost-dark-audio-longname-en.png": {
+      "sha256": "66ae51339360945e668923b48b3c78f40d14cbcd0f1dc27a5f1c66688a7e7b3c",
+      "result": "PASS",
+      "observation": "Frost dark English long caller visibly ellipsizes; audio rows and all four bottom labels remain readable.",
+      "review_group": "1"
+    },
+    "call-frost-dark-audio-longname-he.png": {
+      "sha256": "74d178a352b4b04702f5aed4b9edacb8085e14610e601b1f749e344ae60afb7a",
+      "result": "PASS",
+      "observation": "Frost dark Hebrew long caller visibly ellipsizes at RTL edge; audio rows and bottom labels remain readable.",
+      "review_group": "1"
+    },
+    "call-frost-dark-audio-standard.png": {
+      "sha256": "b10f68a02a5393bfe26fe7fd326e76685682ca492c8adacd1636f08e22fd8a0e",
+      "result": "PASS",
+      "observation": "Frost dark standard audio panel shows selected device and separate speaker/phone rows with full controls.",
+      "review_group": "1"
+    },
+    "call-frost-dark-keypad-largefont.png": {
+      "sha256": "56d3800eae49b95d65ded9cf8f5f6809b4d93efa160f9cf15b4a7494f2d81230",
+      "result": "PASS",
+      "observation": "Frost dark large-font keypad shows all twelve keys/legends, complete core labels and a clear End action.",
+      "review_group": "1"
+    },
+    "call-frost-dark-keypad-standard.png": {
+      "sha256": "d247cd3630a88a315ea319637e99504b7cbc2b2e7a24ea90165a54d950b3dbf2",
+      "result": "PASS",
+      "observation": "Frost dark standard keypad has full clear digits/legends, no overlapping controls and clear End.",
+      "review_group": "1"
+    },
+    "call-frost-dark-more-largefont.png": {
+      "sha256": "826c6c8c00b2fed4c5b95de9fa0d5473e9b197204711686e8006f723c858cc35",
+      "result": "PASS",
+      "observation": "Frost dark large-font More panel has full Hebrew title, New call/Hold rows and clear bottom action labels.",
+      "review_group": "1"
+    },
+    "call-frost-dark-more-standard.png": {
+      "sha256": "feb280680e77e06dd4378446ab5d2d207ae3367c5094f3cc70f01cc6bbf88990",
+      "result": "PASS",
+      "observation": "Frost dark standard More panel keeps title/rows/readable controls separated from caller and End.",
+      "review_group": "1"
+    },
+    "call-frost-dark-normal-largefont.png": {
+      "sha256": "97291c524a9a5541283692c8934f88f826abadb5b1a4c69ea7c08df2e31dbb6e",
+      "result": "PASS",
+      "observation": "Frost dark large-font normal screen has readable horizontal caller/number, prominent timer and complete four-action grid.",
+      "review_group": "1"
+    },
+    "call-frost-dark-normal-longname-en.png": {
+      "sha256": "24340f952e53116ee82b2b4f0687b2afa7f4e70a2987305cb14f301aeb6e5cac",
+      "result": "PASS",
+      "observation": "Frost dark English long caller ellipsizes beside avatar without overlap; number/timer and all four action labels remain clear.",
+      "review_group": "1"
+    },
+    "call-frost-dark-normal-longname-he.png": {
+      "sha256": "08d17fca83d080bafbb5cecf056cf5921486ab113be84dc4a9f75a7b30dbdc86",
+      "result": "PASS",
+      "observation": "Frost dark Hebrew long caller ellipsizes appropriately; number/timer and four-action grid remain readable.",
+      "review_group": "1"
+    },
+    "call-frost-dark-normal-standard.png": {
+      "sha256": "4e56eeff18086becbef1343a1e07f61e6ec468a81627cd3577f9278a7507c714",
+      "result": "PASS",
+      "observation": "Frost dark standard normal screen has full caller/number/state/time and distinct action grid/End.",
+      "review_group": "1"
+    },
+    "call-frost-light-audio-largefont.png": {
+      "sha256": "c76ddb3d14e48da9859aa7d6544cf9bf44e928b4b925708432f2c8ea193e46ad",
+      "result": "PASS",
+      "observation": "Frost light large-font audio sheet has complete readable title/rows/device state and full action labels/End.",
+      "review_group": "1"
+    },
+    "call-frost-light-audio-standard.png": {
+      "sha256": "389672147271a231897b6d67c7874125032f2c9accaf1f481387948b36a9b282",
+      "result": "PASS",
+      "observation": "Frost light standard audio sheet keeps complete caller/audio choices/core labels separated.",
+      "review_group": "1"
+    },
+    "call-frost-light-keypad-largefont.png": {
+      "sha256": "9afb98eb5fb8f17bb3230e36534d4536cf2d5e36c8f9c6555c1a924a629e11b5",
+      "result": "PASS",
+      "observation": "Frost light large-font keypad shows complete digits/legends and unobstructed action controls/End.",
+      "review_group": "1"
+    },
+    "call-frost-light-keypad-standard.png": {
+      "sha256": "a58921056e8cf503f1682af12000273d2297f881cba504344b7598682588bfe9",
+      "result": "PASS",
+      "observation": "Frost light standard keypad has twelve clear keys/legends, complete action labels and separate End.",
+      "review_group": "1"
+    },
+    "call-frost-light-more-largefont.png": {
+      "sha256": "80891361896b1f6afb424e250d41773ade285817700e8716e666fe4fbedd974d",
+      "result": "PASS",
+      "observation": "Frost light large-font More sheet shows full Hebrew title, New call/Hold rows and clear core controls/End.",
+      "review_group": "1"
+    },
+    "call-frost-light-more-standard.png": {
+      "sha256": "de39c6aca79f026d98a496520bc166f706391d6eced35130360cc8b86a38c8ad",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-frost-light-normal-largefont.png": {
+      "sha256": "0fe8caf83e6a5f984adfcf164ae26f4b7beec4630080d04cd939c3b029ec6e63",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-frost-light-normal-standard.png": {
+      "sha256": "a54e08155b172b5bcd92795348bc371face12c388aef00ea39e3e5e77c05c03b",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-graphite-dark-audio-largefont.png": {
+      "sha256": "979d4c095ab5f2fc5d7c8904acbe32a9fa5a451714e917be03fb0915a6b4ac22",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-graphite-dark-audio-longname-en.png": {
+      "sha256": "b3268a7e726fe3d60db48852218c53a60f3cf61d4451550a563d253f38de5c3e",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable.",
+      "review_group": "2"
+    },
+    "call-graphite-dark-audio-longname-he.png": {
+      "sha256": "e5953a4ebf98fe48a85b0479a40fcb71db163c614ff4f0cf39cfd4390dac63ae",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable.",
+      "review_group": "2"
+    },
+    "call-graphite-dark-audio-standard.png": {
+      "sha256": "bd6bf43e190c88951a11eac166ef454ef26fe52f2aedc17b42fa68a1af5ea4b8",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-graphite-dark-keypad-largefont.png": {
+      "sha256": "5935f64ce4606ba3b8d1ee11b83a20ab32ff492465be8c9e40a9991baf8f0cea",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-graphite-dark-keypad-standard.png": {
+      "sha256": "a316f43e326ef1861fdb91826c508db229ed2e5ee6d7fbeee9a424756211092d",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-graphite-dark-more-largefont.png": {
+      "sha256": "840c56372ab88cdcfaf9bfc076753cc422d52b344e66e80db9062f1bcfb9d173",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-graphite-dark-more-standard.png": {
+      "sha256": "de762e89a4af54d506953cb9a16d5c9f3123a2b4d587551c6cc0294aa4b9c820",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-graphite-dark-normal-largefont.png": {
+      "sha256": "0510777f51c4736595cb457b3b983283966c9834cbf75a1b71c4aed3456b2b39",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-graphite-dark-normal-longname-en.png": {
+      "sha256": "5c26a3acf834aab1d561c8545de14a9c14fd9dbb23e7263051de004b5271535c",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable.",
+      "review_group": "2"
+    },
+    "call-graphite-dark-normal-longname-he.png": {
+      "sha256": "4b7e0aa479f98bf545c48b325e051a38cfb991f7a4070c853879a47620484363",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable.",
+      "review_group": "2"
+    },
+    "call-graphite-dark-normal-standard.png": {
+      "sha256": "b440753a14c2395bf258c2a51ef4ec685695786320a343b366ae91b1cfa40f17",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-graphite-light-audio-largefont.png": {
+      "sha256": "a1afaa25da6ed34d741beb788cbfd1bb8f9525dc998697867decedca47832f8c",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-graphite-light-audio-standard.png": {
+      "sha256": "97a4231843581cfa416d15bf9e659a3f25de7f5d7dc932dab0e8692a908614b7",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-graphite-light-keypad-largefont.png": {
+      "sha256": "2acbaf9a3b74476d17754f1f90b6d119da04c662e2b7e66110b97a8f1b99f057",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-graphite-light-keypad-standard.png": {
+      "sha256": "4eecf6a249bd807a377fb403ab5b7a6066b16b006a70edd61dec519a40da7e64",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-graphite-light-more-largefont.png": {
+      "sha256": "8c869381e9448f16f1c3d1084c85f24e159fd00c82fc8e5cb5ee20d69e2038d1",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-graphite-light-more-standard.png": {
+      "sha256": "0477705383de627e35a98ad4ba298f1b927ba87eb7a36b92fd82343cef799941",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-graphite-light-normal-largefont.png": {
+      "sha256": "2035ee9c3a50bec236642247ddbff6aeb1ff38b74726b799ea45ed63d13995bf",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-graphite-light-normal-standard.png": {
+      "sha256": "8d7ca1ec07e0fb888c588d9fd0e1a7f81dee011c5ecf666526d5714977f1a9df",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-integration-notification-active-private-en.png": {
+      "sha256": "929efcd9501e4b90b6933af3ad472d1790cbdba53676bf32ae261ca66ad3f4ca",
+      "result": "PASS",
+      "observation": "Actual Android call notification shows distinct caller/state text and separate native call/audio/end or answer actions; no app-content collision observed.",
+      "review_group": "2"
+    },
+    "call-integration-notification-active-private-he.png": {
+      "sha256": "43fd5a6bd1aeda9c1568a637f8913fa50ab9be01505117d867865534e1a6118e",
+      "result": "PASS",
+      "observation": "Actual Android call notification shows distinct caller/state text and separate native call/audio/end or answer actions; no app-content collision observed.",
+      "review_group": "2"
+    },
+    "call-integration-notification-active-speaker-en.png": {
+      "sha256": "bc751ae4821cf2a892a2a058a3d854b87ea5202af898a53e300f255a86b2d0c0",
+      "result": "PASS",
+      "observation": "Actual Android call notification shows distinct caller/state text and separate native call/audio/end or answer actions; no app-content collision observed.",
+      "review_group": "2"
+    },
+    "call-integration-notification-active-speaker-he.png": {
+      "sha256": "1de84f3ff33e3baeb0f15dc9d35d4afb1c9b4389118f6c9c9b5eaa915716c490",
+      "result": "PASS",
+      "observation": "Actual Android call notification shows distinct caller/state text and separate native call/audio/end or answer actions; no app-content collision observed.",
+      "review_group": "2"
+    },
+    "call-integration-notification-incoming-he.png": {
+      "sha256": "795945d29e9d6270343dce6edd6ab273425703524073179dbc33a7d686f5ba0d",
+      "result": "PASS",
+      "observation": "Actual Android call notification shows distinct caller/state text and separate native call/audio/end or answer actions; no app-content collision observed.",
+      "review_group": "2"
+    },
+    "call-integration-notification-outgoing-he.png": {
+      "sha256": "7bec49d452b9d5d6c6b04a6575b6f684d3fa178eac255ec99a53a6fa9c8f2aba",
+      "result": "PASS",
+      "observation": "Actual Android call notification shows distinct caller/state text and separate native call/audio/end or answer actions; no app-content collision observed.",
+      "review_group": "2"
+    },
+    "call-integration-return-contacts.png": {
+      "sha256": "f07880a13851d7322684248ed3a8e053347ee935ec9920e7fd81dbacaf27be5c",
+      "result": "PASS",
+      "observation": "Returned Hebrew contacts list, query, phone/star actions and bottom navigation remain visible and separate; long row labels use ellipsis.",
+      "review_group": "2"
+    },
+    "call-integration-return-settings.png": {
+      "sha256": "fc4db15cf71db974453f67867890ad600595b70d9c9dd5c5a51e97398cceac1d",
+      "result": "PASS",
+      "observation": "Returned scrolled Hebrew Settings viewport has readable rows and separate bottom navigation; partial rows at scroll viewport edges are expected.",
+      "review_group": "2"
+    },
+    "call-ivory-dark-audio-largefont.png": {
+      "sha256": "6194dae3002600560bb08d29dea613b3db5710f024849c32620b3426c4e60b6e",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-ivory-dark-audio-longname-en.png": {
+      "sha256": "780bfc608a7a4b0f06ed5884192a5d504e6bfe432b6a83346a6261ff2c95bd8c",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable.",
+      "review_group": "2"
+    },
+    "call-ivory-dark-audio-longname-he.png": {
+      "sha256": "56ad48046a372b98d45a8946fae09cc396d1a645950aadc87a45e9595b1da4cf",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable.",
+      "review_group": "2"
+    },
+    "call-ivory-dark-audio-standard.png": {
+      "sha256": "02fe888428490739a837c49660284de0dcfa10a07c643277dab02e41104b5de3",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-ivory-dark-keypad-largefont.png": {
+      "sha256": "ed8e3eecd258c234f4602591221f7c43508f8141ebec01a518c83c4905543246",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-ivory-dark-keypad-standard.png": {
+      "sha256": "cb0744fbf622ba2a276ab115a61cdca6498792546e413e930232eaea4826dc18",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-ivory-dark-more-largefont.png": {
+      "sha256": "318a2dfdcf56924fe52f49eb25ab76fe9cc93cb75b12c80906fef6b5fa5acb0e",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-ivory-dark-more-standard.png": {
+      "sha256": "e3131d4cbf0d71d73aaf46f2c5bc8a28a360e4934b6c3ab04f16e5d163907969",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-ivory-dark-normal-largefont.png": {
+      "sha256": "55ba41aaa8faa862cfa141388e832f04ef9f4314c134a4c2f988d5cab8f66bb4",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-ivory-dark-normal-longname-en.png": {
+      "sha256": "c908d4f8bd1faeb05a9176f8f8908dd8eb6fccae08b275884092f4ec82490238",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable.",
+      "review_group": "2"
+    },
+    "call-ivory-dark-normal-longname-he.png": {
+      "sha256": "7966a9be20c0b9d4173883bb087c2c8fdf06fd82b75a527c1ed2343a63964847",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable.",
+      "review_group": "2"
+    },
+    "call-ivory-dark-normal-standard.png": {
+      "sha256": "646dd6d5b8ca8c622e5a5422a7ec467b0a439d6c30c58257367fe1b32f90bb53",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-ivory-light-audio-largefont.png": {
+      "sha256": "9ad44cc347134c5b0ab0499100bedc094f19c6a8885fe68edaabd607b241f664",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-ivory-light-audio-standard.png": {
+      "sha256": "077a0c089ba70c5e87d1fd48059a2b75d72b393a5eb09958f433f88a72de7330",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-ivory-light-keypad-largefont.png": {
+      "sha256": "c12572be4bb166e18b585fc7e6a8e89d18f3a402ed643bbe50b28d3ac29f481f",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-ivory-light-keypad-standard.png": {
+      "sha256": "3af7f279902b30940aa092ea15dbdc65d43df9d94820794ac59ee8f76146b56d",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-ivory-light-more-largefont.png": {
+      "sha256": "fe9a349f007967b3a6359b1f6b77baa4bf716f0f9516fda0debbaee0abacbda2",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-ivory-light-more-standard.png": {
+      "sha256": "5a726518636e6c7cd38baa329314f26e7a5e34bf955eafded4bcfda161f9f642",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-ivory-light-normal-largefont.png": {
+      "sha256": "26aa310f6b58b844a7f6399a08637065b86e9a9747241caa798a56e7a7a38b84",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-ivory-light-normal-standard.png": {
+      "sha256": "49ad30e1654086a42e059039023a00a7bbc758e620bae5b744b6fb57509e97e4",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-pixel-dark-audio-largefont.png": {
+      "sha256": "1cdc272b0da63491387967c6a92510ec0ffa48862e5b5ee4df2b0b40b5730cd5",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-pixel-dark-audio-longname-en.png": {
+      "sha256": "87d27238a3bb4e0b0d68c6e7198d1d04b960a051a0e3df7b568cf27accbb1bef",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable.",
+      "review_group": "2"
+    },
+    "call-pixel-dark-audio-longname-he.png": {
+      "sha256": "b803c6b634e3c56d69e702f5ccbd382934db594dafdfc4a96e184ab6751d9934",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable.",
+      "review_group": "2"
+    },
+    "call-pixel-dark-audio-standard.png": {
+      "sha256": "87a6552e988ad96a99b52ec1b5d6ba7d55ec567f2c1563fae487759d2124ac02",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-pixel-dark-keypad-largefont.png": {
+      "sha256": "1b1217ba2b6cd5f1ddb63b6481142b7cc2cadfe8d38a585b0a5651dfe44cbbb0",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-pixel-dark-keypad-standard.png": {
+      "sha256": "41eaab34894fc25fad36d6331d63ed85a9bd5f6f272d1c4e90f5190b2bf11be9",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-pixel-dark-more-largefont.png": {
+      "sha256": "1c510cc789519f090cf88debe77d2d527c46a881a5bccc6f039f27f8ce5b189f",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-pixel-dark-more-standard.png": {
+      "sha256": "eec546c5f27f6d1c8b329938353716e8091bb285c76793b6e0fe85e6121192d3",
+      "result": "PASS",
+      "observation": "More sheet title, new-call/hold rows, close action and lower call controls are visible without overlap in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-pixel-dark-normal-largefont.png": {
+      "sha256": "6d5bc5c1141fab0210c7c6fd1dafb33e75997ac1221f8b03dc35728829b69e09",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-pixel-dark-normal-longname-en.png": {
+      "sha256": "fae3b618758d18a942de0c73d0d332f9e5c9ec160032403aeb2e7b05ca0d559e",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable.",
+      "review_group": "2"
+    },
+    "call-pixel-dark-normal-longname-he.png": {
+      "sha256": "80f2917071bfc06e1de872e6e26d16d82c06ea39758eac15b87d32f1617dd754",
+      "result": "PASS",
+      "observation": "Long caller name uses controlled ellipsis in its own line; number, timer and EN/HE action labels remain separate and readable.",
+      "review_group": "2"
+    },
+    "call-pixel-dark-normal-standard.png": {
+      "sha256": "5c0110e600981a14e9b6ce03bb8d0a822aad498921ede56598c01453f93f3c05",
+      "result": "PASS",
+      "observation": "Caller identity, number, timer and call action controls are visible and separate in the captured palette/font; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-pixel-light-audio-english-no-bluetooth.png": {
+      "sha256": "31841c1936c4234d53a86ffc2a2b82ac1d92ef60a19b682fbbea2c9eb5eff463",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-pixel-light-audio-largefont.png": {
+      "sha256": "07ec26996c9cb86f30bb3956c4d6b6c6be95cdf0f73a55bee1a12410d2a90ecf",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-pixel-light-audio-standard.png": {
+      "sha256": "6719b24fad219e5ff63b5e35e7f73895cb0e0a938bdd7f936615a2f6749e6576",
+      "result": "PASS",
+      "observation": "Audio route sheet labels, selected-route mark, close action and lower call controls are readable and separate in the captured palette/font.",
+      "review_group": "2"
+    },
+    "call-pixel-light-keypad-largefont.png": {
+      "sha256": "5c6d7a032f576729892ec232b79f0933e902fa78b4b7049fff1582838c594c20",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-pixel-light-keypad-standard.png": {
+      "sha256": "638e2668da208c3bd34256daeaf226f52a402ad8affb044c11c35371f0b4250f",
+      "result": "PASS",
+      "observation": "All12 keypad keys and letter groups are visible with separate route/mute/more controls and end-call button; no clipping or overlap observed.",
+      "review_group": "2"
+    },
+    "call-pixel-light-more-largefont.png": {
+      "sha256": "6c814baffd044a24111dbbc14ac0561daa8289b81e56ddce9eaa50b30a5da424",
+      "result": "PASS",
+      "observation": "Pixel light large-font More sheet: caller identity, RTL title/actions and bottom call controls readable without overlap.",
+      "review_group": "3"
+    },
+    "call-pixel-light-more-standard.png": {
+      "sha256": "a970777717397cf5349d694f219976763c0ee601b423a65af441faafca32c797",
+      "result": "PASS",
+      "observation": "Pixel light standard More sheet and two actions fit; call controls and end button clear.",
+      "review_group": "3"
+    },
+    "call-pixel-light-normal-largefont.png": {
+      "sha256": "afec1c7926b5f171f7b9a1c8f7c680c939d5b3b017bf2f1b9bb145dee5f02d5d",
+      "result": "PASS",
+      "observation": "Pixel light large-font caller/avatar/control layout fits; Hebrew and Bluetooth route labels remain separated.",
+      "review_group": "3"
+    },
+    "call-pixel-light-normal-standard.png": {
+      "sha256": "e0fd553f14a4f52f0591f32ee2210ac04e28ceec3afd46a05915e816d292ad1e",
+      "result": "PASS",
+      "observation": "Pixel light standard caller/avatar/control layout clear and balanced.",
+      "review_group": "3"
+    },
+    "callback-list-dark.png": {
+      "sha256": "0c188eb31f1176b88529aa25837a97253731a98c733adf989060ad36bf31170e",
+      "result": "PASS",
+      "observation": "Dark callback list: complete Hebrew heading/date/explanation, count and callback/recent buttons readable.",
+      "review_group": "3"
+    },
+    "callback-list-light.png": {
+      "sha256": "b27e4e86a55552a3f918ea30f52ca009c539516bc1f42ea535fb397111493683",
+      "result": "PASS",
+      "observation": "Light callback list: Hebrew summary and contact/card controls fit with good contrast.",
+      "review_group": "3"
+    },
+    "callback-settings-dark.png": {
+      "sha256": "d9956dd0e27706af0268a7bcddb11e420d033cdfa90f53b7d04672fe695da95d",
+      "result": "PASS",
+      "observation": "Dark scrolled settings: expanded reminder heading/toggle visible; lower content continues in scroll viewport above fixed navigation.",
+      "review_group": "3"
+    },
+    "callback-settings-light.png": {
+      "sha256": "16ed9964eaacf5fbf798165c18e02056dbcea31347394479730c60a026582c7b",
+      "result": "PASS",
+      "observation": "Light scrolled settings: reminder heading/toggle readable, categories distinct and fixed navigation legible.",
+      "review_group": "3"
+    },
+    "changelog-dark-bottom.png": {
+      "sha256": "e4129a07c7e263af98b90a62e032352652face829c916c308c0362f2193bb92f",
+      "result": "PASS",
+      "observation": "Dark changelog bottom: version numbers, expanded first-release text and offline footer readable; top partial card reflects scroll position.",
+      "review_group": "3"
+    },
+    "changelog-dark.png": {
+      "sha256": "914389c72775ca0c8c60024d9eef0320f58d47cbcc88c8228d6534dd5f5d41b8",
+      "result": "PASS",
+      "observation": "Dark changelog top: installed0.15.0 and expanded Hebrew change details readable with proper LTR version order.",
+      "review_group": "3"
+    },
+    "changelog-light-bottom.png": {
+      "sha256": "51b44904ccedb9ddc1a219d806108b4e2e414418bfc4f129c740ca2a27337c80",
+      "result": "PASS",
+      "observation": "Light changelog bottom: older version cards and complete offline footer fit without clipping.",
+      "review_group": "3"
+    },
+    "changelog-light.png": {
+      "sha256": "466e853be125aad3052590fcd62e167efaa4de45826683856b65a4e6a2b6cb4c",
+      "result": "PASS",
+      "observation": "Light changelog top: title/version/current release details legible; content continues naturally below scroll viewport.",
+      "review_group": "3"
+    },
+    "external-end-confirmation.png": {
+      "sha256": "dfc63a3be556e6dd04859cc8589f167129c9ddd4cbf13a9f5ff392c23b02c951",
+      "result": "PASS",
+      "observation": "External end-call confirmation: complete RTL title/contact and separated Cancel/End call actions fit.",
+      "review_group": "3"
+    },
+    "external-ended-launcher.png": {
+      "sha256": "90245bfcd0cc800fc651d17bb6fc9a370639b974fbcc23a1428188a61fc799b4",
+      "result": "PASS",
+      "observation": "Ended launcher: no lingering app island or dialog; native launcher remains unobscured.",
+      "review_group": "3"
+    },
+    "external-inapp-return.png": {
+      "sha256": "032ce948b0c104102f83b5ee40240780604913bf7c8e37798a4d01eb7c9a95e9",
+      "result": "PASS",
+      "observation": "In-app return: compact island, clipped-with-ellipsis long identity, contacts/search controls and bottom navigation distinct.",
+      "review_group": "3"
+    },
+    "external-launcher-active-compact.png": {
+      "sha256": "c496bde0e471f2e741888ce479a7523ccc2e52ce3f1974e36d8b66dfbabfedda",
+      "result": "PASS",
+      "observation": "External compact island fits below native status area; elapsed/state/avatar readable and launcher controls remain visible.",
+      "review_group": "3"
+    },
+    "external-launcher-active-expanded.png": {
+      "sha256": "7fc9b10a52a474411f8cc8b74b1e04bc7f9a0048e5adb89aa3dd0e51b191fd02",
+      "result": "PASS",
+      "observation": "External expanded island: full wrapped contact/state, call controls, return and hide action fit cleanly below native status area.",
+      "review_group": "3"
+    },
+    "external-launcher-native-incoming.png": {
+      "sha256": "188a41771b352d98872c282b0209ffd1504561d3e3a42de9fc8077057f563def",
+      "result": "PASS",
+      "observation": "Native incoming heads-up notification: native call identity/state and action row readable without app overlay collision.",
+      "review_group": "3"
+    },
+    "external-other-app-active-expanded.png": {
+      "sha256": "fcf3900adb77f38c58f1aa9cf36e2f24e84001789f59b2f77601629c7ebd3abb",
+      "result": "PASS",
+      "observation": "Expanded island over another app: call identity and complete controls/return/hide rows readable; other app below remains visible.",
+      "review_group": "3"
+    },
+    "external-permission-denied-launcher.png": {
+      "sha256": "188a41771b352d98872c282b0209ffd1504561d3e3a42de9fc8077057f563def",
+      "result": "PASS",
+      "observation": "Permission-denied launcher: native incoming-call notification remains readable; no competing custom island visible.",
+      "review_group": "3"
+    },
+    "incoming-swipe-dragging.png": {
+      "sha256": "1bec2943b0bfab3da267458bbfb842c354d7b30e962da863694e9f6731b3202b",
+      "result": "PASS",
+      "observation": "Incoming dragging state: large contact/number, state, swipe instruction and red decline action readable; intentional contact ellipsis.",
+      "review_group": "3"
+    },
+    "incoming-swipe-resting.png": {
+      "sha256": "0640a67fda4e03183a44999cd16dee4748afb3e5b93498d0aeb336d2e691d3c5",
+      "result": "PASS",
+      "observation": "Incoming resting state: complete swipe instruction and separate decline control fit with clear contrast.",
+      "review_group": "3"
+    },
+    "island-app-contacts-compact.png": {
+      "sha256": "e4df406829297c292aa288cd37bd009a2d70f1d5f1bfd908193e1b350563153b",
+      "result": "PASS",
+      "observation": "Compact contacts island and favorites/search/list/navigation remain distinct; long names use visible ellipses.",
+      "review_group": "3"
+    },
+    "island-app-contacts-expanded.png": {
+      "sha256": "5ac573fad68f912525d4b3c413d4b37ce70e4dec19c06e0fde42db32a9d7c6d4",
+      "result": "PASS",
+      "observation": "Expanded in-app island: four primary call controls complete; lower return row continues under designed scroll fade, contacts/navigation remain readable.",
+      "review_group": "3"
+    },
+    "island-app-recents-compact.png": {
+      "sha256": "c4897a13e76fa7600268ed15df95f7d3749b38fb53f8c5bafed3685aa39f5ae9",
+      "result": "PASS",
+      "observation": "Compact recents island: state/time and underlying favorites/summary/call rows fit above fixed navigation.",
+      "review_group": "3"
+    },
+    "island-app-recents-expanded.png": {
+      "sha256": "3af5a8fffb749fd4762d4f0c9b79f57b2db75791bea64f7be12a88f614a3b85d",
+      "result": "PASS",
+      "observation": "Expanded recents island: four call controls and name/time readable; lower island row fades into scroll viewport without covering recents data.",
+      "review_group": "3"
+    },
+    "island-apple-dark-en-compact.png": {
+      "sha256": "da08e73613e96d8d51f1d5ec819d9983999d4fa8f6950473792a461e8081f45c",
+      "result": "PASS",
+      "observation": "Apple dark EN compact: ellipsized contact, active status and elapsed time fit; underlying demonstration list readable.",
+      "review_group": "3"
+    },
+    "island-apple-dark-en-expanded.png": {
+      "sha256": "af9882a83eccc6e1dbf7f6c8d24854800e4d1c6c50aff675259457d9f30ee47d",
+      "result": "PASS",
+      "observation": "Apple dark EN expanded: contact/status, four labels, Open call and Hide rows complete and separated.",
+      "review_group": "3"
+    },
+    "island-apple-dark-he-compact.png": {
+      "sha256": "bbb446748ff4a18f15c059348ee89ab838aac1081b0216e3b0ffa949e7e82b20",
+      "result": "PASS",
+      "observation": "Apple dark HE compact: RTL identity/status and LTR timer readable; Hebrew demonstration list aligned.",
+      "review_group": "3"
+    },
+    "island-apple-dark-he-expanded.png": {
+      "sha256": "4504cd4a9ed2ac0a10861e2f73698ad1d899ce2a80deb7bbe9a10a519fccd35b",
+      "result": "PASS",
+      "observation": "Apple dark HE expanded: RTL controls and complete return/hide actions visible; content below remains clear.",
+      "review_group": "3"
+    },
+    "island-apple-light-en-compact.png": {
+      "sha256": "056a7dec3ab5c851872c2e3d045051d847fb2e641b8e56b74a0301c251f66a5f",
+      "result": "PASS",
+      "observation": "Apple light EN compact: compact card contrast and contact/time text clear; list heading fits.",
+      "review_group": "3"
+    },
+    "island-apple-light-en-expanded.png": {
+      "sha256": "40d92ea7e2fc2e3fe2172b118985b3363c800ccf4d12b1285396d094f3a4bf25",
+      "result": "PASS",
+      "observation": "Apple light EN expanded: full control labels and open/hide rows fit within rounded card.",
+      "review_group": "3"
+    },
+    "island-apple-light-he-compact.png": {
+      "sha256": "3544c8dcdcebf2c2857b308e5f6fc6cc28bf10417080aae3cbc88d11d91e26b5",
+      "result": "PASS",
+      "observation": "Apple light HE compact: RTL contact/state and timer contrast clear; underlying text alignment correct.",
+      "review_group": "3"
+    },
+    "island-apple-light-he-expanded.png": {
+      "sha256": "3653f3fc18c761ab0bbc06e3b4f74f546cec491e438fff087d7065968064e8b5",
+      "result": "PASS",
+      "observation": "Apple light HE expanded: Hebrew call controls/open/hide rows fit; rounded card separated from page.",
+      "review_group": "3"
+    },
+    "island-emerald-dark-en-compact.png": {
+      "sha256": "04e3b976cf20ab35f86722d95e0d258554b5066492956a968b8c8e37569a655a",
+      "result": "PASS",
+      "observation": "Emerald dark EN compact: light text and gold timer readable on green surface; contact ellipsis intentional.",
+      "review_group": "3"
+    },
+    "island-emerald-dark-en-expanded.png": {
+      "sha256": "589df57e60fa9670ced28d76e6c447d1c80fb6db67cab31b16dccc208db66db8",
+      "result": "PASS",
+      "observation": "Emerald dark EN expanded: all four controls and complete Open/Hide rows visible with legible contrast.",
+      "review_group": "3"
+    },
+    "island-emerald-dark-he-compact.png": {
+      "sha256": "d29f8d2b9aaa43aea00190a7544419927f558fc41e9f0215f3a1af9c213eee04",
+      "result": "PASS",
+      "observation": "Emerald dark HE compact: Hebrew status/contact and timer fit cleanly.",
+      "review_group": "3"
+    },
+    "island-emerald-dark-he-expanded.png": {
+      "sha256": "ac7e5d86058eec5b71581e22e2dfe8d078e4687367c836394d744387ca627695",
+      "result": "PASS",
+      "observation": "Emerald dark HE expanded: complete RTL control labels, return and hide rows clear.",
+      "review_group": "3"
+    },
+    "island-emerald-light-en-compact.png": {
+      "sha256": "a005de1729951187956c8165d9de551f71e3fb53d65745b21a77a6ffbc2a7983",
+      "result": "PASS",
+      "observation": "Emerald light EN compact: green capsule distinct from light demonstration page; status/time readable.",
+      "review_group": "3"
+    },
+    "island-emerald-light-en-expanded.png": {
+      "sha256": "0ef370d2cde8bb2cd9cfd071f731d73fa12f5a305ecb16555db7b6f51388d98c",
+      "result": "PASS",
+      "observation": "Emerald light EN expanded: call controls and open/hide rows fully visible without collision.",
+      "review_group": "3"
+    },
+    "island-emerald-light-he-compact.png": {
+      "sha256": "8f3171f256a003bfb54427a56c31d06fffde2b5649cd4200868a9456c4f03645",
+      "result": "PASS",
+      "observation": "Emerald light HE compact: complete status/timer and intentional contact ellipsis, clear on light page.",
+      "review_group": "3"
+    },
+    "island-emerald-light-he-expanded.png": {
+      "sha256": "b541418bd505a6e03ecb3c6e00b399eb506f5d05ab3f8b71cf874fba4f3167f1",
+      "result": "PASS",
+      "observation": "Emerald light HE expanded: full Hebrew controls and return/hide rows legible and separated.",
+      "review_group": "3"
+    },
+    "island-glass-dark-en-compact.png": {
+      "sha256": "95a407cfbf34bcd175f930a8521d1e497a3c53b096f7ad3ae7acab1540035ae0",
+      "result": "PASS",
+      "observation": "Glass dark EN compact: warm capsule, readable white labels/orange timer and distinct page.",
+      "review_group": "3"
+    },
+    "island-glass-dark-en-expanded.png": {
+      "sha256": "0132a2e49cd10ee03abf7d05d7b5d14120a930f6a9758f5367f98e3a60be28ee",
+      "result": "PASS",
+      "observation": "Glass dark EN expanded: complete name/status/controls and open/hide rows fit the card.",
+      "review_group": "3"
+    },
+    "island-glass-dark-he-compact.png": {
+      "sha256": "ea71eb777e53a7efa6317610a5f7cd9b762a733c4df2ae8946b743a7dbcf3a23",
+      "result": "PASS",
+      "observation": "Glass dark HE compact: RTL identity/status clear with orange timer and no text overlap.",
+      "review_group": "3"
+    },
+    "island-glass-dark-he-expanded.png": {
+      "sha256": "d48ccdd085d204029b581e5a60eea9c959485f510d30fce5553ac4c8432b4c46",
+      "result": "PASS",
+      "observation": "Glass dark HE expanded: Hebrew primary controls, return and hide actions fully readable.",
+      "review_group": "3"
+    },
+    "island-glass-light-en-compact.png": {
+      "sha256": "03dee9582a94e4a7280e91c1197594d94db58f4e7f1f80a251c28740fca4160a",
+      "result": "PASS",
+      "observation": "Glass light EN compact: capsule edge/shadow distinct; compact labels/time clear.",
+      "review_group": "3"
+    },
+    "island-glass-light-en-expanded.png": {
+      "sha256": "4921a38b5b7c0c4766c92da288c20a1a426ca88ea346b275405694864d6233d2",
+      "result": "PASS",
+      "observation": "Glass light EN expanded: full call control labels and open/hide rows visible with good separation.",
+      "review_group": "3"
+    },
+    "island-glass-light-he-compact.png": {
+      "sha256": "97a789affe183812e284e3990207509638dac8ac2e8c66bb48fb4ba983df2e6a",
+      "result": "PASS",
+      "observation": "Glass light HE compact: status/contact ellipsis and timer fit with proper RTL placement.",
+      "review_group": "3"
+    },
+    "island-glass-light-he-expanded.png": {
+      "sha256": "f9d60a5995e2e0c5cfba629dcca0067a67cae585969422450a1dd753388bd24b",
+      "result": "PASS",
+      "observation": "Glass light HE expanded: complete Hebrew controls/return/hide rows fit in rounded surface.",
+      "review_group": "3"
+    },
+    "island-settings-dark-bottom.png": {
+      "sha256": "0105a237eda7771934e43db0c21bd750096e98fb0aece88fe8ee47e16c45f6f6",
+      "result": "PASS",
+      "observation": "Dark island settings bottom: switch labels/descriptions and complete gesture-help paragraph readable with no fixed-navigation overlap.",
+      "review_group": "3"
+    },
+    "island-settings-dark.png": {
+      "sha256": "084b8cacdd386d0d5994ac9ec01ccb06959d58a924e0684491e1b95d3b6d4218",
+      "result": "PASS",
+      "observation": "Dark island settings top: full heading/explanation and first two switch descriptions legible in scroller.",
+      "review_group": "3"
+    },
+    "island-settings-light-bottom.png": {
+      "sha256": "1541b6c7eb1e58aa653c1548868b66b2183e1ad8da7520b3ef6900105d4e9fc7",
+      "result": "PASS",
+      "observation": "Light island settings bottom: all control/confirmation switch descriptions and full help footer visible.",
+      "review_group": "3"
+    },
+    "island-settings-light.png": {
+      "sha256": "33af83f55abae6e7a5f1c02298b9e286cddbb77034edd1ab88c4ab33b3a81e5f",
+      "result": "PASS",
+      "observation": "Light island settings top: explanation and switch labels/descriptions readable; Android text remains correct.",
+      "review_group": "3"
+    },
+    "island-state-held.png": {
+      "sha256": "b7526d742bf50b58fd6f5c03875d111cb70fc0669fcf6450c177260a87c0c4cb",
+      "result": "PASS",
+      "observation": "Held island: held-state highlight, resume icon/label and other controls clearly distinguishable; return/hide rows complete.",
+      "review_group": "3"
+    },
+    "island-state-incoming.png": {
+      "sha256": "d632aabc5443126e81afe67ae20c3f6e226c3159d891ae9fa7d14daaf54bde60",
+      "result": "PASS",
+      "observation": "Incoming island: green Answer and red Decline clearly separated with readable Hebrew labels and full return/hide rows.",
+      "review_group": "3"
+    },
+    "island-state-noaudio.png": {
+      "sha256": "cf0943f7e649919610402e2c4ea9fb5d90bf070a7df3be086ee1df827c714b8e",
+      "result": "PASS",
+      "observation": "No-audio island: only End/Hold controls visible and spaced appropriately; status and return/hide labels complete.",
+      "review_group": "3"
+    },
+    "island-state-outgoing.png": {
+      "sha256": "09f5c27f8457e2f3b80c822b530a25a22301ca45fb1da5f5eac09fba49891d80",
+      "result": "PASS",
+      "observation": "Outgoing island: outgoing-state text and four controls clear; Open/Hide rows readable.",
+      "review_group": "3"
+    },
+    "missed-multiple-he.png": {
+      "sha256": "df0841f220677409750f503e909778406479150b7afe3e3d6b25c5a2109dc574",
+      "result": "PASS",
+      "observation": "Multiple missed native notification: Hebrew count, two caller summaries and Clear action legible; native ellipses expected.",
+      "review_group": "3"
+    },
+    "missed-single-he.png": {
+      "sha256": "ac3ad084f02df8a4536a0daa91028aac60a0a8072a0ac208c03a0c81e6c739ab",
+      "result": "PASS",
+      "observation": "Single missed native notification: full missed-call title and caller summary/Clear action visible; no app layout collision.",
+      "review_group": "3"
+    },
+    "personalization-archive-dark.png": {
+      "sha256": "f4a3eb5ee635a5fb9925816f53fec1533fb0fe14d58b53e7d439a2cef3b95147",
+      "result": "PASS",
+      "observation": "Dark archive: heading/count/search and full owned call card including number/date/duration visible with clear contrast.",
+      "review_group": "3"
+    },
+    "personalization-archive-light.png": {
+      "sha256": "89602dcae158c65369da9112eadba42beb12325b56b6022bd165fb4a6be6dd89",
+      "result": "PASS",
+      "observation": "Light archive: call card name/number/date/duration and avatar legible; search and header fit.",
+      "review_group": "3"
+    },
+    "personalization-backup-restore-confirmation.png": {
+      "sha256": "4e7eaaa3d2fe5c23a350d48e7b38559a7867ae716857daa1b70f09ad23354ae5",
+      "result": "PASS",
+      "observation": "Restore confirmation: entire visible warning text fits scroller, Cancel and Restore buttons clearly separated and readable.",
+      "review_group": "3"
+    },
+    "personalization-backup-saved-dark.png": {
+      "sha256": "1e7b50ef5d78a759c189ef5ac0edf6274414ff935b7ba72efc215d0c76063b12",
+      "result": "PASS",
+      "observation": "Dark backup saved: title wraps at word boundary, success state and Close button clear; privacy note continues within scroll viewport.",
+      "review_group": "3"
+    },
+    "personalization-backup-saved-light.png": {
+      "sha256": "b8aa5e1539381ba426a99c5bc0a049fba7ddd57d6de517a472728be9fe25cd0c",
+      "result": "PASS",
+      "observation": "Light backup saved: wrapped title, complete success state and Close button readable; longer privacy text scrolls below viewport.",
+      "review_group": "3"
+    },
+    "personalization-chooser-dark-avatar_shapes-bottom.png": {
+      "sha256": "80cc7d0c3618e25513c9bd08984d188a9cb32db9c4c365541de64522e89fa796",
+      "result": "PASS",
+      "observation": "Dark avatar-shape chooser bottom: full title, four shape previews/labels/radio choices and Cancel visible.",
+      "review_group": "3"
+    },
+    "personalization-chooser-dark-avatar_shapes.png": {
+      "sha256": "80cc7d0c3618e25513c9bd08984d188a9cb32db9c4c365541de64522e89fa796",
+      "result": "PASS",
+      "observation": "Dark avatar-shape chooser: all four shape choices and title/Cancel fit without clipping.",
+      "review_group": "3"
+    },
+    "personalization-chooser-dark-icons-bottom.png": {
+      "sha256": "c7766df30b9069b1d3e80e976db64fcb0edc5a00263f22f014af70dd5511e4d1",
+      "result": "PASS",
+      "observation": "Dark icon chooser bottom: full title and final icon choices/Cancel readable; first choice partially above scrolled viewport as expected.",
+      "review_group": "3"
+    },
+    "personalization-chooser-dark-icons.png": {
+      "sha256": "f8111cf61ac4431b419eae55a71a18be19f556e9afa7b8563583c0d03f6a60b3",
+      "result": "PASS",
+      "observation": "Chooser text, radio affordances, shapes/icons and Cancel fit; partial rows are within the scroll viewport.",
+      "review_group": "4"
+    },
+    "personalization-chooser-light-avatar_shapes-bottom.png": {
+      "sha256": "a9851cd2c842c764c821fba0540112b679cade273dd2a1306abb3507177bcdaa",
+      "result": "PASS",
+      "observation": "Chooser text, radio affordances, shapes/icons and Cancel fit; partial rows are within the scroll viewport.",
+      "review_group": "4"
+    },
+    "personalization-chooser-light-avatar_shapes.png": {
+      "sha256": "a9851cd2c842c764c821fba0540112b679cade273dd2a1306abb3507177bcdaa",
+      "result": "PASS",
+      "observation": "Chooser text, radio affordances, shapes/icons and Cancel fit; partial rows are within the scroll viewport.",
+      "review_group": "4"
+    },
+    "personalization-chooser-light-icons-bottom.png": {
+      "sha256": "29454f32d4ca7176f86d7202250c8cd3e01e425933c33b8ed8a21de81db8d2f4",
+      "result": "PASS",
+      "observation": "Chooser text, radio affordances, shapes/icons and Cancel fit; partial rows are within the scroll viewport.",
+      "review_group": "4"
+    },
+    "personalization-chooser-light-icons.png": {
+      "sha256": "a0c1a482b90a8e052c023e8008671ae83254dd60811768b8bd06aa2e81279023",
+      "result": "PASS",
+      "observation": "Chooser text, radio affordances, shapes/icons and Cancel fit; partial rows are within the scroll viewport.",
+      "review_group": "4"
+    },
+    "personalization-contacts-dark-en-largefont-collapsed.png": {
+      "sha256": "ab03e5660de0a10f14f36a57dd91056286162a3132a93623489556771cc978e2",
+      "result": "PASS",
+      "observation": "Large-font English dark contacts: search, counts, actions and bottom navigation fit; long contact name deliberately ellipsized.",
+      "review_group": "4"
+    },
+    "personalization-contacts-dark-en-largefont-expanded.png": {
+      "sha256": "5cad3ad910257c0b4c9979891a23ec088e48f79c242634ab4c6b8c79bf73e2e2",
+      "result": "PASS",
+      "observation": "Contacts/favorites and search/action affordances remain legible in shown dark EN/HE font/expansion state; deliberate name ellipsis and scroll viewport clipping only.",
+      "review_group": "4"
+    },
+    "personalization-contacts-dark-en-standard-collapsed.png": {
+      "sha256": "d170a21c5b29a4156677cf638f0c06381ce1fdf2262d9da913c71ca4ac3229fa",
+      "result": "PASS",
+      "observation": "Contacts/favorites and search/action affordances remain legible in shown dark EN/HE font/expansion state; deliberate name ellipsis and scroll viewport clipping only.",
+      "review_group": "4"
+    },
+    "personalization-contacts-dark-en-standard-expanded.png": {
+      "sha256": "ace715c601c0985f4ee9d9d65ae9c5f7078aff3af1bf6b28bad1a0cebf6e378c",
+      "result": "PASS",
+      "observation": "Contacts/favorites and search/action affordances remain legible in shown dark EN/HE font/expansion state; deliberate name ellipsis and scroll viewport clipping only.",
+      "review_group": "4"
+    },
+    "personalization-contacts-dark-he-largefont-collapsed.png": {
+      "sha256": "fb1ff870cc94f7a4685e4f7cdd35197f9a8e3bc9661621205f41624778f14f34",
+      "result": "PASS",
+      "observation": "Contacts/favorites and search/action affordances remain legible in shown dark EN/HE font/expansion state; deliberate name ellipsis and scroll viewport clipping only.",
+      "review_group": "4"
+    },
+    "personalization-contacts-dark-he-largefont-expanded.png": {
+      "sha256": "d88ac8cae73e3cceb075a80d02fda1235ec8713b22477276fbd45aea6f3a0d49",
+      "result": "PASS",
+      "observation": "Contacts/favorites and search/action affordances remain legible in shown dark EN/HE font/expansion state; deliberate name ellipsis and scroll viewport clipping only.",
+      "review_group": "4"
+    },
+    "personalization-contacts-dark-he-standard-collapsed.png": {
+      "sha256": "1941d8a4c5e0f7fa2453480f9b58c38b550a08bd84f45df4bb478a3887f7606a",
+      "result": "PASS",
+      "observation": "Contacts/favorites and search/action affordances remain legible in shown dark EN/HE font/expansion state; deliberate name ellipsis and scroll viewport clipping only.",
+      "review_group": "4"
+    },
+    "personalization-contacts-dark-he-standard-expanded.png": {
+      "sha256": "f0a0dc58d0661f7c5c5b5b398c267ed386a147063974176d1c492bad88041d11",
+      "result": "PASS",
+      "observation": "Shown contacts/favorites/search fields and action labels fit and remain readable; EN/HE layout and light/dark contrast are coherent, with deliberate long-name ellipsis.",
+      "review_group": "4"
+    },
+    "personalization-contacts-light-en-largefont-collapsed.png": {
+      "sha256": "6746b9f9f04a0ae6f4d97035d4b32ab7176f1b76b5d19d0e139257da37a9fda0",
+      "result": "PASS",
+      "observation": "Shown contacts/favorites/search fields and action labels fit and remain readable; EN/HE layout and light/dark contrast are coherent, with deliberate long-name ellipsis.",
+      "review_group": "4"
+    },
+    "personalization-contacts-light-en-largefont-expanded.png": {
+      "sha256": "2c0a2d65dda9e64d2f96dd6c43b9c597b451bf6000d9c1c814b93683602aee3a",
+      "result": "PASS",
+      "observation": "Shown contacts/favorites/search fields and action labels fit and remain readable; EN/HE layout and light/dark contrast are coherent, with deliberate long-name ellipsis.",
+      "review_group": "4"
+    },
+    "personalization-contacts-light-en-standard-collapsed.png": {
+      "sha256": "73e7e17a28d030436037268146c84e6873b707b80f4d2627b55408a2d5ecfd92",
+      "result": "PASS",
+      "observation": "Shown contacts/favorites/search fields and action labels fit and remain readable; EN/HE layout and light/dark contrast are coherent, with deliberate long-name ellipsis.",
+      "review_group": "4"
+    },
+    "personalization-contacts-light-en-standard-expanded.png": {
+      "sha256": "0115f65b134d65bd392ac726d4306114c1653652abe0fd6e338f0acc2b5f85d4",
+      "result": "PASS",
+      "observation": "Shown contacts/favorites/search fields and action labels fit and remain readable; EN/HE layout and light/dark contrast are coherent, with deliberate long-name ellipsis.",
+      "review_group": "4"
+    },
+    "personalization-contacts-light-he-largefont-collapsed.png": {
+      "sha256": "aecd58aef7c990f8d05b8da8ee7d3094373f10a596d3f06cc9006b4d50ed4b73",
+      "result": "PASS",
+      "observation": "Shown contacts/favorites/search fields and action labels fit and remain readable; EN/HE layout and light/dark contrast are coherent, with deliberate long-name ellipsis.",
+      "review_group": "4"
+    },
+    "personalization-contacts-light-he-largefont-expanded.png": {
+      "sha256": "b52ebb27eb6427f8fe66d68a4ef2f613728b48658cec9e0b4f5ad1cd92ce53a5",
+      "result": "PASS",
+      "observation": "Hebrew light contacts/favorites labels fit, with correct visible RTL order and intentional list clipping/long-name ellipsis.",
+      "review_group": "4"
+    },
+    "personalization-contacts-light-he-standard-collapsed.png": {
+      "sha256": "b47ebcf38a5c3c7e3b3a974011086948ffe6ae76eae980cea312083149d92376",
+      "result": "PASS",
+      "observation": "Hebrew light contacts/favorites labels fit, with correct visible RTL order and intentional list clipping/long-name ellipsis.",
+      "review_group": "4"
+    },
+    "personalization-contacts-light-he-standard-expanded.png": {
+      "sha256": "1e08de500d9b642e46c33093cb34bbe1734b14d1ba43e2cf6960aa985b5a5651",
+      "result": "PASS",
+      "observation": "Hebrew light contacts/favorites labels fit, with correct visible RTL order and intentional list clipping/long-name ellipsis.",
+      "review_group": "4"
+    },
+    "personalization-contacts-shape-circle.png": {
+      "sha256": "241e59fd5c6409e588d1d2ad4b1428d1618f1c07a8dc5a98f4c657cad07f006c",
+      "result": "PASS",
+      "observation": "Selected avatar silhouette/photo crop is coherent; contact number/actions/text remain clear and separated.",
+      "review_group": "4"
+    },
+    "personalization-contacts-shape-hexagon.png": {
+      "sha256": "65543d85ccdc41eef91e6096c5efd044dc5b4a55f072d72eaced4d716b448323",
+      "result": "PASS",
+      "observation": "Selected avatar silhouette/photo crop is coherent; contact number/actions/text remain clear and separated.",
+      "review_group": "4"
+    },
+    "personalization-contacts-shape-rounded_square.png": {
+      "sha256": "0cae4bea8af22921ea984adbcaee135002a71abccfdab40d8cbff0789bb27fc0",
+      "result": "PASS",
+      "observation": "Selected avatar silhouette/photo crop is coherent; contact number/actions/text remain clear and separated.",
+      "review_group": "4"
+    },
+    "personalization-contacts-shape-square.png": {
+      "sha256": "db8cd3f6538db44baf11491b5c727be677649c1ca5030abef17a7acb37a0ce09",
+      "result": "PASS",
+      "observation": "Square avatars/photos retain coherent crop and contact/action separation.",
+      "review_group": "4"
+    },
+    "personalization-recents-dark-en-largefont-compact.png": {
+      "sha256": "871f70f8bb030e3a142cf07f1447c6b2a08e6f993e17433da737be7a82a12779",
+      "result": "PASS",
+      "observation": "Recent-call cards and statistics remain readable in shown font/theme; long summary/timestamp uses visible ellipsis without overlap, with distinct call actions/navigation.",
+      "review_group": "4"
+    },
+    "personalization-recents-dark-en-largefont-expanded.png": {
+      "sha256": "9003eda800e475f7fbaf64ae055eff33a5ad7d551afec546c813fc19cb2a248c",
+      "result": "PASS",
+      "observation": "Recent-call cards and statistics remain readable in shown font/theme; long summary/timestamp uses visible ellipsis without overlap, with distinct call actions/navigation.",
+      "review_group": "4"
+    },
+    "personalization-recents-dark-en-standard-compact.png": {
+      "sha256": "65420d80b42b01f6fde49841bd3e966d2eed04206634e70951052afaf2b74207",
+      "result": "PASS",
+      "observation": "Recent-call cards and statistics remain readable in shown font/theme; long summary/timestamp uses visible ellipsis without overlap, with distinct call actions/navigation.",
+      "review_group": "4"
+    },
+    "personalization-recents-dark-en-standard-expanded.png": {
+      "sha256": "3499bb0e6d3e9fd62d4cab96570944ecb17228166e7b59b6d2110bd1aa722df4",
+      "result": "PASS",
+      "observation": "Recent-call cards and statistics remain readable in shown font/theme; long summary/timestamp uses visible ellipsis without overlap, with distinct call actions/navigation.",
+      "review_group": "4"
+    },
+    "personalization-recents-dark-he-largefont-compact.png": {
+      "sha256": "1cb136539f286d2818d8e78f3b71df54733f9ac4dbe5a71b2b3c94ad228557ce",
+      "result": "PASS",
+      "observation": "Recent-call cards and statistics remain readable in shown font/theme; long summary/timestamp uses visible ellipsis without overlap, with distinct call actions/navigation.",
+      "review_group": "4"
+    },
+    "personalization-recents-dark-he-largefont-expanded.png": {
+      "sha256": "38610fb719b4819fd750897fb99cd73696c375e3aaf11eacf7dd747fff75d4c2",
+      "result": "PASS",
+      "observation": "Recent-call numbers, metadata, expansion controls and statistics remain readable/separate; expanded Hebrew large-font summary wraps within its card and light/dark contrast is clear.",
+      "review_group": "4"
+    },
+    "personalization-recents-dark-he-standard-compact.png": {
+      "sha256": "fa3a9733a9ae8160abfb1bf6c4b6bd6fcf82a6751261a7210a09f0d26595adbe",
+      "result": "PASS",
+      "observation": "Recent-call numbers, metadata, expansion controls and statistics remain readable/separate; expanded Hebrew large-font summary wraps within its card and light/dark contrast is clear.",
+      "review_group": "4"
+    },
+    "personalization-recents-dark-he-standard-expanded.png": {
+      "sha256": "3c7f3e6c0af7e42d527ab94f66fb1e0b36d524f54df99ea0747aee32cc4bc2c7",
+      "result": "PASS",
+      "observation": "Recent-call numbers, metadata, expansion controls and statistics remain readable/separate; expanded Hebrew large-font summary wraps within its card and light/dark contrast is clear.",
+      "review_group": "4"
+    },
+    "personalization-recents-light-en-largefont-compact.png": {
+      "sha256": "16bd3ca02fe6a070a8a251d5734f3e8fcc0117dfd7c8c0ce9bfbebb39bd72a0e",
+      "result": "PASS",
+      "observation": "Recent-call numbers, metadata, expansion controls and statistics remain readable/separate; expanded Hebrew large-font summary wraps within its card and light/dark contrast is clear.",
+      "review_group": "4"
+    },
+    "personalization-recents-light-en-largefont-expanded.png": {
+      "sha256": "ab30ee7c6eb775306ceef37c12416c6fa37d00581fb992e3241a10f738368583",
+      "result": "PASS",
+      "observation": "Recent-call numbers, metadata, expansion controls and statistics remain readable/separate; expanded Hebrew large-font summary wraps within its card and light/dark contrast is clear.",
+      "review_group": "4"
+    },
+    "personalization-recents-light-en-standard-compact.png": {
+      "sha256": "21ec171aa3234a32078cbcfb5515d5c2b34f13d6b0cd3469babb054e81a1e426",
+      "result": "PASS",
+      "observation": "Recent-call numbers, metadata, expansion controls and statistics remain readable/separate; expanded Hebrew large-font summary wraps within its card and light/dark contrast is clear.",
+      "review_group": "4"
+    },
+    "personalization-recents-light-en-standard-expanded.png": {
+      "sha256": "94cc14c0bf33d4969d79e129fd9f1fa3d2d86a4f8974ac637b0a79226e7fc322",
+      "result": "PASS",
+      "observation": "Light recent-call metadata/statistics/navigation remain clear, correctly mirrored in Hebrew; expanded summary wraps without collision.",
+      "review_group": "4"
+    },
+    "personalization-recents-light-he-largefont-compact.png": {
+      "sha256": "471c4d98458e0bb6dcfe8fa2fea1460dd1f2344c2492a159a0fc310ab9506091",
+      "result": "PASS",
+      "observation": "Light recent-call metadata/statistics/navigation remain clear, correctly mirrored in Hebrew; expanded summary wraps without collision.",
+      "review_group": "4"
+    },
+    "personalization-recents-light-he-largefont-expanded.png": {
+      "sha256": "9cc22bc1c2feaed666fd658acb2f745e2f546b87372bb04b3bf32da37b0b05df",
+      "result": "PASS",
+      "observation": "Light recent-call metadata/statistics/navigation remain clear, correctly mirrored in Hebrew; expanded summary wraps without collision.",
+      "review_group": "4"
+    },
+    "personalization-recents-light-he-standard-compact.png": {
+      "sha256": "64775055ea0ba21959445167adae37622987947fe6d0fb68c3f720e375836a0b",
+      "result": "PASS",
+      "observation": "Light recent-call metadata/statistics/navigation remain clear, correctly mirrored in Hebrew; expanded summary wraps without collision.",
+      "review_group": "4"
+    },
+    "personalization-recents-light-he-standard-expanded.png": {
+      "sha256": "8f6fd35150be3baf19baaf84464f5f074ca865bc5a0e8e20b31ec28719549ae8",
+      "result": "PASS",
+      "observation": "Light recent-call metadata/statistics/navigation remain clear, correctly mirrored in Hebrew; expanded summary wraps without collision.",
+      "review_group": "4"
+    },
+    "personalization-widgets-shape-circle.png": {
+      "sha256": "e05f038a5187385ff3e0449063d44627356188b81b0710a44008c87d9b5b353b",
+      "result": "PASS",
+      "observation": "Favorites widget circle silhouettes and names fit; long name uses intentional ellipsis.",
+      "review_group": "4"
+    },
+    "personalization-widgets-shape-hexagon.png": {
+      "sha256": "5de8bbe0ea0b3ef734c7a2cfafc33d3ce422ec1e11ce83c3ff2df9f7f6c92f3a",
+      "result": "PASS",
+      "observation": "Favorites widget avatar shapes and names are distinct and legible; long-name ellipsis intentional.",
+      "review_group": "4"
+    },
+    "personalization-widgets-shape-rounded_square.png": {
+      "sha256": "19313af9e936c0ee38d8bd23a425340f4e400c40904a64ac766d4d03fd4d8a72",
+      "result": "PASS",
+      "observation": "Favorites widget avatar shapes and names are distinct and legible; long-name ellipsis intentional.",
+      "review_group": "4"
+    },
+    "personalization-widgets-shape-square.png": {
+      "sha256": "701096c44748cdaddb38ac0d9d6f79bf1d7f10c32c91681040487320fd1bdc76",
+      "result": "PASS",
+      "observation": "Favorites widget avatar shapes and names are distinct and legible; long-name ellipsis intentional.",
+      "review_group": "4"
+    },
+    "recents-new-contact-editor.png": {
+      "sha256": "c4fa3553f708b2369b868c5a4ce77cbd2f76e78f4bb7a2ce9e0392ff38aa5525",
+      "result": "PASS",
+      "observation": "New-contact form headings, name fields, seeded number and Save button fit without collisions.",
+      "review_group": "4"
+    },
+    "recents-unknown-number-actions.png": {
+      "sha256": "7ec34c78dcca85485cad1e37796b9ce63858ad5af35771c4d4a83eba9fa12cc1",
+      "result": "PASS",
+      "observation": "Unknown-number expanded actions show readable separate Hebrew Details/Add/Message/Call affordances.",
+      "review_group": "4"
+    },
+    "settings-dark-bottom.png": {
+      "sha256": "4f13644439554b2b46985ae0ea38f02079bab946c003c805904139aeeeaad08a",
+      "result": "PASS",
+      "observation": "Bottom settings rows, permissions prompts, reminder/changelog entries and version fit; top edge is scrolled content.",
+      "review_group": "4"
+    },
+    "settings-dark.png": {
+      "sha256": "afed33ac82ead90dcefbef7963e3b6fdf6b6385f2aad01fe47aba2a1e9d6c93d",
+      "result": "PASS",
+      "observation": "Settings permission descriptions/status actions/version remain legible and aligned; bottom/top cropped content is within scrolling viewport.",
+      "review_group": "4"
+    },
+    "settings-light-bottom.png": {
+      "sha256": "0480eb31694a60fb89fed9f9d73abfce5f92d63c9696c87b39f53dfe60a7e391",
+      "result": "PASS",
+      "observation": "Settings permission descriptions/status actions/version remain legible and aligned; bottom/top cropped content is within scrolling viewport.",
+      "review_group": "4"
+    },
+    "settings-light.png": {
+      "sha256": "35b971f706f99bc6c4ceb3367088e0f40ca9a1060e46ffa73b90efcdbcc1949a",
+      "result": "PASS",
+      "observation": "Settings permission descriptions/status actions/version remain legible and aligned; bottom/top cropped content is within scrolling viewport.",
+      "review_group": "4"
+    },
+    "widget-dark-contact-2x1.png": {
+      "sha256": "964cb2b1bdbf905d882f397f96343b82655f42db71847b0a9da65b7df8f140e3",
+      "result": "PASS",
+      "observation": "Small contact widget shows readable Hebrew name/number and distinct avatar.",
+      "review_group": "4"
+    },
+    "widget-dark-empty.png": {
+      "sha256": "c22a5b8f20ba91eccc9ee47a808afcb738b98cea6cfac518f467c37cb6af73ed",
+      "result": "PASS",
+      "observation": "Empty widget state contains readable heading and guidance within bounds.",
+      "review_group": "4"
+    },
+    "widget-dark-favorites-2x2-largefont.png": {
+      "sha256": "7616bdd75256421712beb028edbe686eb8ec1a5df892f187c1fe8706deb677a3",
+      "result": "PASS",
+      "observation": "Large-font narrow favorites widget keeps all four names/avatars legible; product title deliberately ellipsizes.",
+      "review_group": "4"
+    },
+    "widget-dark-favorites-2x2.png": {
+      "sha256": "5021543c8cd04328defd5d5ccf976c4e182b4cf94991c4e3a33c58e5a2e4c99a",
+      "result": "PASS",
+      "observation": "Widget title, names/number and avatars fit within expected card bounds with clear contrast.",
+      "review_group": "4"
+    },
+    "widget-dark-favorites-4x2.png": {
+      "sha256": "823e4a57b9d95432f00816f565bb884ff61ee049c3413486231772b68c36b39e",
+      "result": "PASS",
+      "observation": "Widget title, names/number and avatars fit within expected card bounds with clear contrast.",
+      "review_group": "4"
+    },
+    "widget-dark-permission.png": {
+      "sha256": "b7d36c0d496d72f97290dd137d71070a8723f1839552f5df2b3b2574819b1214",
+      "result": "PASS",
+      "observation": "Permission-required widget explains missing contacts access and app action clearly.",
+      "review_group": "4"
+    },
+    "widget-dark-quick-1x1.png": {
+      "sha256": "b8d6ba3cb5d6236d7568ebae3b600e5cdebc35ccf3d1b660882580014d59ad70",
+      "result": "PASS",
+      "observation": "1x1 quick-call widget silhouette/name fit in small tile with intentional ellipsis.",
+      "review_group": "4"
+    },
+    "widget-dark-two-favorites.png": {
+      "sha256": "b281f92891dd41b5f3f156c2e5c28287a37843ae41f572b2cdf5f0f618cd48f2",
+      "result": "PASS",
+      "observation": "Widget title, names/number and avatars fit within expected card bounds with clear contrast.",
+      "review_group": "4"
+    },
+    "widget-light-contact-2x1.png": {
+      "sha256": "8c1c09ddf363df5e378c03c5de269580281b33171a5dd2eb17d30c1005cff8e9",
+      "result": "PASS",
+      "observation": "Widget title, names/number and avatars fit within expected card bounds with clear contrast.",
+      "review_group": "4"
+    },
+    "widget-light-empty.png": {
+      "sha256": "d1a1fcb2c949ee67ce4ee5817561d78741a4baa7b4a84b452a73128704bd2aac",
+      "result": "PASS",
+      "observation": "Empty favorites state guidance is fully visible.",
+      "review_group": "4"
+    },
+    "widget-light-favorites-2x2-largefont.png": {
+      "sha256": "fc589da513a191800ed14667e045287fb7278ab6b1e849935b2d143ba1d3951e",
+      "result": "PASS",
+      "observation": "Large-font narrow favorites widget keeps names and avatars readable; product header deliberately ellipsizes.",
+      "review_group": "4"
+    },
+    "widget-light-favorites-2x2.png": {
+      "sha256": "8c7efa7521db90404e00b44894de249afc5b0dc651c13c1cc94e74b928c33ea9",
+      "result": "PASS",
+      "observation": "Favorites widget names and header fit with coherent light contrast and spacing.",
+      "review_group": "4"
+    },
+    "widget-light-favorites-4x2.png": {
+      "sha256": "fee79e95da29e15661cf6d338eb559ecd23f07defd6789a504357bdb7de7107c",
+      "result": "PASS",
+      "observation": "Favorites widget names and header fit with coherent light contrast and spacing.",
+      "review_group": "4"
+    },
+    "widget-light-permission.png": {
+      "sha256": "e2791be4cf4260aa400aa9b962be9e3abac74e7f7c1fbf5e3083c4592c4eab4c",
+      "result": "PASS",
+      "observation": "Permission-required widget explanation fits and remains legible.",
+      "review_group": "4"
+    },
+    "widget-light-quick-1x1.png": {
+      "sha256": "3e1177fec2240439e5c45203227c68b70091f6b80e0314f82b9dd3464428d72e",
+      "result": "PASS",
+      "observation": "Small quick-call tile has deliberate name ellipsis, with no visible overflow.",
+      "review_group": "4"
+    },
+    "widget-light-two-favorites.png": {
+      "sha256": "d52a2c625c1f992967ff1a212805344a259262a3c708f1f2e7271285f4089edd",
+      "result": "PASS",
+      "observation": "Two favorites stay aligned to RTL side of wide light card with clear header/names.",
+      "review_group": "4"
+    },
+    "widget-reconfigured.png": {
+      "sha256": "6bf494b55e8399df25eb3d815b6d857300698a4d679554a1fa4cac7cf89ce387",
+      "result": "PASS",
+      "observation": "Reconfigured contact tile shows the new Hebrew contact label and avatar without clipping.",
+      "review_group": "4"
+    },
+    "assistant-entry-light-en.png": {
+      "sha256": "d0812d6409f0fcea1962d7549e48d35ffb6ebe6845e2ea1b7ec5e45318a5bef7",
+      "result": "PASS",
+      "observation": "Short visible hint fits; command actions and native Close readable.",
+      "review_group": "assistant"
+    },
+    "assistant-contact-matches-light-en.png": {
+      "sha256": "e32867eded68f6f12e2f6edc52b6fe22ab76e9f498a4ce619c62624508534e92",
+      "result": "PASS",
+      "observation": "Two distinct full contact names/numbers and separate Select to call actions; Close visible.",
+      "review_group": "assistant"
+    },
+    "assistant-confirmation-cancel-light-en.png": {
+      "sha256": "4f0bc8afb73a77763d8274fc63faef965909d8c7a912c9cb3c7de18a0e8f0bbf",
+      "result": "PASS",
+      "observation": "Full name/number; clearly separated CANCEL and CALL, no joined-label defect.",
+      "review_group": "assistant"
+    },
+    "assistant-confirmation-amoled-he.png": {
+      "sha256": "1a71ac9fb264ca62c03739e7d1eeafe08f135c598f795c7ef1d7d331dd9624e3",
+      "result": "PASS",
+      "observation": "Full Hebrew confirmation, number and distinct cancel/dial buttons on dark dialog.",
+      "review_group": "assistant"
+    },
+    "assistant-business-dark-he.png": {
+      "sha256": "0317d8b9f43618d0d2e38858828a0b4a494adcac4b721737db88d532e8ca3119",
+      "result": "PASS",
+      "observation": "Visible source/license caveat/URLs and business number; scrolling content remains available.",
+      "review_group": "assistant"
+    },
+    "assistant-history-dark-he.png": {
+      "sha256": "839fcbb2b3db6765f2de3b8eae696751b077c6d067c59e9975498698108f4311",
+      "result": "PASS",
+      "observation": "Missed-call identity/date/time and number visible; AM/PM wraps onto its own line but is not clipped.",
+      "review_group": "assistant"
+    },
+    "assistant-unsupported-dark-he.png": {
+      "sha256": "392aee67d00b43f52568718f7969cfb6f7f9b5272912ca0c8a5d0001b50ca601",
+      "result": "PASS",
+      "observation": "Complete honest Hebrew unsupported response visible above Close.",
+      "review_group": "assistant"
+    },
+    "assistant-permission-revoked-amoled-he.png": {
+      "sha256": "07a0fcf8d86f73e1702b180f8e89e541dd0a8b1c0389638e3af4f7c0ec219649",
+      "result": "PASS",
+      "observation": "Effective-denial message visible, no sensitive result rows; scrolled form uses normal viewport clipping.",
+      "review_group": "assistant"
+    },
+    "assistant-real-call-confirmed.png": {
+      "sha256": "9949676ae98d52a77085c5cf888bfab0d2257f1e21b0b8caa228b38e580471d6",
+      "result": "PASS",
+      "observation": "Full actual number, dialing state, four visible controls and prominent end-call button.",
+      "review_group": "assistant"
+    }
+  },
+  "missing_or_invented_native_upgrade_claim": false
+}

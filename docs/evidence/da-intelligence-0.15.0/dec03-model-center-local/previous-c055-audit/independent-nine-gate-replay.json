@@ -1,0 +1,34 @@
+{
+  "all_nine_gate_replay_passed": true,
+  "authentic_report_equal": true,
+  "source_sha": "c055a4b904cf61f468c9c71e71f34d2ce1c2b04a",
+  "app_tree": "da56ee984835a8838253f122dd9f858b4979be18",
+  "workflow_run_id": "47065151401",
+  "total_functional_pngs": 282,
+  "native_junit": {
+    "tests": 44,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "files_sha256": {
+      "connected/debug/TEST-emulator-5554 - 13-_app-.xml": "7e0f875128350b6a1aa2ba3f51f5312581271f1e8c229b08d472e0856444a7a4"
+    }
+  },
+  "runtime_denied_restarted_phase": {
+    "class": "com.dacaller.app.LocalAssistantIntegrationTest",
+    "method": "testAssistantEffectivePermissionRevocationAndRuntimeDeniedPhase",
+    "tests": 1,
+    "raw_sha256": "59be732ad7e289c119b1dfa5bf9b20b2f22fb65fa4c216bfa509e8acf1093454",
+    "method_of_validation": "Verbatim native InstrumentationTestRunner statuses; no synthesized JUnit"
+  },
+  "full_visual_review_verified": false,
+  "publication_allowed": false,
+  "native_call_bar_automatic_summary": {
+    "frames": 101,
+    "native_navigation_glyphs_each": 3,
+    "minimum_measured_navigation_pixels": 328,
+    "minimum_measured_status_pixels": 252,
+    "automatic_pixel_proof_only": true,
+    "human_visual_approval": false
+  }
+}

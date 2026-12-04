@@ -1,0 +1,7 @@
+{
+  "app/src/main/java/com/dacaller/app/LocalAssistantDialog.java": "2d508c9a14612aa502ad3fc5c5238726ce2539b55fc079811ef15dec680539d1",
+  "app/src/test/java/com/dacaller/app/LocalAssistantDialogTest.java": "320347cd3201a72d60f78fd5651f7ce51e1622748afdcd8aeadcff8778241b99",
+  "app/src/androidTest/java/com/dacaller/app/LocalAssistantIntegrationTest.java": "20f36e42d9ebc21f387c84d082dae817e24209ac794b5f5eda03d68aa68d996d",
+  "scripts/verify-local-assistant-native.py": "e31a65dc48c3bcf99f3f609ceee2e9868b927eabcd4352fbbd1ad53c64b82fbb",
+  "scripts/tests/test_da_caller_local_assistant_native.py": "1cf9118ef9e2b101d237005fae6af88ed4a6201630514177c33e91fa2382791d"
+}

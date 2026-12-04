@@ -1,0 +1,27 @@
+test_actual_single_record_and_emulator_baseline_identity_are_required (test_da_caller_model_center_native.ModelCenterContracts.test_actual_single_record_and_emulator_baseline_identity_are_required) ... ok
+test_complete_png_bytes_and_raw_state_are_rechecked_not_only_boolean_report (test_da_caller_model_center_native.ModelCenterContracts.test_complete_png_bytes_and_raw_state_are_rechecked_not_only_boolean_report) ... FAIL
+test_instrumentation_failure_plus_pull_timeout_still_restores_all_states_and_raw_bytes (test_da_caller_model_center_native.ModelCenterContracts.test_instrumentation_failure_plus_pull_timeout_still_restores_all_states_and_raw_bytes) ... ok
+test_invalid_raw_state_is_saved_before_parsing_and_never_mutated (test_da_caller_model_center_native.ModelCenterContracts.test_invalid_raw_state_is_saved_before_parsing_and_never_mutated) ... ok
+test_partial_checks_fake_readiness_reused_frames_and_wrong_native_palette_are_rejected (test_da_caller_model_center_native.ModelCenterContracts.test_partial_checks_fake_readiness_reused_frames_and_wrong_native_palette_are_rejected) ... ok
+test_unmodified_nine_gate_failure_stops_before_any_device_access (test_da_caller_model_center_native.ModelCenterContracts.test_unmodified_nine_gate_failure_stops_before_any_device_access) ... ok
+
+======================================================================
+FAIL: test_complete_png_bytes_and_raw_state_are_rechecked_not_only_boolean_report (test_da_caller_model_center_native.ModelCenterContracts.test_complete_png_bytes_and_raw_state_are_rechecked_not_only_boolean_report)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/work/da-caller-015-dec02/source/scripts/tests/test_da_caller_model_center_native.py", line 96, in test_complete_png_bytes_and_raw_state_are_rechecked_not_only_boolean_report
+    with self.assertRaises((ValueError,RuntimeError)):gate.verify(self.root,out)
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/work/da-caller-015-dec02/source/scripts/verify-model-center-native.py", line 98, in verify
+    modern.png(path.read_bytes(),path.name)  # Original strict480x854 PNG/CRC/stream verifier.
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/work/da-caller-015-dec02/source/scripts/verify-modern-features-native.py", line 105, in png
+    require(zlib.crc32(kind + chunk) & 0xffffffff == crc, f"PNG CRC mismatch: {name}")
+  File "/workspace/work/da-caller-015-dec02/source/scripts/verify-modern-features-native.py", line 51, in require
+    raise AssertionError(message)
+AssertionError: PNG CRC mismatch: models-empty-amoled-he-bottom.png
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.146s
+
+FAILED (failures=1)

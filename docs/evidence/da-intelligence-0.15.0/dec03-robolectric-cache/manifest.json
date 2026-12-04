@@ -1,0 +1,72 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4933,
+      "sha256": "b53289a50733ae363d5c48ab64f641e6eb97ecb315083a97151a39424b911611"
+    },
+    {
+      "path": "actual-ad2-282-review.json",
+      "bytes": 158741,
+      "sha256": "0b350c37a5fc3e5f222f59c0ae59c40e8e05abd4412462d30cd9d32ddeac34f6"
+    },
+    {
+      "path": "actual-business-68.log",
+      "bytes": 11151,
+      "sha256": "029a7cf9a20f2e81542c0ed082f0598e77b6ac03a916757d039f3f5dbb17bad4"
+    },
+    {
+      "path": "actual-c739-attempt2-failure.json",
+      "bytes": 1653,
+      "sha256": "6e9bb8bfe0c9344703a6e1b5d83849355ab6811c626813c745f0993e960e5582"
+    },
+    {
+      "path": "actual-host-543-audit.json",
+      "bytes": 11927,
+      "sha256": "338e3b5c552b2a17c78e75c5bdf779127f0dd7ea6fc45a2b4e15667a950abc2e"
+    },
+    {
+      "path": "actual-host-xml-and-bootstrap-stacks.zip",
+      "bytes": 95721,
+      "sha256": "44ba6009a1b2edc7e638bfe017149d3801d15b1bcc76d9b1e784d757f81f41dd"
+    },
+    {
+      "path": "actual-local-four-sdk-audit.json",
+      "bytes": 1441,
+      "sha256": "bb5147368951c9911c6b036a5ec2f297db3ae8bf41d09352c51632755671e5df"
+    },
+    {
+      "path": "actual-offline-build.log",
+      "bytes": 5403,
+      "sha256": "39038f65cb11343ac5a792638687eb87bc73ddd9247d1969d6b5d161f25f3e4e"
+    },
+    {
+      "path": "actual-offline-sdk-preflight.json",
+      "bytes": 953,
+      "sha256": "2e2741e10ce21b15f52d9b305a2a40d9607d21696e3681525628adb0daa06072"
+    },
+    {
+      "path": "actual-rejected-property-override.log",
+      "bytes": 2361,
+      "sha256": "878ab175ec3ab132997e639f24662e29116f8e4fa3a11bc17d2be115aef324b0"
+    },
+    {
+      "path": "actual-status.json",
+      "bytes": 1926,
+      "sha256": "5c53352845070dc19b008174df3529da3edfda6d7b991dd416aff9f7b641b347"
+    },
+    {
+      "path": "actual-tooling-177.log",
+      "bytes": 35247,
+      "sha256": "2a010acf55f1b39452ed55d0236eb68a9101ccf18ad520c428638b8c7ab27745"
+    },
+    {
+      "path": "actual-worker-task-configuration.json",
+      "bytes": 191,
+      "sha256": "5cc506a94f62cbd54f530d736abbae6769b98d2579d2adb5efe51f250cdd03f4"
+    }
+  ],
+  "registry_requests_this_work": 0,
+  "no_new_ci": true,
+  "publication_allowed": false
+}

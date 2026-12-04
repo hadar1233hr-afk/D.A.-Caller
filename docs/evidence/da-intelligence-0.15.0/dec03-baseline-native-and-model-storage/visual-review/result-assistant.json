@@ -1,0 +1,79 @@
+{
+  "source_sha": "94d867374839afdb1562992c52d3e25ab3b81e9b",
+  "reviewed": 10,
+  "passed": 9,
+  "incomplete": 1,
+  "full_visual_approval": false,
+  "rows": [
+    {
+      "file": "assistant-entry-light-en.png",
+      "sha256": "bc9e2856cdc64ebe55f9b8b53c1e1013dad7c26627f11a6503b9731e8f6575dc",
+      "result": "PASS",
+      "observation": "Short hint fits, full command actions and Close are visible.",
+      "method": "OriginalPNG opened with view_image"
+    },
+    {
+      "file": "assistant-contact-matches-light-en.png",
+      "sha256": "bb895e91cb000340df436518612782c381f331de0a495ba01d00ef373fce0819",
+      "result": "PASS",
+      "observation": "Two distinct full contact names/numbers and separate selection actions.",
+      "method": "OriginalPNG opened with view_image"
+    },
+    {
+      "file": "assistant-history-dark-he.png",
+      "sha256": "82aebdbaf648d6c4270a966fb0b4e3bb12a9ecc365cd1cfddd894d0849ae60ee",
+      "result": "PASS",
+      "observation": "History kind/date/time/number all visible; AM/PM wraps without clipping.",
+      "method": "OriginalPNG opened with view_image"
+    },
+    {
+      "file": "assistant-runtime-permissions-denied.png",
+      "sha256": "26f8a74b7d0b5e8b01111d0e23fe1850503f6b26c5daeffcc56e64ee15972314",
+      "result": "INCOMPLETE",
+      "observation": "No sensitive result rows, but the denial message is below the visible viewport. Functional denied proof passed; capture does not show its feedback.",
+      "method": "OriginalPNG opened with view_image"
+    },
+    {
+      "file": "assistant-confirmation-cancel-light-en.png",
+      "sha256": "e156e39673ef85777a4abf50cae4832cf4f7f554589c09c9c5b92905645f4c28",
+      "result": "PASS",
+      "observation": "Full name/number and clearly separated Cancel/Call actions.",
+      "method": "OriginalPNG opened with view_image"
+    },
+    {
+      "file": "assistant-confirmation-amoled-he.png",
+      "sha256": "c44541870432d38cdfaa3db8c867fb7620f8c0b7611be4f12337d6bf2adca0d9",
+      "result": "PASS",
+      "observation": "Full Hebrew confirmation and distinct cancel/dial buttons.",
+      "method": "OriginalPNG opened with view_image"
+    },
+    {
+      "file": "assistant-business-dark-he.png",
+      "sha256": "10437ce1f80190ee5150a1d910a4abbed41d6f0d51fd7183fd912f1594f9933a",
+      "result": "PASS",
+      "observation": "Visible source/license caveat and business identity/number; scrolling content remains available.",
+      "method": "OriginalPNG opened with view_image"
+    },
+    {
+      "file": "assistant-unsupported-dark-he.png",
+      "sha256": "1e94bb97b9d185fc445602db4b6f29c8b8ee43d01690db15a28a5f3a489bf29c",
+      "result": "PASS",
+      "observation": "Full honest unsupported response visible above Close.",
+      "method": "OriginalPNG opened with view_image"
+    },
+    {
+      "file": "assistant-real-call-confirmed.png",
+      "sha256": "8b513b3ed227464162cfbcccfaebec4680b3711bbdb4594b95e824711db7db84",
+      "result": "PASS",
+      "observation": "Actual fixture number/dialing state, four controls and visible hangup.",
+      "method": "OriginalPNG opened with view_image"
+    },
+    {
+      "file": "assistant-permission-revoked-amoled-he.png",
+      "sha256": "15a3c99a82fc5b2ed2b9d934b91f3b12f81853d505b13657107268ade9443eed",
+      "result": "PASS",
+      "observation": "Full effective-denial message visible, no sensitive result rows.",
+      "method": "OriginalPNG opened with view_image"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4076,
+      "sha256": "392d131a43dc6cd8ae7e67d42e62f751eba8ece5843ec6d370fd2938075396b6"
+    },
+    {
+      "path": "actual-ad2-native-protocols.zip",
+      "bytes": 1822661,
+      "sha256": "575f1be3c8463bd51bc56598332feff0200ad696a1f221cb91d54dcba4353e51"
+    },
+    {
+      "path": "actual-status.json",
+      "bytes": 1857,
+      "sha256": "312a2bafb8a0a733e96723ce34a794fcae2515c8092d1e609c9faac8ecf1a5f6"
+    },
+    {
+      "path": "airplane-control-focused-final.log",
+      "bytes": 2479,
+      "sha256": "c67b4a0fab86038ceda0fe9a9a909507df4d2cb761ecd581b122116c3de3f51f"
+    },
+    {
+      "path": "airplane-control-tooling-final.log",
+      "bytes": 265,
+      "sha256": "f1d9908a28201b10bd829e8dc5f8fc1301f84de3e4b05fb64d030fca49853f2e"
+    }
+  ],
+  "actual_focused_contracts": 10,
+  "actual_ci_contracts": 164,
+  "new_api33_control_executed": false,
+  "new_model_native_executed": false,
+  "publication_allowed": false
+}

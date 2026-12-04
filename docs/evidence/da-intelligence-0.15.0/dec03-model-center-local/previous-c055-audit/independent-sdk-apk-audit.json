@@ -1,0 +1,58 @@
+{
+  "tested-baseline": {
+    "bytes": 1386397,
+    "sha256": "a7102c040ba144fb946bbe173e0fade746e852b23b4988fe74ed39b445cb803c",
+    "application_id": "com.dacaller.app",
+    "version_code": 24,
+    "version_name": "0.15.0",
+    "certificate_sha256": "c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe",
+    "actual_sdk_signature_verified": true,
+    "signers": 1,
+    "rsa_bits": 3072,
+    "no_internet_permission": true
+  },
+  "installed-baseline": {
+    "bytes": 1386397,
+    "sha256": "a7102c040ba144fb946bbe173e0fade746e852b23b4988fe74ed39b445cb803c",
+    "application_id": "com.dacaller.app",
+    "version_code": 24,
+    "version_name": "0.15.0",
+    "certificate_sha256": "c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe",
+    "actual_sdk_signature_verified": true,
+    "signers": 1,
+    "rsa_bits": 3072,
+    "no_internet_permission": true
+  },
+  "candidate": {
+    "bytes": 1386413,
+    "sha256": "1eb2f89f51bffd9144c9d6519bb54f316465f25c8eba87b973777ba2afa52c12",
+    "application_id": "com.dacaller.app",
+    "version_code": 25,
+    "version_name": "0.15.0-upgrade.test.1",
+    "certificate_sha256": "c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe",
+    "actual_sdk_signature_verified": true,
+    "signers": 1,
+    "rsa_bits": 3072,
+    "no_internet_permission": true
+  },
+  "installed-candidate": {
+    "bytes": 1386413,
+    "sha256": "1eb2f89f51bffd9144c9d6519bb54f316465f25c8eba87b973777ba2afa52c12",
+    "application_id": "com.dacaller.app",
+    "version_code": 25,
+    "version_name": "0.15.0-upgrade.test.1",
+    "certificate_sha256": "c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe",
+    "actual_sdk_signature_verified": true,
+    "signers": 1,
+    "rsa_bits": 3072,
+    "no_internet_permission": true
+  },
+  "limits": {
+    "owner_independent_backup_confirmed": false,
+    "full_visual_review_verified": false,
+    "publication_allowed": false,
+    "physical_device_verified": false,
+    "future_016_verified": false,
+    "old_014_upgrade_verified": false
+  }
+}

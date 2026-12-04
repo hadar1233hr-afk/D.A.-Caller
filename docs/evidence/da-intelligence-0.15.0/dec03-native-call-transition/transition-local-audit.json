@@ -1,0 +1,20 @@
+{
+  "actual_focused_host": 20,
+  "classes": 1,
+  "host_new_transition_case_passed": true,
+  "focused_covers_all_five_styles": true,
+  "current_full_host_not_rerun": true,
+  "prior_current_main_host_542_ci_pass": true,
+  "build_debug_and_androidtest": true,
+  "lint": {
+    "Error": 0,
+    "Warning": 19
+  },
+  "main_source_unchanged": true,
+  "original44_native_case_ids_unchanged": true,
+  "original_geometry_assertions_preserved": true,
+  "native_execution_pending": true,
+  "full_visual_review": false,
+  "delivery_allowed": false,
+  "publication_allowed": false
+}

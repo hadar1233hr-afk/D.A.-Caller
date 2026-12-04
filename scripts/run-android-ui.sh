@@ -15,7 +15,9 @@ mkdir -p app/build
   adb shell cmd overlay list --user 0
   adb shell settings get secure navigation_mode
 } > app/build/ui-device-config.txt
-adb shell rm -rf /sdcard/Download/DA-CALLER-snapshots /sdcard/Download/DA-CALLER-next-snapshots
+adb shell rm -rf /sdcard/Download/DA-CALLER-snapshots /sdcard/Download/DA-CALLER-next-snapshots /sdcard/Download/DA-CALLER-assistant-snapshots
+rm -rf app/build/ui-assistant-snapshots
+mkdir -p app/build/ui-assistant-snapshots
 # Only this host bridge may drive the disposable emulator's simulated modem.
 # The native integration test communicates requests through bounded JSON files;
 # it receives actual Android Telecom calls instead of injecting fixture state.
@@ -37,9 +39,12 @@ for call_driver_attempt in {1..50}; do
 done
 test -f app/build/emulator-call-driver.ready.json
 test_status=0
-# Leave time inside the job's30-minute budget to retain the actual emulator
-# state if instrumentation blocks instead of reaching a test assertion.
-timeout --signal=INT --kill-after=30s 15m ./gradlew --no-daemon :app:connectedDebugAndroidTest || test_status=$?
+# The four dedicated assistant cases run in addition to every original case.
+# Keep a bounded run and leave room in the30-minute job for the restarted
+# permission phase, diagnostics and artifact retention.
+# AGP/UTP otherwise uninstalls BOTH APKs after the main suite, destroying the
+# installation needed by the restarted permission and data-preservation probes.
+timeout --signal=INT --kill-after=30s 20m ./gradlew --no-daemon -Pandroid.injected.androidTest.leaveApksInstalledAfterRun=true :app:connectedDebugAndroidTest || test_status=$?
 mkdir -p app/build/ui-snapshots
 if [ "$test_status" -ne 0 ]; then
   timeout 15s adb logcat -d -t 3000 > app/build/ui-snapshots/host-failure-logcat.txt 2>&1 || true
@@ -51,7 +56,11 @@ fi
 adb pull /sdcard/Download/DA-CALLER-snapshots/ app/build/ui-snapshots/ || true
 mkdir -p app/build/ui-modern-snapshots
 adb pull /sdcard/Download/DA-CALLER-next-snapshots/ app/build/ui-modern-snapshots/ || true
+adb pull /sdcard/Download/DA-CALLER-assistant-snapshots/ app/build/ui-assistant-snapshots/ || true
 if [ "$test_status" -ne 0 ]; then exit "$test_status"; fi
+# Require the exact main/test bytes and packaged runner still installed. Never
+# reinstall here: that could hide cleanup or data loss between native phases.
+python3 scripts/verify-native-retained-install.py --output app/build/ui-assistant-snapshots/retained-install
 python3 scripts/verify-ui-matrix.py app/build/ui-snapshots
 python3 scripts/verify-personalization-matrix.py app/build/ui-snapshots
 python3 scripts/verify-call-integration-matrix.py app/build/ui-snapshots
@@ -62,3 +71,27 @@ python3 scripts/verify-callback-business-matrix.py app/build/ui-snapshots
 
 # Additive current-feature proof; every original245-frame verifier above remains required.
 python3 scripts/verify-modern-features-native.py app/build/ui-snapshots app/build/ui-modern-snapshots
+
+# Revoking Android runtime flags can kill the instrumented application. Do it
+# between processes, then run exactly the dedicated denied-permission case.
+# Keep the runner's verbatim native statuses rather than manufacturing JUnit.
+permission_status=0
+python3 scripts/verify-local-assistant-native.py --run-runtime-phase app/build/ui-assistant-snapshots || permission_status=$?
+adb pull /sdcard/Download/DA-CALLER-assistant-snapshots/ app/build/ui-assistant-snapshots/ || true
+if [ "$permission_status" -ne 0 ]; then exit "$permission_status"; fi
+python3 scripts/verify-local-assistant-native.py app/build/ui-snapshots app/build/ui-modern-snapshots app/build/ui-assistant-snapshots app/build/outputs/androidTest-results
+
+# Separate explicit model-center phase; retain all44 main cases and all9 gates.
+# The host saves/restores actual airplane/Wi-Fi/font settings, while native code
+# reads real local fixture descriptors and captures honest storage/inspection UI.
+python3 scripts/verify-model-center-native.py app/build app/build/ui-model-center --run-phase
+
+# Separate real replacement install after all44 cases and denied/restoration.
+# The exact baseline is retained; a version-only, same-key candidate builds in
+# an isolated disposable worktree. No JUnit case or historical gate is removed.
+python3 scripts/verify-upgrade-baseline-015.py \
+  --baseline-apk app/build/outputs/apk/debug/app-debug.apk \
+  --baseline-context app/build/signing-context.json \
+  --output app/build/upgrade-baseline-015 \
+  --apksigner "$ANDROID_HOME/build-tools/35.0.0/apksigner" \
+  --aapt "$ANDROID_HOME/build-tools/35.0.0/aapt"

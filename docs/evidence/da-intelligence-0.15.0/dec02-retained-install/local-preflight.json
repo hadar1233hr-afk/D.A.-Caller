@@ -1,0 +1,32 @@
+{
+  "host_tests": 493,
+  "unique_host_cases": 493,
+  "host_classes": 47,
+  "host_failures": 0,
+  "host_errors": 0,
+  "host_skipped": 0,
+  "python_broad_contracts": 186,
+  "ci_selected_python_contracts": 150,
+  "debug_build": "PASS",
+  "android_test_build": "PASS",
+  "lint_errors": 0,
+  "lint_warnings": 19,
+  "actual_repaired_native_execution": false,
+  "permanent_signature_of_this_new_source_verified": false,
+  "actual_upgrade_verified": false,
+  "publication_allowed": false,
+  "source_sha_before_commit": "55bd1c044d142ca72c90fb533c92a55f27e3c027",
+  "main_production_delta": [
+    "app/src/main/java/com/dacaller/app/FastPages.java"
+  ],
+  "source_inputs_sha256": {
+    "app/src/main/java/com/dacaller/app/FastPages.java": "10218f58a4b3bb39c2b30f8ca80d4dab397fe906b72f842dc4662b4869c5dfc0",
+    "app/src/test/java/com/dacaller/app/RecentInlinePresentationTest.java": "5b695b7bd1b3b9c18bb4459b7859aed711d200978b100849ea005c7a6fdb57ad",
+    ".github/workflows/android.yml": "3e8a0e95b740278f75b6b34163a7d391b1ebc624a88430c10512680b81da5055",
+    "scripts/run-android-ui.sh": "c35107769ad4eecaef95edfa7f423b48dc7f4b889fc6af31b4e97000d32fa19a",
+    "scripts/verify-native-retained-install.py": "d8941868c0d2f52baaeaa1afe1c92ba11e762fdaf984d40ce765ef48ef391466",
+    "scripts/tests/test_da_caller_retained_install.py": "0869aa982fac884448065323182342914ed274e44d216b5b0010937779a528a0",
+    "scripts/tests/test_release_012_stage.py": "539fc780c2f89949a6cb89bfb4aaf42774f990d75e95d1f780538181f9bc1513"
+  },
+  "local_reports_sha256": "c004c2e6e9e1242298cf1711ab6d50c3ac30a9a5d4048b214828810aa14396bf"
+}

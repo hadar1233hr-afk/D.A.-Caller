@@ -1,0 +1,16 @@
+{
+  "ci": 47125337937,
+  "source_sha": "31bb648854851ea67672fa42253199a5b93c02a3",
+  "files": [
+    {
+      "path": "actual-ci-failure.zip",
+      "bytes": 105806,
+      "sha256": "f944d0e25ec8e80bb3e50547e580735f572bccac43d95ccc0c99ed283208ccf1"
+    }
+  ],
+  "full_visual_review": false,
+  "model_center_executed": false,
+  "upgrade_executed": false,
+  "delivery_allowed": false,
+  "publication_allowed": false
+}

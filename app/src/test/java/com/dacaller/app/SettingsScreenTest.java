@@ -54,6 +54,14 @@ public final class SettingsScreenTest {
    assertEquals("מורחב",section.getStateDescription());
   }
  }
+ @Test public void localModelsOptionPreservesExistingSectionPreferencesAndStartsPrivateScreen(){
+  for(int i=1;i<=6;i++)prefs.edit().putBoolean("settings_group_open_"+i,(i&1)==1).commit();
+  try(ActivityController<MainActivity> ctl=Robolectric.buildActivity(MainActivity.class).setup()){
+   View row=ctl.get().findViewById(android.R.id.content).findViewWithTag("settings_models");assertNotNull(row);assertTrue(row.performClick());
+   Intent next=Shadows.shadowOf(ctl.get()).getNextStartedActivity();assertEquals(ModelManagerActivity.class.getName(),next.getComponent().getClassName());
+   for(int i=1;i<=6;i++)assertEquals((i&1)==1,prefs.getBoolean("settings_group_open_"+i,false));
+  }
+ }
  @Test public void returningFromPermissionUiRefreshesStatusWithoutReplacingOrScrollingCard(){
   prefs.edit().putBoolean("settings_group_open_5",true).apply();
   try(ActivityController<MainActivity> ctl=Robolectric.buildActivity(MainActivity.class).setup()){

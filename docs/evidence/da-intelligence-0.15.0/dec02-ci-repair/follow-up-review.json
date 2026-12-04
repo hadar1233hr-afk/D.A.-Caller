@@ -1,0 +1,31 @@
+{
+  "reviewed_at_utc": "2026-12-02T05:09:07.957915+00:00",
+  "source_head": "4c3701102ab013aee965521c0d7b890b5a7d81fa",
+  "assessment": "no blocking signing-gate defect found by bounded source-only review; no executed signing/native/test approval",
+  "tests_run_by_auditor": false,
+  "source_file_sha256": {
+    "scripts/da_caller_baseline_signing.py": "53f6cb1b7c6ff8a038b2671bf5898498f5204119dcba0204dd6d5fea5fc16c6e",
+    "docs/DA_CALLER_SIGNING_BASELINE_015.json": "9912720f380e296897077a629dcf64edbf752a4312c5a040fac6a1f5bb55558d",
+    ".github/workflows/android.yml": "eaa6c2f2a346b019be9650caf824e5896f9b7a0eb8f03c30e7c0152f3cf84249",
+    "scripts/tests/test_da_caller_baseline_signing.py": "64d3e68142b15d7e3d1b1a81db02a9c7ede9e15a6bffaed50e84e21028912b6c",
+    "scripts/verify-local-assistant-native.py": "770ed2de2fcbb0092867333d2b2a3c47eb6a33ee66c81c5950d95c0a30bc7487",
+    "scripts/tests/test_da_caller_local_assistant_native.py": "ca9640da0c612e28dd0e4f3b1bd5ae624d068ff5bb3ab8034925b838104dceb4",
+    "docs/DA_CALLER_SIGNING_POLICY.json": "4e18e09fcc41697590508e42e337f50bb3246c3928aaca190a6cf54204ee7b47",
+    "scripts/da_caller_signing.py": "a3d126dd8e57a89ad54200bea2cd0ff49d677b2b6a692170e5b0c147f70527c2",
+    "scripts/da_caller_ci_signing.py": "d2a65df0f430c7e042d418635d2ac9a974e30956a0a214da2ca7e7346f3b74fa",
+    "scripts/prepare-approved-012-release.py": "f922cf4bf6c3b303ed378e22bfda2d2ffd917c8de36eaca97130282a1c6d9abe",
+    "scripts/prepare-approved-013-release.py": "a3fa92ca1cd767647012defdaaa901f66e6133a5495608ade06458fc56a56d15",
+    ".github/workflows/release-012-approved.yml": "a6c480cbbc73f56dc5db5ccaf9a5da338917f54401c718f6b5d266bafccb8452",
+    ".github/workflows/release-013-approved.yml": "426c662bcf876055086762616e282ca3052c88573080ee36c3573728afe6be2a"
+  },
+  "legacy_byte_identity_to_initial_audit": {
+    "docs/DA_CALLER_SIGNING_POLICY.json": true,
+    "scripts/da_caller_signing.py": true,
+    "scripts/da_caller_ci_signing.py": true,
+    "scripts/prepare-approved-012-release.py": true,
+    "scripts/prepare-approved-013-release.py": true,
+    ".github/workflows/release-012-approved.yml": true,
+    ".github/workflows/release-013-approved.yml": true
+  },
+  "review_sha256": "014daf54a5091df75d8a9974826460019c701a3e59fdb7dc427c9e1f51c58919"
+}

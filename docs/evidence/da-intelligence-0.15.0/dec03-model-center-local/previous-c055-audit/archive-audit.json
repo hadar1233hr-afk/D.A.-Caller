@@ -1,0 +1,44 @@
+[
+  {
+    "kind": "tested",
+    "artifact_id": 15700415561,
+    "archive_path": "/workspace/attachments/8a3f7e2a-eb12-4b72-89d6-63b9516643ab/c055-tested.zip",
+    "archive_bytes": 1362349,
+    "archive_sha256": "a3eaae1a1e3734f94e2b4be99bc915d9e6e51ddc8f4251ae11363f14dca74ea3",
+    "members": 5,
+    "regular_files": 5,
+    "expanded_bytes": 1390916,
+    "crc_verified": true,
+    "path_duplicate_symlink_encryption_size_checks_passed": true,
+    "extracted_manifest_sha256": "640a5ca62c6093b08a16a0737845184d808042ba6fd16fa2e6720c1f34137671",
+    "output": "/workspace/work/da-caller-015-dec02/c055-ci/tested"
+  },
+  {
+    "kind": "checks",
+    "artifact_id": 15699506907,
+    "archive_path": "/workspace/attachments/6d16e632-4a36-4338-bfd2-015aeb81702e/c055-checks.zip",
+    "archive_bytes": 180863,
+    "archive_sha256": "3047e20bcd342bf60257163ab7ef0d57ffd39c94e70e6d98410b1bb0d22e96e0",
+    "members": 109,
+    "regular_files": 109,
+    "expanded_bytes": 618565,
+    "crc_verified": true,
+    "path_duplicate_symlink_encryption_size_checks_passed": true,
+    "extracted_manifest_sha256": "28d172a1fcf9499ab48ca239eaaacaa02422fdfaf9e08239502aea9304529606",
+    "output": "/workspace/work/da-caller-015-dec02/c055-ci/checks"
+  },
+  {
+    "kind": "ui",
+    "artifact_id": 15698924713,
+    "archive_path": "/workspace/attachments/6865c4b8-8aa2-4612-85b8-991d5e4a367a/c055-ui.zip",
+    "archive_bytes": 22039472,
+    "archive_sha256": "273b7760a50c7bd5362c18a98e7b86eac657fda6656b75f81162438be00bb74f",
+    "members": 540,
+    "regular_files": 540,
+    "expanded_bytes": 34662057,
+    "crc_verified": true,
+    "path_duplicate_symlink_encryption_size_checks_passed": true,
+    "extracted_manifest_sha256": "6160f64cca2d55110de9dd23910ed631a8be6a139c1a0cfd4ebb3f85c235c761",
+    "output": "/workspace/work/da-caller-015-dec02/c055-ci/ui"
+  }
+]

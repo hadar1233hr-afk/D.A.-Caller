@@ -1,0 +1,89 @@
+{
+  "source_sha": "c055a4b904cf61f468c9c71e71f34d2ce1c2b04a",
+  "workflow_run_id": 47065151401,
+  "runtime_denied_raw_protocol": {
+    "class": "com.dacaller.app.LocalAssistantIntegrationTest",
+    "method": "testAssistantEffectivePermissionRevocationAndRuntimeDeniedPhase",
+    "tests": 1,
+    "raw_sha256": "59be732ad7e289c119b1dfa5bf9b20b2f22fb65fa4c216bfa509e8acf1093454",
+    "method_of_validation": "Verbatim native InstrumentationTestRunner statuses; no synthesized JUnit"
+  },
+  "actual_permission_states": {
+    "before": {
+      "android.permission.READ_CONTACTS": true,
+      "android.permission.READ_CALL_LOG": true
+    },
+    "denied": {
+      "android.permission.READ_CONTACTS": false,
+      "android.permission.READ_CALL_LOG": false
+    },
+    "restored": {
+      "android.permission.READ_CONTACTS": true,
+      "android.permission.READ_CALL_LOG": true
+    }
+  },
+  "actual_uid_package_appops": {
+    "before": {
+      "READ_CONTACTS": {
+        "package": "allow",
+        "uid": "allow"
+      },
+      "READ_CALL_LOG": {
+        "package": "allow",
+        "uid": "allow"
+      }
+    },
+    "restored": {
+      "READ_CONTACTS": {
+        "package": "allow",
+        "uid": "allow"
+      },
+      "READ_CALL_LOG": {
+        "package": "allow",
+        "uid": "allow"
+      }
+    }
+  },
+  "restarted_denied_verified": true,
+  "permission_appops_restoration_verified": true,
+  "upgrade_raw_protocols_valid": true,
+  "actual_install_r_raw_success": true,
+  "higher_code_same_key_upgrade_verified": true,
+  "fixture_cleanup_verified": true,
+  "baseline_bytes_unchanged": true,
+  "preserved_fixture_sha256": "f2ff7e687025c206744f9144d5563b7e51c8ac81b954fcc791fa88749a4acbee",
+  "same_android_uid_verified": true,
+  "contact_raw_id_and_data_rows_equal": true,
+  "contact_data_row_count": 2,
+  "six_typed_preferences_equal": true,
+  "archive_all_fields_and_unrelated_rows_equal": true,
+  "private_binary_and_journal_equal": true,
+  "baseline_version": "0.15.0",
+  "baseline_code": 24,
+  "candidate_version": "0.15.0-upgrade.test.1",
+  "candidate_code": 25,
+  "retained_install_observer_passed": true,
+  "candidate_build_log_success": true,
+  "raw_sha256": {
+    "upgrade-baseline-015/seed.txt": "65550a64b37519a912d7e438f78498e78953117624c3e660f36b49166e9ec648",
+    "upgrade-baseline-015/seed.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "upgrade-baseline-015/verify.txt": "d82f40031f577786c046a648a3d1a8e96e781b3cbb306a1559f27b90b4249d5e",
+    "upgrade-baseline-015/verify.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "upgrade-baseline-015/cleanup.txt": "3fc8ee1d7e7254f0fe22c647950da33d6b16184ec1be82bc7a1996b606ff2103",
+    "upgrade-baseline-015/cleanup.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "upgrade-baseline-015/adb-install-r.txt": "781a31c82430c97897af612ece5e0ca2205e301cb5ff121ce2660541ea5182c7",
+    "upgrade-baseline-015/adb-install-r.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "upgrade-baseline-015/candidate-build-redacted.log": "90966451cc0997ffb3488221638c09bffcd8e27a6aec1d340c7d7e8354f3aca7",
+    "upgrade-baseline-015/upgrade-verification.json": "84520bc66e7fa313df9d2f604b4ba253c401e98453467403413ed31590b1acbc",
+    "ui-assistant-snapshots/runtime-permission-phase.txt": "59be732ad7e289c119b1dfa5bf9b20b2f22fb65fa4c216bfa509e8acf1093454",
+    "ui-assistant-snapshots/runtime-permission-host-phase.json": "770e30ceb2f3a7708edd165abaf05aca4a99ddacc5f6dec58f70d15edbca1fe5",
+    "ui-assistant-snapshots/runtime-permission-before.txt": "83060f0b836b9be55ad9095db7a51d00f4ff0f805a717780321f6aa9a7b1d94e",
+    "ui-assistant-snapshots/runtime-permission-denied.txt": "63d605a67e5fa5bbf73c49115552ee81936d7c2e781634bc468c8541642fe3e6",
+    "ui-assistant-snapshots/runtime-permission-restored.txt": "de8eff725830fa7dd3723255f927104c6f91335c2884363fedeb90ea73e042a2"
+  },
+  "full_visual_review_verified": false,
+  "physical_device_verified": false,
+  "owner_independent_backup_confirmed": false,
+  "publication_allowed": false,
+  "future_016_verified": false
+}

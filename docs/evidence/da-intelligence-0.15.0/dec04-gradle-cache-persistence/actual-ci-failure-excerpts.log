@@ -1,0 +1,47 @@
+2026-12-04T01:20:03.1930520Z   cache-disabled: false
+2026-12-04T01:20:03.1930824Z   cache-read-only: true
+2026-12-04T01:20:03.1931102Z   cache-write-only: false
+2026-12-04T01:20:03.1931383Z   cache-overwrite-existing: false
+2026-12-04T01:20:44.1276251Z ----------------------------------------------------------------------
+2026-12-04T01:20:44.1276999Z Ran 177 tests in 18.307s
+2026-12-04T01:20:44.1277292Z 
+2026-12-04T01:20:44.1277472Z OK
+2026-12-04T01:20:44.5087159Z ----------------------------------------------------------------------
+2026-12-04T01:20:44.5087499Z Ran 68 tests in 0.177s
+2026-12-04T01:20:44.5087631Z 
+2026-12-04T01:20:44.5087720Z OK
+2026-12-04T01:20:47.1182993Z ##[endgroup]
+2026-12-04T01:20:55.5513407Z Robolectric SDK preflight: PASS
+2026-12-04T01:20:55.5646660Z ##[group]Run ./gradlew --no-daemon -I scripts/robolectric-offline.init.gradle :app:testDebugUnitTest :app:lintDebug :app:assembleDebug
+2026-12-04T01:20:55.5647515Z [36;1m./gradlew --no-daemon -I scripts/robolectric-offline.init.gradle :app:testDebugUnitTest :app:lintDebug :app:assembleDebug[0m
+2026-12-04T01:21:21.2930553Z * What went wrong:
+2026-12-04T01:21:21.2931166Z Execution failed for task ':app:compileDebugUnitTestJavaWithJavac'.
+2026-12-04T01:21:21.2932178Z > Could not resolve all files for configuration ':app:debugUnitTestCompileClasspath'.
+2026-12-04T01:21:21.2932874Z    > Could not resolve junit:junit:4.13.2.
+2026-12-04T01:21:21.2933396Z      Required by:
+2026-12-04T01:21:21.2934050Z          project :app
+2026-12-04T01:21:21.2935046Z       > Could not resolve junit:junit:4.13.2.
+2026-12-04T01:21:21.2935847Z          > Could not get resource 'https://repo.maven.apache.org/maven2/junit/junit/4.13.2/junit-4.13.2.pom'.
+2026-12-04T01:21:21.2942505Z             > Could not GET 'https://repo.maven.apache.org/maven2/junit/junit/4.13.2/junit-4.13.2.pom'. Received status code 429 from server: Too Many Requests
+2026-12-04T01:21:21.2943258Z    > Could not resolve org.robolectric:robolectric:4.14.1.
+2026-12-04T01:21:21.2943662Z      Required by:
+2026-12-04T01:21:21.2943970Z          project :app
+2026-12-04T01:21:21.2944623Z       > Could not resolve org.robolectric:robolectric:4.14.1.
+2026-12-04T01:21:21.2945540Z          > Could not get resource 'https://repo.maven.apache.org/maven2/org/robolectric/robolectric/4.14.1/robolectric-4.14.1.pom'.
+2026-12-04T01:21:21.2946697Z             > Could not GET 'https://repo.maven.apache.org/maven2/org/robolectric/robolectric/4.14.1/robolectric-4.14.1.pom'. Received status code 429 from server: Too Many Requests
+2026-12-04T01:21:21.2947459Z    > Could not resolve org.mockito:mockito-core:5.14.2.
+2026-12-04T01:21:21.2947760Z      Required by:
+2026-12-04T01:21:21.2947991Z          project :app
+2026-12-04T01:21:21.2948527Z       > Could not resolve org.mockito:mockito-core:5.14.2.
+2026-12-04T01:21:21.2949110Z          > Could not get resource 'https://repo.maven.apache.org/maven2/org/mockito/mockito-core/5.14.2/mockito-core-5.14.2.pom'.
+2026-12-04T01:21:21.2950169Z             > Could not GET 'https://repo.maven.apache.org/maven2/org/mockito/mockito-core/5.14.2/mockito-core-5.14.2.pom'. Received status code 429 from server: Too Many Requests
+2026-12-04T01:21:21.2950634Z 
+2026-12-04T01:21:21.2950725Z * Try:
+2026-12-04T01:21:21.2951008Z > Run with --stacktrace option to get the stack trace.
+2026-12-04T01:21:21.2951392Z > Run with --info or --debug option to get more log output.
+2026-12-04T01:21:21.2951725Z > Run with --scan to get full insights.
+2026-12-04T01:21:21.2952036Z > Get more help at https://help.gradle.org.
+2026-12-04T01:21:22.7129120Z In post-action step
+2026-12-04T01:21:22.7135401Z Cache is read-only: will not save state for use in subsequent builds.
+2026-12-04T01:21:22.7140433Z Generating Job Summary
+2026-12-04T01:21:22.7156569Z Completed post-action step

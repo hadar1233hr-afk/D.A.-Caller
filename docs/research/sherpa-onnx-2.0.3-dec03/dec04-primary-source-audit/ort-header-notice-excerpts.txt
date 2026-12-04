@@ -1,0 +1,16 @@
+headers/onnxruntime_c_api.h
+SHA256 f09c0d8584aae94dced9bb05cff8579f4f6c5c4a2271413ea8ab27bd0bbf46aa
+// Copyright (c) Microsoft Corporation. All rights reserved.
+// Licensed under the MIT License.
+
+
+headers/onnxruntime_cxx_api.h
+SHA256 c5daea4dd89d269db7aadf0c3cb39479bca9135c6375af233e11d1f5fc3af473
+// Copyright (c) Microsoft Corporation. All rights reserved.
+// Licensed under the MIT License.
+
+
+headers/onnxruntime_float16.h
+SHA256 88b242845d25981633a0bbd1c148e273cf8bfb016ea3f57c4af41a06530f72b0
+// Copyright (c) Microsoft Corporation. All rights reserved.
+// Licensed under the MIT License.

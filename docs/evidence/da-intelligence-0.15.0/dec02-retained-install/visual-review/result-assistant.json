@@ -1,0 +1,73 @@
+{
+  "source_sha": "55bd1c044d142ca72c90fb533c92a55f27e3c027",
+  "reviewed": 9,
+  "passed": 9,
+  "failed": 0,
+  "missing_runtime_denied_frame": true,
+  "full_282_visual_approval": false,
+  "rows": [
+    {
+      "file": "assistant-entry-light-en.png",
+      "sha256": "d0812d6409f0fcea1962d7549e48d35ffb6ebe6845e2ea1b7ec5e45318a5bef7",
+      "result": "PASS",
+      "observation": "Short visible hint fits; command actions and native Close readable.",
+      "method": "Original PNG opened with view_image; no replacement/derived image"
+    },
+    {
+      "file": "assistant-contact-matches-light-en.png",
+      "sha256": "e32867eded68f6f12e2f6edc52b6fe22ab76e9f498a4ce619c62624508534e92",
+      "result": "PASS",
+      "observation": "Two distinct full contact names/numbers and separate Select to call actions; Close visible.",
+      "method": "Original PNG opened with view_image; no replacement/derived image"
+    },
+    {
+      "file": "assistant-confirmation-cancel-light-en.png",
+      "sha256": "4f0bc8afb73a77763d8274fc63faef965909d8c7a912c9cb3c7de18a0e8f0bbf",
+      "result": "PASS",
+      "observation": "Full name/number; clearly separated CANCEL and CALL, no joined-label defect.",
+      "method": "Original PNG opened with view_image; no replacement/derived image"
+    },
+    {
+      "file": "assistant-confirmation-amoled-he.png",
+      "sha256": "1a71ac9fb264ca62c03739e7d1eeafe08f135c598f795c7ef1d7d331dd9624e3",
+      "result": "PASS",
+      "observation": "Full Hebrew confirmation, number and distinct cancel/dial buttons on dark dialog.",
+      "method": "Original PNG opened with view_image; no replacement/derived image"
+    },
+    {
+      "file": "assistant-business-dark-he.png",
+      "sha256": "0317d8b9f43618d0d2e38858828a0b4a494adcac4b721737db88d532e8ca3119",
+      "result": "PASS",
+      "observation": "Visible source/license caveat/URLs and business number; scrolling content remains available.",
+      "method": "Original PNG opened with view_image; no replacement/derived image"
+    },
+    {
+      "file": "assistant-history-dark-he.png",
+      "sha256": "839fcbb2b3db6765f2de3b8eae696751b077c6d067c59e9975498698108f4311",
+      "result": "PASS",
+      "observation": "Missed-call identity/date/time and number visible; AM/PM wraps onto its own line but is not clipped.",
+      "method": "Original PNG opened with view_image; no replacement/derived image"
+    },
+    {
+      "file": "assistant-unsupported-dark-he.png",
+      "sha256": "392aee67d00b43f52568718f7969cfb6f7f9b5272912ca0c8a5d0001b50ca601",
+      "result": "PASS",
+      "observation": "Complete honest Hebrew unsupported response visible above Close.",
+      "method": "Original PNG opened with view_image; no replacement/derived image"
+    },
+    {
+      "file": "assistant-permission-revoked-amoled-he.png",
+      "sha256": "07a0fcf8d86f73e1702b180f8e89e541dd0a8b1c0389638e3af4f7c0ec219649",
+      "result": "PASS",
+      "observation": "Effective-denial message visible, no sensitive result rows; scrolled form uses normal viewport clipping.",
+      "method": "Original PNG opened with view_image; no replacement/derived image"
+    },
+    {
+      "file": "assistant-real-call-confirmed.png",
+      "sha256": "9949676ae98d52a77085c5cf888bfab0d2257f1e21b0b8caa228b38e580471d6",
+      "result": "PASS",
+      "observation": "Full actual number, dialing state, four visible controls and prominent end-call button.",
+      "method": "Original PNG opened with view_image; no replacement/derived image"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "source_url": "https://github.com/csukuangfj/onnxruntime-libs/releases/download/v1.28.2/onnxruntime-android-1.28.2.zip",
+  "bytes": 33765715,
+  "sha256": "01518867f78241138b6aa25925802e843a4fa9085af8d303d49e35bbb52aff4d",
+  "entries": [
+    "classes.jar",
+    "AndroidManifest.xml",
+    "headers/",
+    "headers/onnxruntime_run_options_config_keys.h",
+    "headers/onnxruntime_cxx_inline.h",
+    "headers/onnxruntime_session_options_config_keys.h",
+    "headers/onnxruntime_lite_custom_op.h",
+    "headers/cpu_provider_factory.h",
+    "headers/onnxruntime_ep_c_api.h",
+    "headers/onnxruntime_ep_device_ep_metadata_keys.h",
+    "headers/onnxruntime_cxx_api.h",
+    "headers/webgpu_provider_factory.h",
+    "headers/nnapi_provider_factory.h",
+    "headers/onnxruntime_float16.h",
+    "headers/onnxruntime_env_config_keys.h",
+    "headers/onnxruntime_c_api.h",
+    "jni/",
+    "jni/arm64-v8a/",
+    "jni/arm64-v8a/libonnxruntime.so",
+    "jni/arm64-v8a/libonnxruntime4j_jni.so",
+    "jni/x86_64/",
+    "jni/x86_64/libonnxruntime.so",
+    "jni/x86_64/libonnxruntime4j_jni.so",
+    "jni/armeabi-v7a/",
+    "jni/armeabi-v7a/libonnxruntime.so",
+    "jni/armeabi-v7a/libonnxruntime4j_jni.so",
+    "jni/x86/",
+    "jni/x86/libonnxruntime.so",
+    "jni/x86/libonnxruntime4j_jni.so",
+    "R.txt",
+    "META-INF/",
+    "META-INF/com/",
+    "META-INF/com/android/",
+    "META-INF/com/android/build/",
+    "META-INF/com/android/build/gradle/",
+    "META-INF/com/android/build/gradle/aar-metadata.properties"
+  ],
+  "crc_paths_bounds_verified": true,
+  "notice_entries": [],
+  "model_entries": [],
+  "engine_integrated": false,
+  "inference_verified": false,
+  "independent_sherpa_aar_sha256": "4c766e2e74c9d33d595338c21fe3b305c73ba45d47e96a235675c33142a2ec50",
+  "actual_bundled_library_comparison": [
+    {
+      "abi": "arm64-v8a",
+      "publisher_bytes": 22249560,
+      "aar_bytes": 22249560,
+      "publisher_sha256": "33847ad43bffe204699fd4a27f7f3603452a8cdaf2f9a44983a0bc31ffcf2da1",
+      "aar_sha256": "33847ad43bffe204699fd4a27f7f3603452a8cdaf2f9a44983a0bc31ffcf2da1",
+      "exact_match": true
+    },
+    {
+      "abi": "x86_64",
+      "publisher_bytes": 25581120,
+      "aar_bytes": 25581120,
+      "publisher_sha256": "087e84297cad64acb823c3d901d6e0cc934e91add7cdb20da802cd1c0bea5c3e",
+      "aar_sha256": "087e84297cad64acb823c3d901d6e0cc934e91add7cdb20da802cd1c0bea5c3e",
+      "exact_match": true
+    },
+    {
+      "abi": "armeabi-v7a",
+      "publisher_bytes": 15359592,
+      "aar_bytes": 15359592,
+      "publisher_sha256": "7a8f17a707e52e0ac3a026be319272876d9eae61f4bb19585292772d785f7744",
+      "aar_sha256": "7a8f17a707e52e0ac3a026be319272876d9eae61f4bb19585292772d785f7744",
+      "exact_match": true
+    },
+    {
+      "abi": "x86",
+      "publisher_bytes": 26491148,
+      "aar_bytes": 26491148,
+      "publisher_sha256": "fcb6cd80415f7951e58fdd8158a238946dce3710d5fee492b67174d5131f9eee",
+      "aar_sha256": "fcb6cd80415f7951e58fdd8158a238946dce3710d5fee492b67174d5131f9eee",
+      "exact_match": true
+    }
+  ],
+  "header_scope": "Unmodified selected public publisher headers, source/notice inspection only",
+  "full_source_provenance_verified": false,
+  "full_redistribution_license_closure": false,
+  "declared_c_api_version_lines": [
+    "#define ORT_API_VERSION 26"
+  ],
+  "selected_primary_header_notices": [
+    {
+      "path": "headers/onnxruntime_c_api.h",
+      "bytes": 387691,
+      "sha256": "f09c0d8584aae94dced9bb05cff8579f4f6c5c4a2271413ea8ab27bd0bbf46aa",
+      "copyright_and_license_excerpt": "// Copyright (c) Microsoft Corporation. All rights reserved.\n// Licensed under the MIT License.\n"
+    },
+    {
+      "path": "headers/onnxruntime_cxx_api.h",
+      "bytes": 167354,
+      "sha256": "c5daea4dd89d269db7aadf0c3cb39479bca9135c6375af233e11d1f5fc3af473",
+      "copyright_and_license_excerpt": "// Copyright (c) Microsoft Corporation. All rights reserved.\n// Licensed under the MIT License.\n"
+    },
+    {
+      "path": "headers/onnxruntime_float16.h",
+      "bytes": 17991,
+      "sha256": "88b242845d25981633a0bbd1c148e273cf8bfb016ea3f57c4af41a06530f72b0",
+      "copyright_and_license_excerpt": "// Copyright (c) Microsoft Corporation. All rights reserved.\n// Licensed under the MIT License.\n"
+    }
+  ]
+}

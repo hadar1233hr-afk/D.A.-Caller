@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "checks",
+    "artifact_sha256": "ed19650a0f7508d8b355bd3a6c9d90e074902dadd4024a2b2275a3878f888285",
+    "bytes": 182856,
+    "crc": "PASS",
+    "entries": 109
+  },
+  {
+    "kind": "validate-apk",
+    "artifact_sha256": "07190321da6f0950219c8d79f96c592ca9dd880f0eef5a5bf4651ed391602a20",
+    "bytes": 1362089,
+    "crc": "PASS",
+    "entries": 5
+  },
+  {
+    "kind": "tested-apk",
+    "artifact_id": 15679896834,
+    "artifact_sha256": "eb81ec25fc4d0d42cb1a29c17261b752e5b092c606ecfb7b62136cddff70d27c",
+    "bytes": 1362201,
+    "crc": "PASS",
+    "entries": 5
+  },
+  {
+    "kind": "ui",
+    "artifact_id": 15679247521,
+    "artifact_sha256": "77defb0c1a24c377602d5fd2381d83f724f1bacd0e9b9da6dea6da5ad44b4718",
+    "bytes": 21886752,
+    "crc": "PASS",
+    "entries": 540
+  }
+]

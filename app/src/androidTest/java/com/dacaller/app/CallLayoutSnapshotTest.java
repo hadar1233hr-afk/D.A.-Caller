@@ -5,11 +5,13 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.graphics.Bitmap;
+import android.graphics.Color;
 import android.graphics.Rect;
 import android.graphics.Insets;
 import android.graphics.Paint;
 import android.view.WindowInsets;
 import android.os.ParcelFileDescriptor;
+import android.os.SystemClock;
 import android.test.InstrumentationTestCase;
 import android.telecom.CallAudioState;
 import android.view.View;
@@ -328,9 +330,40 @@ public final class CallLayoutSnapshotTest extends InstrumentationTestCase {
  }
 
  private void snapshot(Activity activity,String name) throws Exception {
-  // Preserve failures too, so a clipped or blank screen can be reviewed.
-  shell("screencap -p "+PUBLIC_DIR+"/"+name+".png");
-  WindowInsets window=activity.getWindow().getDecorView().getRootWindowInsets();
+  // Window ownership/appearance propagates asynchronously to SystemUI. Await
+  // actual rendered contrast, then export precisely the compositor frame that
+  // was checked. A separately timed shell screencap is not equivalent evidence.
+  boolean dark=settings.getBoolean("dark",false)||settings.getBoolean("amoled",false);
+  long deadline=SystemClock.uptimeMillis()+5000;int stable=0,samples=0;int[] pixels=new int[4];Bitmap screenshot=null;WindowInsets window=null;
+  org.json.JSONArray observations=new org.json.JSONArray();
+  try{
+   do{
+    WindowInsets before=activity.getWindow().getDecorView().getRootWindowInsets();boolean focused=activity.hasWindowFocus();
+    if(screenshot!=null)screenshot.recycle();screenshot=getInstrumentation().getUiAutomation().takeScreenshot();
+    window=activity.getWindow().getDecorView().getRootWindowInsets();
+    boolean same=before!=null&&window!=null&&before.getInsets(WindowInsets.Type.systemBars()).equals(window.getInsets(WindowInsets.Type.systemBars()));
+    pixels=new int[4];
+    if(window!=null&&screenshot!=null)pixels=barPixels(screenshot,window,dark);
+    boolean good=screenshot!=null&&SystemClock.uptimeMillis()<=deadline&&same&&focused&&activity.hasWindowFocus()&&window.isVisible(WindowInsets.Type.statusBars())&&window.isVisible(WindowInsets.Type.navigationBars())
+     &&window.getInsets(WindowInsets.Type.navigationBars()).bottom>=Math.round(48*activity.getResources().getDisplayMetrics().density);
+    for(int count:pixels)good&=count>=40;
+    stable=good?stable+1:0;samples++;
+    android.view.WindowInsetsController controller=activity.getWindow().getInsetsController();
+    observations.put(new org.json.JSONObject().put("sample",samples).put("stable",stable)
+     .put("focused_before",focused).put("focused_after",activity.hasWindowFocus())
+     .put("attached",activity.getWindow().getDecorView().isAttachedToWindow())
+     .put("legacy_appearance",activity.getWindow().getDecorView().getSystemUiVisibility())
+     .put("controller_appearance",controller==null?-1:controller.getSystemBarsAppearance())
+     .put("status_top_px",window==null?-1:window.getInsets(WindowInsets.Type.statusBars()).top)
+     .put("navigation_bottom_px",window==null?-1:window.getInsets(WindowInsets.Type.navigationBars()).bottom)
+     .put("status_pixels",pixels[0]).put("navigation_button_pixels",new org.json.JSONArray().put(pixels[1]).put(pixels[2]).put(pixels[3])));
+    if(stable>=3)break;
+    long remaining=deadline-SystemClock.uptimeMillis();if(remaining<=0)break;Thread.sleep(Math.min(100,remaining));
+   }while(SystemClock.uptimeMillis()<deadline&&samples<50);
+  assertNotNull("Screenshot unavailable",screenshot);
+  File dir=new File(activity.getExternalFilesDir(null),"snapshots");assertTrue(dir.isDirectory()||dir.mkdirs());File frame=new File(dir,name+".png");
+  try(FileOutputStream out=new FileOutputStream(frame)){assertTrue(screenshot.compress(Bitmap.CompressFormat.PNG,100,out));}
+  shell("cp "+frame.getAbsolutePath()+" "+PUBLIC_DIR+"/"+name+".png");
   assertNotNull("Window insets unavailable",window);
   Insets navigation=window.getInsets(WindowInsets.Type.navigationBars());
   Insets status=window.getInsets(WindowInsets.Type.statusBars());
@@ -343,9 +376,13 @@ public final class CallLayoutSnapshotTest extends InstrumentationTestCase {
    out.write(diagnostics.getBytes(StandardCharsets.UTF_8));
   }
   shell("cp "+insetsFile.getAbsolutePath()+" "+PUBLIC_DIR+"/window-insets.json");
-  Bitmap screenshot=getInstrumentation().getUiAutomation().takeScreenshot();
-  assertNotNull("Screenshot unavailable",screenshot);
-  try{
+  org.json.JSONObject bars=new org.json.JSONObject().put("filename",name+".png").put("dark",dark).put("capture_method","UiAutomation.takeScreenshot")
+   .put("required_pixels",40).put("required_stable_samples",3).put("consecutive_valid_samples",stable).put("sample_count",samples)
+   .put("status_top_px",status.top).put("navigation_bottom_px",navigation.bottom).put("status_pixels",pixels[0])
+   .put("navigation_button_pixels",new org.json.JSONArray().put(pixels[1]).put(pixels[2]).put(pixels[3])).put("observations",observations);
+  File barFile=new File(dir,"call-bars-"+name+".json");try(FileOutputStream out=new FileOutputStream(barFile)){out.write(bars.toString(2).getBytes(StandardCharsets.UTF_8));}
+  shell("cp "+barFile.getAbsolutePath()+" "+PUBLIC_DIR+"/"+barFile.getName());
+   assertTrue("Actual native status and all three navigation glyphs must have stable contrast: "+name+" "+bars,stable>=3);
    assertEquals("CI density",240,density);
    assertTrue("Native Android navigation bar is hidden",window.isVisible(WindowInsets.Type.navigationBars()));
    assertTrue("Three-button navigation inset missing: "+diagnostics,
@@ -356,13 +393,20 @@ public final class CallLayoutSnapshotTest extends InstrumentationTestCase {
    for(int y=80;y<screenshot.getHeight()-60;y+=9)
     for(int x=12;x<screenshot.getWidth()-12;x+=9)colors.add(screenshot.getPixel(x,y));
    assertTrue("Blank rendering: "+name,colors.size()>12);
-   File dir=new File(activity.getExternalFilesDir(null),"snapshots");
-   assertTrue(dir.isDirectory()||dir.mkdirs());
-   try(FileOutputStream out=new FileOutputStream(new File(dir,name+".png"))){
-    assertTrue(screenshot.compress(Bitmap.CompressFormat.PNG,100,out));
-   }
-  }finally{screenshot.recycle();}
+  }finally{if(screenshot!=null)screenshot.recycle();}
  }
+ private int[] barPixels(Bitmap image,WindowInsets window,boolean dark){
+  int[] counts=new int[4];int top=window.getInsets(WindowInsets.Type.statusBars()).top,bottom=window.getInsets(WindowInsets.Type.navigationBars()).bottom;
+  if(image.getWidth()!=480||image.getHeight()!=854||top!=36||bottom!=72)return counts;
+  for(int y=0;y<top;y++)for(int x=0;x<image.getWidth()/2;x++)if(contrasts(image.getPixel(x,y),dark))counts[0]++;
+  // Pinned API33 480x854/240dpi three-button SystemUI: glyph centers at the
+  // quarter/half/three-quarter positions, within the actual navigation inset.
+  int centerY=image.getHeight()-bottom/2;
+  for(int button=1;button<=3;button++){int centerX=image.getWidth()*button/4;
+   for(int y=centerY-18;y<centerY+18;y++)for(int x=centerX-18;x<centerX+18;x++)if(contrasts(image.getPixel(x,y),dark))counts[button]++;
+  }return counts;
+ }
+ private boolean contrasts(int color,boolean dark){int sum=Color.red(color)+Color.green(color)+Color.blue(color);return dark?sum>600:sum<384;}
 
  private String shell(String command) throws Exception {
   ParcelFileDescriptor result=getInstrumentation().getUiAutomation().executeShellCommand(command);

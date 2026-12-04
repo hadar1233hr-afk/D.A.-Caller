@@ -1,0 +1,9 @@
+{
+  "app/src/main/java/com/dacaller/app/FastPages.java": "10218f58a4b3bb39c2b30f8ca80d4dab397fe906b72f842dc4662b4869c5dfc0",
+  "app/src/test/java/com/dacaller/app/RecentInlinePresentationTest.java": "5b695b7bd1b3b9c18bb4459b7859aed711d200978b100849ea005c7a6fdb57ad",
+  ".github/workflows/android.yml": "3e8a0e95b740278f75b6b34163a7d391b1ebc624a88430c10512680b81da5055",
+  "scripts/run-android-ui.sh": "c35107769ad4eecaef95edfa7f423b48dc7f4b889fc6af31b4e97000d32fa19a",
+  "scripts/verify-native-retained-install.py": "d8941868c0d2f52baaeaa1afe1c92ba11e762fdaf984d40ce765ef48ef391466",
+  "scripts/tests/test_da_caller_retained_install.py": "0869aa982fac884448065323182342914ed274e44d216b5b0010937779a528a0",
+  "scripts/tests/test_release_012_stage.py": "539fc780c2f89949a6cb89bfb4aaf42774f990d75e95d1f780538181f9bc1513"
+}
