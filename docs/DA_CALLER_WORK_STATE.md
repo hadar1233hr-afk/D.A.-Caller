@@ -1,5 +1,26 @@
 # DA CALLER continuation state
 
+## 4 December 07UTC — model fixture cleanup and capture candidate
+
+The native fixture discarded replacement cleanupPending, so selection-only
+cleanup could overlook an old owned generation. It now tracks all published
+generations before rejecting pending cleanup, checks directory absence with
+NOFOLLOW and requires3 generations. The host rejects missing/invalid removal
+proof. Actual synthetic old-gate acceptance/new-gate rejection retained. Captures
+now write app-owned external files and shell-export exact frames to Downloads;
+no shared-storage permission added or observed EACCES claimed.
+
+Actual178 tooling/11 focused cases/AndroidTest build/lint0errors19warnings PASS.
+Main/host source and original44/nine gates/signing/upgrade/workflow unchanged;
+prior546 host proof reused, not rerun. Read
+[precise evidence](evidence/da-intelligence-0.15.0/dec04-model-fixture-cleanup/README.md).
+Same reviewer hit6AM usage cap and stopped; normal07:05UTC resumption is after
+the boundary, with no replacement/bypass.03:21:22 Maven backoff elapsed. Fresh
+HEAD/no-active guard then ONE direct advance from4ad through941/5bf to latest
+saved fix. Actual new44/denied/model18/upgrade/fullvisual and real model/ELCH/
+license/8GB/ownerbackup remain open. No APK delivery/release/key/secret re-upload,
+PR7/other-product/schedule change. Root sole editor/CI owner.
+
 ## 4 December 02UTC — exact engine dependency source/notice audit
 
 During the Maven backoff, the actual primary Eigen5.0.1 source archive matches

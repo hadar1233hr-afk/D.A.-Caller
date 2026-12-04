@@ -10,6 +10,13 @@ Owner explicitly authorized implementation on 2026-11-26 after receiving the 0.1
 
 ## Phase 1 in progress
 
+4 December07UTC: stricter native fixture ownership tracks/removes all3 model
+generations, rejects pending cleanup and missing host evidence; captures use
+app-owned files then checked shell export.178 tooling/11 focused/AndroidTest
+build/lint PASS; production/host/original44/nine gates unchanged, no new native
+execution or model inference claim. See dec04-model-fixture-cleanup. Backoff
+elapsed; fresh HEAD/no-active guard then one advance including941/5bf/fix.
+
 4 December 02UTC source research: the exact Eigen5.0.1 archive and both consumer
 pin/Git blob receipts are verified; primary/per-file notices are collected.
 There is no active MPL-only guard. All four actual ORT publisher-ZIP native

@@ -19,7 +19,7 @@ NONCE='0123456789abcdef0123456789abcdef'
 
 def record():
     return dict(phase='inspect',nonce=NONCE,emulator_only=True,api=33,hardware='ranchu',airplane_mode_on=1,wifi_on=0,
-                passed=True,fixture_cleanup_verified=True,original_preferences_restored=True,model_import_verified=False,inference_verified=False,manual_documents_ui_verified=False,
+                passed=True,fixture_cleanup_verified=True,original_preferences_restored=True,owned_fixture_generations_removed=True,owned_fixture_generation_count=3,model_import_verified=False,inference_verified=False,manual_documents_ui_verified=False,
                 picker_method='Actual ACTION_OPEN_DOCUMENT launch intercepted to return a test-only provider URI; no manual DocumentsUI or real model import claim',
                 installed=dict(package=gate.PACKAGE,certificate_sha256=gate.signing.CERTIFICATE,version_code=24,version_name='0.15.0',uid=10042),
                 checks=dict.fromkeys(gate.CHECKS,True),palettes={key:dict(font_scale=1.3,layout_direction=0 if key.endswith('-en') else 1,
@@ -73,6 +73,15 @@ class ModelCenterContracts(unittest.TestCase):
             for field,bad in [('font_scale',1.0),('font_scale',True),('layout_direction',True),('navigation_color','ffffffff')]:
                 value=record();value['palettes'][key][field]=bad
                 with self.subTest(palette=key,field=field),self.assertRaises(ValueError):gate.native_result(raw(value),NONCE)
+
+    def test_selection_cleanup_alone_cannot_prove_replaced_generation_removal(self):
+        for field,bad in [('owned_fixture_generations_removed',False),('owned_fixture_generations_removed',1),
+                          ('owned_fixture_generation_count',2),('owned_fixture_generation_count',True),('owned_fixture_generation_count',4)]:
+            value=record();value[field]=bad
+            with self.subTest(field=field,bad=bad),self.assertRaises(ValueError):gate.native_result(raw(value),NONCE)
+        for field in ('owned_fixture_generations_removed','owned_fixture_generation_count'):
+            value=record();del value[field]
+            with self.subTest(missing=field),self.assertRaises(ValueError):gate.native_result(raw(value),NONCE)
 
     def fixture(self):
         out=self.root/'proof';out.mkdir();(out/'png').mkdir();value=record()

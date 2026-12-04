@@ -1,0 +1,9 @@
+{
+  "scope": "Synthetic native protocol fixture only, not native execution or injected filesystem failure",
+  "prior_source": "5bf6247be11704141677a700b6e816a3b1a17860",
+  "original_fixture_cleanup_flag": true,
+  "reported_owned_generation_count": 2,
+  "old_gate_accepted": true,
+  "new_gate_rejected": true,
+  "new_gate_reason": "All three actual fixture generations must be removed, including the replaced one"
+}

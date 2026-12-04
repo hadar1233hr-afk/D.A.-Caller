@@ -13,6 +13,7 @@ import android.net.Uri;
 import android.os.Bundle;
 import android.os.Build;
 import android.os.Environment;
+import android.os.ParcelFileDescriptor;
 import android.provider.Settings;
 import android.view.View;
 import android.view.inspector.WindowInspector;
@@ -20,10 +21,12 @@ import android.widget.Button;
 import android.widget.ScrollView;
 import android.widget.TextView;
 import java.io.ByteArrayInputStream;
+import java.io.ByteArrayOutputStream;
 import java.io.File;
 import java.io.FileOutputStream;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
+import java.nio.file.LinkOption;
 import java.security.MessageDigest;
 import java.util.Arrays;
 import java.util.ArrayList;
@@ -41,12 +44,16 @@ import org.json.JSONObject;
 final class ModelCenterNativeProbe {
  static String stage="guard";
  private final Instrumentation instrumentation;private final Context target;private final SharedPreferences prefs;
- private final String nonce;private final Uri document;private final File directory;private final JSONObject frames=new JSONObject(),checks=new JSONObject(),palettes=new JSONObject();
+ private final String nonce;private final Uri document;private final File directory,publicDirectory;private final JSONObject frames=new JSONObject(),checks=new JSONObject(),palettes=new JSONObject();
  private ModelManagerActivity activity;private ExternalModelStore store;private String aiGeneration,sttGeneration;private File sentinel;
+ private final ArrayList<ExternalModelStore.Stored> ownedFixtures=new ArrayList<>();
  private ModelCenterNativeProbe(Instrumentation instrumentation,String nonce)throws Exception {
   this.instrumentation=instrumentation;target=instrumentation.getTargetContext();prefs=target.getSharedPreferences("da_caller",Context.MODE_PRIVATE);this.nonce=nonce;
   document=Uri.parse("content://"+ModelInspectionDocumentProvider.AUTHORITY+"/"+nonce);
-  directory=new File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS),"DA-CALLER-model-center-snapshots/"+nonce);
+  require(nonce!=null&&nonce.matches("[a-f0-9]{32}"),"Fresh bounded fixture nonce required");
+  File external=target.getExternalFilesDir(null);require(external!=null,"Owned external capture storage required");
+  directory=new File(external,"model-center-snapshots/"+nonce);
+  publicDirectory=new File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS),"DA-CALLER-model-center-snapshots/"+nonce);
  }
  static JSONObject execute(Instrumentation instrumentation,String nonce)throws Exception {return new ModelCenterNativeProbe(instrumentation,nonce).run();}
  private static void require(boolean condition,String message){if(!condition)throw new AssertionError(message);}
@@ -80,12 +87,27 @@ final class ModelCenterNativeProbe {
   if(palette==2)require(main(()->activity.getWindow().getNavigationBarColor())==android.graphics.Color.BLACK,"Actual AMOLED bar required");
  }
  private void close(){if(activity!=null){ModelManagerActivity old=activity;ui(old::finish);activity=null;}}
+ private static String shellPath(File path){String value=path.getAbsolutePath();require(value.matches("[A-Za-z0-9_./-]+"),"Only fixed capture paths may reach the shell");return value;}
+ private String shell(String command)throws Exception {
+  try(ParcelFileDescriptor descriptor=instrumentation.getUiAutomation().executeShellCommand(command);
+      ParcelFileDescriptor.AutoCloseInputStream input=new ParcelFileDescriptor.AutoCloseInputStream(descriptor);
+      ByteArrayOutputStream output=new ByteArrayOutputStream()){
+   byte[] buffer=new byte[256];int count;while((count=input.read(buffer))!=-1){require(output.size()+count<=4096,"Bounded capture export response required");output.write(buffer,0,count);}
+   return output.toString("UTF-8").trim();
+  }
+ }
  private void capture(String name)throws Exception {
   instrumentation.waitForIdleSync();Thread.sleep(100);
   require(main(()->{for(View root:WindowInspector.getGlobalWindowViews())if(root.isShown()&&root.hasWindowFocus()&&root.getContext().getPackageName().equals(target.getPackageName()))return true;return false;}),"App-owned focused native window required");
   Bitmap bitmap=instrumentation.getUiAutomation().takeScreenshot();require(bitmap!=null&&bitmap.getWidth()==480&&bitmap.getHeight()==854,"Actual480x854 compositor capture required");
   File output=new File(directory,name);try(FileOutputStream stream=new FileOutputStream(output)){require(bitmap.compress(Bitmap.CompressFormat.PNG,100,stream),"Actual screenshot export failed");}finally{bitmap.recycle();}
-  frames.put(name,new JSONObject().put("sha256",sha(Files.readAllBytes(output.toPath()))).put("capture","UiAutomation.takeScreenshot").put("width",480).put("height",854));
+  // App UID writes only its own external files. The existing test shell bridge
+  // exports that exact frame to Downloads; no broad storage permission is used.
+  String exported=shellPath(new File(publicDirectory,name)),hash=sha(Files.readAllBytes(output.toPath()));
+  shell("cp "+shellPath(output)+" "+exported);
+  String[] copied=shell("sha256sum "+exported).split("\\s+");
+  require(copied.length==2&&copied[0].equals(hash)&&copied[1].equals(exported),"Actual exported frame bytes differ");
+  frames.put(name,new JSONObject().put("sha256",hash).put("capture","UiAutomation.takeScreenshot").put("width",480).put("height",854));
  }
  private void provider(String method){Bundle result=target.getContentResolver().call(document,method,nonce,null);require(result!=null&&result.getBoolean("ok"),"Owned provider fixture failed");}
  private Intent inspect(Uri uri)throws Exception {
@@ -104,7 +126,14 @@ final class ModelCenterNativeProbe {
   byte[] bytes=("MODEL-NATIVE-SYNTHETIC-FIXTURE:"+nonce+":"+slot.name()).getBytes(StandardCharsets.US_ASCII);
   ExternalModelStore.Spec spec=new ExternalModelStore.Spec(slot,"native-fixture-"+nonce,"MIT","https://example.invalid/native-fixture","Disposable emulator synthetic storage fixture; not model weights",
    Collections.singletonList(new ExternalModelStore.Artifact("fixture","native-fixture",bytes.length,sha(bytes))));
-  return store.importModel(spec,store.selectedGeneration(slot),ExternalModelStore.LicenseReceipt.confirmed(spec),a->new ByteArrayInputStream(bytes),new ExternalModelStore.Transfer()).stored;
+  ExternalModelStore.Result imported=store.importModel(spec,store.selectedGeneration(slot),ExternalModelStore.LicenseReceipt.confirmed(spec),a->new ByteArrayInputStream(bytes),new ExternalModelStore.Transfer());
+  // Publication can succeed while removal of the previous generation fails.
+  // Record ownership before rejecting that result, so finally can still clean
+  // the new selection and cannot overlook an older owned generation.
+  ExternalModelStore.Stored stored=imported.stored;ownedFixtures.add(stored);
+  if(slot==ExternalModelStore.Slot.AI)aiGeneration=stored.generation;else sttGeneration=stored.generation;
+  require(!imported.cleanupPending,"Fixture replacement left pending generation cleanup");
+  return stored;
  }
  private Button dialogButton(int id)throws Exception {
   return main(()->{for(View root:WindowInspector.getGlobalWindowViews()){View v=root.findViewById(id);if(v instanceof Button&&v.isShown())return (Button)v;}throw new AssertionError("Actual confirmation button missing");});
@@ -113,6 +142,9 @@ final class ModelCenterNativeProbe {
   int airplane=Settings.Global.getInt(target.getContentResolver(),"airplane_mode_on",-1),wifi=Settings.Global.getInt(target.getContentResolver(),"wifi_on",-1);
   require(airplane==1&&wifi==0,"Actual airplane mode and Wi-Fi off required");
   require(!directory.exists()&&directory.mkdirs(),"Fresh owned capture directory required");
+  // UiAutomation runs argv directly, so do not rely on shell operators/quoting.
+  String exported=shellPath(publicDirectory);require(shell("ls -d "+exported).isEmpty(),"Fresh shell export directory required");
+  shell("mkdir -p "+exported);require(shell("ls -d "+exported).equals(exported),"Actual export directory creation required");
   store=new ExternalModelStore(new File(target.getNoBackupFilesDir(),"models"),(a,f)->{require(new String(Files.readAllBytes(f.toPath()),StandardCharsets.US_ASCII).startsWith("MODEL-NATIVE-SYNTHETIC-FIXTURE:"),"Only explicit tiny native fixture format accepted");});
   require(store.selectedGeneration(ExternalModelStore.Slot.AI)==null&&store.selectedGeneration(ExternalModelStore.Slot.STT)==null,"Refuse pre-existing model selections");
   Map<String,?> originals=new HashMap<>(prefs.getAll());
@@ -166,13 +198,19 @@ final class ModelCenterNativeProbe {
     require(editor.commit()&&originals.equals(prefs.getAll()),"Exact original preferences required after cleanup");
    }catch(Throwable cleanup){cleanupErrors.add(cleanup);}
    try{
-    require(store.selected(ExternalModelStore.Slot.AI)==null&&store.selected(ExternalModelStore.Slot.STT)==null,"Owned selections must be absent after cleanup");result.put("fixture_cleanup_verified",true).put("original_preferences_restored",true);
+    require(store.selected(ExternalModelStore.Slot.AI)==null&&store.selected(ExternalModelStore.Slot.STT)==null,"Owned selections must be absent after cleanup");
+    for(ExternalModelStore.Stored owned:ownedFixtures)for(File file:owned.files.values()){
+     require(!Files.exists(file.getParentFile().toPath(),LinkOption.NOFOLLOW_LINKS),"Owned fixture generation directory remains after cleanup");
+    }
    }catch(Throwable cleanup){cleanupErrors.add(cleanup);}
    if(!cleanupErrors.isEmpty()){
     if(failure!=null){for(Throwable cleanup:cleanupErrors)failure.addSuppressed(cleanup);}
     else{AssertionError cleanup=new AssertionError("Owned cleanup or exact preference restoration failed");for(Throwable error:cleanupErrors)cleanup.addSuppressed(error);throw cleanup;}
    }
   }
+  require(ownedFixtures.size()==3,"All three published fixture generations must be tracked");
+  result.put("fixture_cleanup_verified",true).put("original_preferences_restored",true)
+   .put("owned_fixture_generations_removed",true).put("owned_fixture_generation_count",ownedFixtures.size());
   return result.put("checks",checks).put("palettes",palettes).put("frames",frames).put("passed",true).put("model_import_verified",false).put("inference_verified",false).put("manual_documents_ui_verified",false);
  }
 }
