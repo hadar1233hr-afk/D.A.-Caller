@@ -1,5 +1,27 @@
 # DA CALLER continuation state
 
+## 4 December 02UTC — exact engine dependency source/notice audit
+
+During the Maven backoff, the actual primary Eigen5.0.1 source archive matches
+both consumer pins; both CMake file bytes match their Git blob receipts. Exact
+MPL2/additional Apache/BSD/MINPACK notices are retained. There is no active
+EIGEN_MPL2_ONLY guard; optional GPL benchmark source does not prove AAR inclusion.
+The actual ORT publisher ZIP hash is verified, and all four native libraries
+exactly match the inspected Sherpa AAR. The ZIP has no LICENSE/NOTICE; primary
+headers declare Microsoft MIT/C API26. The exact Microsoft v1.28.2 ref lookup
+returned404. This advances source/publisher identity and notice collection;
+complete compiled-source/license closure and actual runtime remain open.
+See [receipts and limits](research/sherpa-onnx-2.0.3-dec03/dec04-primary-source-audit/README.md).
+
+Research only: app/workflow/scripts are unchanged from941. Actual identical-app
+546 host/177 tooling/build/lint proof is retained without new tests. No model
+weights, ELCH APK, engine integration, Maven or CI request. Save the next
+unadvanced checkpoint after941; remote PR8 remains4ad2d0c. Keep the selected
+03:21:22UTC backoff; afterward recheck HEAD/no active CI and fast-forward directly
+to the latest checkpoint once. Current native/denied/model18/upgrade/full visual/
+AI/license/8GB proof and owner backup remain open. No delivery, release, key,
+secrets, PR7, other-product or schedule change.
+
 ## 4December01UTC — actual SDK cache hit; compile-classpath Maven429
 
 Remote4ad2d0c/CI47242521154attempt1 actually executes177tooling/68business and

@@ -37,3 +37,12 @@ release identity/license remain unresolved; the catalog stays disabled. No
 engine was compiled/loaded into DA CALLER, no Hebrew inference was executed,
 and no ARM64/8GB accuracy, latency, RAM or battery result is established. Both
 models remain optional external files; the dialer remains independent.
+
+## 4 December primary-source supplement
+
+[Exact Eigen source and ORT publisher-byte audit](dec04-primary-source-audit/README.md)
+now verifies the pinned Eigen5.0.1 archive/licenses and all four bundled ORT
+library hashes against the actual publisher ZIP. Per-file license obligations,
+absent active MPL-only guard, missing ORT notices and source/runtime limits are
+explicit. This is research only; complete redistribution/inference proof remains
+open. Earlier observations above retain their original3December scope.

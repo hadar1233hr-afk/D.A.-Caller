@@ -10,6 +10,16 @@ Owner explicitly authorized implementation on 2026-11-26 after receiving the 0.1
 
 ## Phase 1 in progress
 
+4 December 02UTC source research: the exact Eigen5.0.1 archive and both consumer
+pin/Git blob receipts are verified; primary/per-file notices are collected.
+There is no active MPL-only guard. All four actual ORT publisher-ZIP native
+libraries match the inspected AAR byte for byte, but its LICENSE/NOTICE are absent
+and the exact Microsoft ref is unavailable. Full source/license/runtime proof
+remains open. See dec04-primary-source-audit. App/workflow/scripts/models are
+unchanged; no new tests. Preserve the941 cache candidate,03:21:22UTC backoff and
+all native/upgrade/visual/ELCH/8GB/backup requirements. Save an unadvanced research
+checkpoint; no early CI, Maven request or branch advance.
+
 4Dec01UTC:4ad2d0c CI47242521154 passes177tooling/68business/fourSDKcache0GET;
 hosttest compilation hits MavenCentral429 before host/native/model18/upgrade.
 Trusted-repo Gradlemetadata persistence candidate is configuration-only,177tooling
