@@ -335,6 +335,7 @@ public final class CallLayoutSnapshotTest extends InstrumentationTestCase {
   // was checked. A separately timed shell screencap is not equivalent evidence.
   boolean dark=settings.getBoolean("dark",false)||settings.getBoolean("amoled",false);
   long deadline=SystemClock.uptimeMillis()+5000;int stable=0,samples=0;int[] pixels=new int[4];Bitmap screenshot=null;WindowInsets window=null;
+  org.json.JSONArray observations=new org.json.JSONArray();
   try{
    do{
     WindowInsets before=activity.getWindow().getDecorView().getRootWindowInsets();boolean focused=activity.hasWindowFocus();
@@ -346,7 +347,17 @@ public final class CallLayoutSnapshotTest extends InstrumentationTestCase {
     boolean good=screenshot!=null&&SystemClock.uptimeMillis()<=deadline&&same&&focused&&activity.hasWindowFocus()&&window.isVisible(WindowInsets.Type.statusBars())&&window.isVisible(WindowInsets.Type.navigationBars())
      &&window.getInsets(WindowInsets.Type.navigationBars()).bottom>=Math.round(48*activity.getResources().getDisplayMetrics().density);
     for(int count:pixels)good&=count>=40;
-    stable=good?stable+1:0;samples++;if(stable>=3)break;
+    stable=good?stable+1:0;samples++;
+    android.view.WindowInsetsController controller=activity.getWindow().getInsetsController();
+    observations.put(new org.json.JSONObject().put("sample",samples).put("stable",stable)
+     .put("focused_before",focused).put("focused_after",activity.hasWindowFocus())
+     .put("attached",activity.getWindow().getDecorView().isAttachedToWindow())
+     .put("legacy_appearance",activity.getWindow().getDecorView().getSystemUiVisibility())
+     .put("controller_appearance",controller==null?-1:controller.getSystemBarsAppearance())
+     .put("status_top_px",window==null?-1:window.getInsets(WindowInsets.Type.statusBars()).top)
+     .put("navigation_bottom_px",window==null?-1:window.getInsets(WindowInsets.Type.navigationBars()).bottom)
+     .put("status_pixels",pixels[0]).put("navigation_button_pixels",new org.json.JSONArray().put(pixels[1]).put(pixels[2]).put(pixels[3])));
+    if(stable>=3)break;
     long remaining=deadline-SystemClock.uptimeMillis();if(remaining<=0)break;Thread.sleep(Math.min(100,remaining));
    }while(SystemClock.uptimeMillis()<deadline&&samples<50);
   assertNotNull("Screenshot unavailable",screenshot);
@@ -368,7 +379,7 @@ public final class CallLayoutSnapshotTest extends InstrumentationTestCase {
   org.json.JSONObject bars=new org.json.JSONObject().put("filename",name+".png").put("dark",dark).put("capture_method","UiAutomation.takeScreenshot")
    .put("required_pixels",40).put("required_stable_samples",3).put("consecutive_valid_samples",stable).put("sample_count",samples)
    .put("status_top_px",status.top).put("navigation_bottom_px",navigation.bottom).put("status_pixels",pixels[0])
-   .put("navigation_button_pixels",new org.json.JSONArray().put(pixels[1]).put(pixels[2]).put(pixels[3]));
+   .put("navigation_button_pixels",new org.json.JSONArray().put(pixels[1]).put(pixels[2]).put(pixels[3])).put("observations",observations);
   File barFile=new File(dir,"call-bars-"+name+".json");try(FileOutputStream out=new FileOutputStream(barFile)){out.write(bars.toString(2).getBytes(StandardCharsets.UTF_8));}
   shell("cp "+barFile.getAbsolutePath()+" "+PUBLIC_DIR+"/"+barFile.getName());
    assertTrue("Actual native status and all three navigation glyphs must have stable contrast: "+name+" "+bars,stable>=3);

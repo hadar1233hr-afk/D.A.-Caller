@@ -1,5 +1,31 @@
 # DA CALLER continuation state
 
+## 4December — actual native43/44; call navigation-control repair candidate
+
+dc678e1/CI47224349010 validate actually passes543host/177tooling/68business,
+builds/lint and independent permanentAPK5a3/c48signature verification. Main
+native43/44 fails only Graphite/light/normal/font1.3 white navigation glyphs on
+pale background. Three actual originals viewed;45samples/stable0/terminalnav
+counts0 do not constitute a full sample history. Font/config/navigation-window
+recreation supports a control-handoff hypothesis, not an established cause.
+Restarteddenied/nine-gate completion/model18/upgrade did NOT run; no newAPK.
+
+Candidate production ownership/focus resync and bounded numeric sample history
+now actually pass546uniquehost/50classes,177tooling, debug+Androidtest builds,
+lint0errors19warnings offline. Three new host cases exercise real cached
+framework controls, lifecycle cancellation andAPI26; the same reacquisition
+test actually fails on isolated oldproduction24vs0. Original14helpers/signing/
+pins/version/44IDs and contrast thresholds/timing remain exact. Fresh CI and
+native/denied/model18/upgrade/fullvisual still required. Read
+[actual evidence and limits](evidence/da-intelligence-0.15.0/dec04-call-bar-ownership/README.md).
+
+An actual usage error stopped the initial Gradle attempt BEFORE execution;
+SAME command/reviewer resumed normally after the displayed boundary at01UTC.
+No bypass/parallelCI or model/account/agent replacement. Preserve PR7, schedule,
+other products and existing secrets/key; ownerbackup/realmodel/inference/ELCH/
+license/8GB remain open. The prior ad2 full282review does not approve this
+changed application tree. No official publication or APK delivery.
+
 ## 3December22UTC — actual offline543; public runtime SDK cache checkpoint
 
 Latest actual c7390da/CI47137866298attempt2 FAILURE reports543host cases:

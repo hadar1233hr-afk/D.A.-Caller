@@ -54,6 +54,12 @@ public final class CallScreenActivity extends Activity {
  private View animatedSheet;
  private boolean previewMuted;
  private Runnable unregisterBack;
+ private Runnable stopObservingSystemBars;
+ private boolean callWindowResumed;
+ private boolean systemBarsInitialized;
+ private final Runnable reapplySystemBars=()->{
+  if(canApplyOwnedSystemBars())applySystemBars();
+ };
  private int previewRoute=CallAudioState.ROUTE_EARPIECE;
  private final Runnable stopTone=()->{
   if(toneCall!=null){try{toneCall.stopDtmfTone();}catch(RuntimeException ignored){}toneCall=null;}
@@ -103,19 +109,52 @@ public final class CallScreenActivity extends Activity {
  }
  @Override protected void onSaveInstanceState(Bundle out){out.putString("call_panel",panel);super.onSaveInstanceState(out);}
  @Override protected void onNewIntent(Intent intent){super.onNewIntent(intent);setIntent(intent);if(preview())panel=initialPanel();drawnState="";refreshSafely();}
- @Override protected void onResume(){super.onResume();PhoneSessionService.setScreenVisible(true);clockHandler.removeCallbacks(tickTask);clockHandler.post(tickTask);drawnState="";refreshSafely();}
- @Override public void onWindowFocusChanged(boolean focused){super.onWindowFocusChanged(focused);if(focused)applySystemBars();}
- @Override protected void onPause(){cancelSheetAnimation();clockHandler.removeCallbacks(tickTask);clockHandler.removeCallbacks(stopTone);stopTone.run();PhoneSessionService.setScreenVisible(false);super.onPause();}
+ @Override protected void onResume(){super.onResume();callWindowResumed=true;PhoneSessionService.setScreenVisible(true);clockHandler.removeCallbacks(tickTask);clockHandler.post(tickTask);drawnState="";refreshSafely();}
+ @Override public void onWindowFocusChanged(boolean focused){
+  super.onWindowFocusChanged(focused);cancelSystemBarReapply();
+  if(focused){applySystemBars();scheduleSystemBarReapply();}
+ }
+ @Override protected void onPause(){callWindowResumed=false;cancelSystemBarReapply();cancelSheetAnimation();clockHandler.removeCallbacks(tickTask);clockHandler.removeCallbacks(stopTone);stopTone.run();PhoneSessionService.setScreenVisible(false);super.onPause();}
+ private boolean canApplyOwnedSystemBars(){
+  return callWindowResumed&&!isFinishing()&&!isDestroyed()&&hasWindowFocus()&&getWindow().getDecorView().isAttachedToWindow();
+ }
+ private void cancelSystemBarReapply(){getWindow().getDecorView().removeCallbacks(reapplySystemBars);}
+ private void scheduleSystemBarReapply(){
+  cancelSystemBarReapply();
+  if(canApplyOwnedSystemBars())getWindow().getDecorView().post(reapplySystemBars);
+ }
  private void applySystemBars(){
   if(theme==null)return;
-  getWindow().setStatusBarColor(theme.background);getWindow().setNavigationBarColor(theme.style==1?theme.surface:theme.background);
-  getWindow().getDecorView().setSystemUiVisibility(theme.dark?0:View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR|View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
+  // Color setters notify the decor even for identical values. Keep repeated
+  // control-availability notifications convergent instead of causing relayouts.
+  int navigation=theme.style==1?theme.surface:theme.background;
+  if(!systemBarsInitialized||getWindow().getStatusBarColor()!=theme.background)getWindow().setStatusBarColor(theme.background);
+  if(!systemBarsInitialized||getWindow().getNavigationBarColor()!=navigation)getWindow().setNavigationBarColor(navigation);
+  systemBarsInitialized=true;
+  int legacy=theme.dark?0:View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR|View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
+  if(getWindow().getDecorView().getSystemUiVisibility()!=legacy)getWindow().getDecorView().setSystemUiVisibility(legacy);
   // Window ownership can change while switching call previews or returning
   // from another Activity. Apply the current palette after focus is acquired.
   if(Build.VERSION.SDK_INT>=30){
    android.view.WindowInsetsController controller=getWindow().getInsetsController();
    int mask=android.view.WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS|android.view.WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS;
    if(controller!=null)controller.setSystemBarsAppearance(theme.dark?0:mask,mask);
+   if(stopObservingSystemBars==null)stopObservingSystemBars=SystemBarsApi30.observeNavigation(getWindow(),this::scheduleSystemBarReapply,this::cancelSystemBarReapply);
+  }
+ }
+ @android.annotation.TargetApi(30)
+ private static final class SystemBarsApi30 {
+  static Runnable observeNavigation(Window window,Runnable changed,Runnable revoked){
+   android.view.WindowInsetsController controller=window.getInsetsController();
+   if(controller==null)return null;
+   // SystemUI can recreate its navigation window after a font/configuration
+   // change, after this Activity already has focus. Reapply only after the
+   // framework dispatches control ownership, outside that dispatch's stack.
+   android.view.WindowInsetsController.OnControllableInsetsChangedListener listener=(owner,types)->{
+    if((types&android.view.WindowInsets.Type.navigationBars())!=0)changed.run();else revoked.run();
+   };
+   controller.addOnControllableInsetsChangedListener(listener);
+   return ()->controller.removeOnControllableInsetsChangedListener(listener);
   }
  }
  private void createShell(){
@@ -543,6 +582,8 @@ public final class CallScreenActivity extends Activity {
   Window window=dialog.getWindow();if(window!=null){window.setBackgroundDrawableResource(android.R.color.transparent);window.setLayout(-1,-2);}
  }
  @Override protected void onDestroy(){
+  callWindowResumed=false;cancelSystemBarReapply();
+  if(stopObservingSystemBars!=null){stopObservingSystemBars.run();stopObservingSystemBars=null;}
   if(unregisterBack!=null)unregisterBack.run();
   cancelSheetAnimation();clockHandler.removeCallbacksAndMessages(null);stopTone.run();PhoneSessionService.unregister(changed);super.onDestroy();
  }

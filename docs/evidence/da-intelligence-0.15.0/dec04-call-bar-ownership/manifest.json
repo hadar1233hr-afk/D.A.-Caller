@@ -1,0 +1,51 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5475,
+      "sha256": "d32a578015b3cc10ccedffaf488c686784b37f58bd7f0eb79639b08755d8eb20"
+    },
+    {
+      "path": "actual-dc678-native-failure.zip",
+      "bytes": 193576,
+      "sha256": "2e4da79f9b25ff0149c1b3c80d22eec103d0f675fe7e6186326dc0e9adbf8bf6"
+    },
+    {
+      "path": "actual-dc678-status.json",
+      "bytes": 5964,
+      "sha256": "cec8452893f97a635f0268b59e4102cb1b661ca618058acf3ded8b28c962b0c1"
+    },
+    {
+      "path": "actual-local-full-build.log",
+      "bytes": 5934,
+      "sha256": "400f80fdc62aa0b94838fbd39c2a4175b272020bc23fa0266bee2e79d0799050"
+    },
+    {
+      "path": "actual-local-host-546.zip",
+      "bytes": 43279,
+      "sha256": "e2c98464392ccc1f647bb8a5e29651c5d81e0bae347af8dc33cb60bbe0c07d9c"
+    },
+    {
+      "path": "actual-local-status.json",
+      "bytes": 1283,
+      "sha256": "92f24ed7157a5c9ca503e1c8c4617a744471b2703581da0a2c62fcd87e4bcd63"
+    },
+    {
+      "path": "actual-old-production-regression.log",
+      "bytes": 2615,
+      "sha256": "a0bd88d98f58e13c1112b28836bc4684329db0f22b86c7026848b74c64f5cdc8"
+    },
+    {
+      "path": "actual-old-production-regression.xml",
+      "bytes": 2861,
+      "sha256": "c4854e412ab43662ec2feb216dbb9dce1012b5f4234de1bf468a737573995b09"
+    },
+    {
+      "path": "actual-tooling-177.log",
+      "bytes": 35247,
+      "sha256": "da90d5057348a1ffb64d7f1ee41ce7dfcdc0871713ec41ea59c05a1bdf14e89c"
+    }
+  ],
+  "new_native_execution": false,
+  "publication_allowed": false
+}

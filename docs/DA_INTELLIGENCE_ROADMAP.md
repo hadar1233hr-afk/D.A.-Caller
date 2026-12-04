@@ -10,6 +10,15 @@ Owner explicitly authorized implementation on 2026-11-26 after receiving the 0.1
 
 ## Phase 1 in progress
 
+4Dec: dc678e1/CI47224349010 resolves actualruntime SDK/bootstrap failure;
+543host/177tooling/68business/permanentAPKsignature PASS. Native43/44 exposes
+one real Graphite/light/font1.3navigation-contrast failure before denied/model18/
+upgrade. Candidate ownership/focus resync + diagnostics now actually pass546
+host/177tooling/builds/lint0err19warn offline; same new regression actually fails
+on oldproduction. Fresh native/model/upgrade/visual remain required, all old
+helpers/pins/44IDs/contrast gates preserved. See dec04-call-bar-ownership.
+No inference/import/ELCH/license/8GB, backup or final-release claim; no overlap.
+
 3Dec22UTC: c7390da CIattempt2 blocked at Robolectric SDK HTTP429 (85/543pass,
 458bootstrapfailures,0skip). Verified public four-SDK cache/CI-only offline
 workers now actually pass543host/177tooling/68business/builds/lint0err19warn

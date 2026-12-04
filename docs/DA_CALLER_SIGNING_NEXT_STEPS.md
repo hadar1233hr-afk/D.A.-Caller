@@ -1,5 +1,18 @@
 # Remaining signing work after 0.12.0 — 2026-11-12
 
+## Latest4December — existing key verified; changed app needs fresh evidence
+
+Actualdc678e1 CI47224349010 validate passes543host/177tooling/68business; root
+independently verifies actualAPK5a3/c48permanentcertificate and source inputs.
+Native43/44 fails one real pale-navigation/white-glyph frame, so no current
+restarteddenied/model18/upgrade approval or delivery. New call-bar ownership
+candidate passes546host/177tooling/builds/lint0err19warn locally, with an actual
+old-code negative regression. It changes app bytes and requires fresh permanent
+CI/native/model/upgrade/visual evidence; local debug signing is not that proof.
+Pins/helpers/version remain unchanged. Existing secrets need no re-upload,
+no new key may be generated, owner-independent backup is still unconfirmed.
+See [actual evidence](evidence/da-intelligence-0.15.0/dec04-call-bar-ownership/README.md).
+
 ## Latest3December22UTC — offline build is not new permanent-signing proof
 
 Current c7390da/CI47137866298attempt2 is blocked at runtime-SDK HTTP429;
