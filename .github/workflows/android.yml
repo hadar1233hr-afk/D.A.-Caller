@@ -108,6 +108,10 @@ jobs:
           java-version: '17'
       - uses: gradle/actions/wrapper-validation@v4
       - uses: gradle/actions/setup-gradle@v4
+        with:
+          # Persist dependency resolution metadata for this trusted PR scope.
+          # Fork PRs stay read-only; no configuration-cache/key/private path change.
+          cache-read-only: ${{ !(github.ref == format('refs/heads/{0}', github.event.repository.default_branch) || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository)) }}
       - uses: android-actions/setup-android@v3
         with:
           packages: platform-tools
@@ -226,6 +230,10 @@ jobs:
           distribution: temurin
           java-version: '17'
       - uses: gradle/actions/setup-gradle@v4
+        with:
+          # The candidate build uses the same public dependency metadata cache.
+          # Fork PRs stay read-only; signing material remains outside Gradle home.
+          cache-read-only: ${{ !(github.ref == format('refs/heads/{0}', github.event.repository.default_branch) || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository)) }}
       - uses: android-actions/setup-android@v3
         with:
           packages: platform-tools

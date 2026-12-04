@@ -10,6 +10,14 @@ Owner explicitly authorized implementation on 2026-11-26 after receiving the 0.1
 
 ## Phase 1 in progress
 
+4Dec01UTC:4ad2d0c CI47242521154 passes177tooling/68business/fourSDKcache0GET;
+hosttest compilation hits MavenCentral429 before host/native/model18/upgrade.
+Trusted-repo Gradlemetadata persistence candidate is configuration-only,177tooling
+PASS/app+gates unchanged; actualcachewrites/newnative notverified. Saveunadvanced
+checkpoint, noCI/Maven/branchmove before chosen03:21:22UTC; thenfreshHEAD/noactive
+andoneCI. See dec04-gradle-cache-persistence. Preserve allmodel/ELCH/license/
+8GB/native/upgrade/visual/ownerbackup requirements; no fakecapability or release.
+
 4Dec: dc678e1/CI47224349010 resolves actualruntime SDK/bootstrap failure;
 543host/177tooling/68business/permanentAPKsignature PASS. Native43/44 exposes
 one real Graphite/light/font1.3navigation-contrast failure before denied/model18/

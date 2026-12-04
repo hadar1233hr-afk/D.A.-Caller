@@ -1,5 +1,17 @@
 # Remaining signing work after 0.12.0 — 2026-11-12
 
+## Latest4December01UTC — key preparation passes, no new verified APK
+
+4ad2d0c CI47242521154 passes existing-key preparation/177tooling/68business and
+four SDK cache verification0GET; host-test compile dependencies hit Maven429
+before newAPK/native/model/upgrade. A trusted-PR Gradle metadata-cache policy
+candidate changes no app/signing/pin/version inputs and passes177tooling; local
+546host/build/lint proof for identical4adapp is retained. Cachewrites/newpermanent
+APK/native/upgrade/visual remain unverified. Savecheckpoint without advancingPR8
+before chosen03:21:22UTC backoff. Existing secrets need no re-upload/newkey;
+owner-independent backup still unconfirmed, officialpublication closed.
+See [current evidence](evidence/da-intelligence-0.15.0/dec04-gradle-cache-persistence/README.md).
+
 ## Latest4December — existing key verified; changed app needs fresh evidence
 
 Actualdc678e1 CI47224349010 validate passes543host/177tooling/68business; root

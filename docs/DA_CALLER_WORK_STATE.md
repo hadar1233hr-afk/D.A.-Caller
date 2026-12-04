@@ -1,5 +1,28 @@
 # DA CALLER continuation state
 
+## 4December01UTC — actual SDK cache hit; compile-classpath Maven429
+
+Remote4ad2d0c/CI47242521154attempt1 actually executes177tooling/68business and
+four pinned SDK cache verification PASS/0SDKGET. MainJava compiles, then three
+fixed host-test dependency POMs return MavenCentral429 at unit-test compilation.
+No CIhost/newAPK/native/model18/upgrade. The empty APIstep summary was incomplete;
+actual job log and downloaded3-file checks artifact prove execution.
+
+The new configuration-only candidate lets default-branch/same-repoPR jobs save
+normal Gradle dependency metadata, retaining fork/nondefault-dispatch read-only
+scope, all signing/privatepath/configcache and test safeguards. Workflowparsed,
+four policycontexts reviewed,177tooling PASS. App/14helpers/pins/version/tests
+unchanged; reuse4adactual local546host/build/lint proof, no newGradle execution.
+ActualCIcachepersistence is unverified; it cannot fill a cache during ongoing429.
+
+Save this candidate as an unadvanced GitHub checkpoint. No PR8 branch move/CI/
+Maven before chosen03:21:22UTC backoff; this is ourpolicy, no provider header was
+available. AfterboundaryfreshHEAD/noactive check and oneCI. Read
+[actual evidence and precise resume step](evidence/da-intelligence-0.15.0/dec04-gradle-cache-persistence/README.md).
+All current native/denied/model18/upgrade/fullvisual/model/inference/ELCH/license/
+8GB/ownerbackup requirements remain open. No newAPK or official publication,
+secrets/key/PR7/otherproduct/schedule change.
+
 ## 4December — actual native43/44; call navigation-control repair candidate
 
 dc678e1/CI47224349010 validate actually passes543host/177tooling/68business,
