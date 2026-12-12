@@ -136,7 +136,21 @@ final class ModelCenterNativeProbe {
   return stored;
  }
  private Button dialogButton(int id)throws Exception {
-  return main(()->{for(View root:WindowInspector.getGlobalWindowViews()){View v=root.findViewById(id);if(v instanceof Button&&v.isShown())return (Button)v;}throw new AssertionError("Actual confirmation button missing");});
+  for(int attempt=0;attempt<100;attempt++){
+   Button button=main(()->{for(View root:WindowInspector.getGlobalWindowViews()){
+    if(!root.isAttachedToWindow()||!root.isShown()||!root.hasWindowFocus()||!root.getContext().getPackageName().equals(target.getPackageName()))continue;
+    View v=root.findViewById(id);if(v instanceof Button&&v.isShown()&&v.isEnabled())return (Button)v;
+   }return null;});
+   if(button!=null)return button;Thread.sleep(25);
+  }
+  throw new AssertionError("Actual focused confirmation button missing");
+ }
+ private void awaitDialogDismissed()throws Exception {
+  for(int attempt=0;attempt<100;attempt++){
+   if(main(()->activity.getWindow().getDecorView().hasWindowFocus()))return;
+   Thread.sleep(25);
+  }
+  throw new AssertionError("Actual activity focus did not return after confirmation");
  }
  private JSONObject run()throws Exception {
   int airplane=Settings.Global.getInt(target.getContentResolver(),"airplane_mode_on",-1),wifi=Settings.Global.getInt(target.getContentResolver(),"wifi_on",-1);
@@ -172,10 +186,10 @@ final class ModelCenterNativeProbe {
    close();stage="deletion";sentinel=new File(target.getNoBackupFilesDir(),"model-center-sentinel-"+nonce+".bin");require(!sentinel.exists(),"Fresh owned sentinel required");Files.write(sentinel.toPath(),nonce.getBytes(StandardCharsets.US_ASCII));
    aiGeneration=seed(ExternalModelStore.Slot.AI).generation;sttGeneration=seed(ExternalModelStore.Slot.STT).generation;open(true,0);
    require(text("model-slot-state-AI").equals("Files stored; engine unavailable"),"Stored bytes must not imply inference readiness");click("model-delete-AI");capture("models-delete-confirmation.png");
-   Button negative=dialogButton(AlertDialog.BUTTON_NEGATIVE);ui(negative::performClick);require(store.selected(ExternalModelStore.Slot.AI).generation.equals(aiGeneration),"Cancelled deletion changed selection");checks.put("delete_cancel_preserves_selection",true);
-   click("model-delete-AI");Button positive=dialogButton(AlertDialog.BUTTON_POSITIVE);aiGeneration=seed(ExternalModelStore.Slot.AI).generation;ui(positive::performClick);await("selection changed");
+   stage="deletion_cancel";Button negative=dialogButton(AlertDialog.BUTTON_NEGATIVE);ui(()->require(negative.performClick(),"Actual cancellation unavailable"));awaitDialogDismissed();require(store.selected(ExternalModelStore.Slot.AI).generation.equals(aiGeneration),"Cancelled deletion changed selection");checks.put("delete_cancel_preserves_selection",true);
+   stage="deletion_stale_open";click("model-delete-AI");Button positive=dialogButton(AlertDialog.BUTTON_POSITIVE);stage="deletion_stale_replace";aiGeneration=seed(ExternalModelStore.Slot.AI).generation;stage="deletion_stale_confirm";Button stalePositive=positive;ui(()->require(stalePositive.performClick(),"Actual stale confirmation unavailable"));awaitDialogDismissed();await("selection changed");
    require(store.selected(ExternalModelStore.Slot.AI).generation.equals(aiGeneration),"Stale confirmation removed replacement");reveal("model-center-status");capture("models-delete-stale.png");checks.put("stale_confirmation_rejected",true);
-   click("model-delete-AI");positive=dialogButton(AlertDialog.BUTTON_POSITIVE);ui(positive::performClick);await("files were deleted");
+   stage="deletion_fresh_confirm";click("model-delete-AI");Button freshPositive=dialogButton(AlertDialog.BUTTON_POSITIVE);ui(()->require(freshPositive.performClick(),"Actual fresh confirmation unavailable"));awaitDialogDismissed();await("files were deleted");
    require(store.selected(ExternalModelStore.Slot.AI)==null&&store.selected(ExternalModelStore.Slot.STT).generation.equals(sttGeneration)&&Arrays.equals(Files.readAllBytes(sentinel.toPath()),nonce.getBytes(StandardCharsets.US_ASCII)),"Deletion must preserve other slot and unrelated private bytes");
    reveal("model-center-status");capture("models-delete-finished.png");checks.put("scoped_delete_other_slot_and_private_sentinel_preserved",true);
   }catch(Throwable e){failure=e;throw e;}
