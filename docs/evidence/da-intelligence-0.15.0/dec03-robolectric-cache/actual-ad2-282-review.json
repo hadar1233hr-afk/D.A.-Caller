@@ -1,0 +1,2555 @@
+{
+  "source_sha": "ad2c03f29542b23098e3c2b7e2703b317e8032b2",
+  "app_tree": "6375f7e4a7f0f514b75dd66b60dcc3d589c925b0",
+  "run_id": 47131214716,
+  "apk_sha256": "5a3c08e753ff052391f9d1cce431c4264ae7bdcdf9369a01fc3adc48da8022a6",
+  "reviews": [
+    {
+      "index": 0,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-assistant-snapshots/DA-CALLER-assistant-snapshots/assistant-business-dark-he.png",
+      "filename": "assistant-business-dark-he.png",
+      "sha256": "7d80be9edfda20d58368cbe5022d7d395edaf1aa422b6232d9b49ca062f2f19d",
+      "verdict": "PASS",
+      "notes": "Hebrew dark business attribution/license URLs and actual result card are readable; RTL content and Close remain visible.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 1,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-assistant-snapshots/DA-CALLER-assistant-snapshots/assistant-confirmation-amoled-he.png",
+      "filename": "assistant-confirmation-amoled-he.png",
+      "sha256": "d05b85daa5eb5299e9e653c73ad0d816bd242ff4ae547d1dc5b026f1949df16e",
+      "verdict": "PASS",
+      "notes": "AMOLED Hebrew call confirmation shows the full fixture number with distinct Cancel and Call actions.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 2,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-assistant-snapshots/DA-CALLER-assistant-snapshots/assistant-confirmation-cancel-light-en.png",
+      "filename": "assistant-confirmation-cancel-light-en.png",
+      "sha256": "e4136a13085f66955fb4130363c96ac37b1e380a5fdad607a0482e3473f9d946",
+      "verdict": "PASS",
+      "notes": "English light confirmation has complete fixture name/number and a clear gap between CANCEL and CALL.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 3,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-assistant-snapshots/DA-CALLER-assistant-snapshots/assistant-contact-matches-light-en.png",
+      "filename": "assistant-contact-matches-light-en.png",
+      "sha256": "7b959da13c74bacc070183fc545d606318f31cbb0b763e38d951d863bb067f21",
+      "verdict": "PASS",
+      "notes": "Two matching fixture contacts and both separate Select to call controls remain fully visible above Close.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 4,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-assistant-snapshots/DA-CALLER-assistant-snapshots/assistant-entry-light-en.png",
+      "filename": "assistant-entry-light-en.png",
+      "sha256": "6cd9d768c4e41214821da7ce36796aa36b45467ff67c3dbb81e354d4c2b144dd",
+      "verdict": "PASS",
+      "notes": "Entry heading, short complete input hint and primary/quick commands fit; Close stays visible and the command body scrolls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 5,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-assistant-snapshots/DA-CALLER-assistant-snapshots/assistant-history-dark-he.png",
+      "filename": "assistant-history-dark-he.png",
+      "sha256": "413b98ddf450adbc087235ef38e4002981c7c6a207488b096fce0c006481e9e5",
+      "verdict": "PASS",
+      "notes": "RTL dark history result shows the full missed-call status, wrapped timestamp and fixture number without obscuring controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 6,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-assistant-snapshots/DA-CALLER-assistant-snapshots/assistant-permission-revoked-amoled-he.png",
+      "filename": "assistant-permission-revoked-amoled-he.png",
+      "sha256": "3dda15b2abfeecbfb26a8e41e736698a982788e68042cfa2cb525fbe2362f813",
+      "verdict": "PASS",
+      "notes": "AMOLED permission-loss feedback is completely visible above Close; long editable query is horizontally clipped as a single-line field, not a truncated response.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 7,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-assistant-snapshots/DA-CALLER-assistant-snapshots/assistant-real-call-confirmed.png",
+      "filename": "assistant-real-call-confirmed.png",
+      "sha256": "5ef1ba2c99bd9bf5921414b1232b358d753870397b331f3a0ce2da32bd804a36",
+      "verdict": "PASS",
+      "notes": "Current ACTIVE Telecom frame has full hangup, separated Hebrew action captions and contrasting native status/navigation glyphs.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 8,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-assistant-snapshots/DA-CALLER-assistant-snapshots/assistant-runtime-permissions-denied.png",
+      "filename": "assistant-runtime-permissions-denied.png",
+      "sha256": "1bd0c7b856c09e172cad83bf34ff241f53f3dc1b06b98e45c9c3e6b877a6875a",
+      "verdict": "PASS",
+      "notes": "Restarted runtime-denied feedback is fully visible in three lines above Close, with readable commands and no response clipping.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 9,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-assistant-snapshots/DA-CALLER-assistant-snapshots/assistant-unsupported-dark-he.png",
+      "filename": "assistant-unsupported-dark-he.png",
+      "sha256": "fcc1d87f474c6248553e338a5ae224f6176151587025acd27f3d79bcb39782b5",
+      "verdict": "PASS",
+      "notes": "Full three-line unsupported-command response fits above Close in Hebrew dark; query field retains normal horizontal scrolling.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 10,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-archive-merged.png",
+      "filename": "modern-archive-merged.png",
+      "sha256": "0b2802e31026bb8448580e1e6087f6ae0056e46fd38bb7847c4e008a6a4f165e",
+      "verdict": "PASS",
+      "notes": "Complete archive-merge/preservation result and Close fit; explanatory page text continues below the scroll viewport.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 11,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-archive-restore-off.png",
+      "filename": "modern-archive-restore-off.png",
+      "sha256": "975b3dea9df90e402fdfae4bb69dab4566a8e6c32cf323672b3fd5ef9c743630",
+      "verdict": "PASS",
+      "notes": "Restore confirmation clearly states preserved calls/contacts and future retention implications; CANCEL and RESTORE are fully separated.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 12,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-archive-restore-on.png",
+      "filename": "modern-archive-restore-on.png",
+      "sha256": "929568f5d55e8a644cc8a3791ff434cbc90b7bf066d12a0ce8873325d750c9b7",
+      "verdict": "PASS",
+      "notes": "Archive-merge consent explains conflicts, retention and preservation completely; checked option and both confirmation actions fit.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 13,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-backup-options-off.png",
+      "filename": "modern-backup-options-off.png",
+      "sha256": "b16f511fce1ad142219aa08f3f2f250b0f3343e3f6f083dbf0f5df9168f45b1c",
+      "verdict": "PASS",
+      "notes": "Unchecked archive opt-in, full backup action and Close are readable with complete labels.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 14,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-backup-options-on.png",
+      "filename": "modern-backup-options-on.png",
+      "sha256": "453a121ac3e19894555a247325a7a629dfa8d27a8579a6165f67fbc8a2774662",
+      "verdict": "PASS",
+      "notes": "Checked archive opt-in remains clearly distinct and all backup actions fit without overlap.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 15,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-bottom-dialpad-dark-he.png",
+      "filename": "modern-bottom-dialpad-dark-he.png",
+      "sha256": "1adfa8cff929c90088ee615f20e323f30e94e57757e3c867359ff8d5f4cb0e7f",
+      "verdict": "PASS",
+      "notes": "Hebrew dark bottom dialpad shows every digit/letter row and all three bottom actions with space above native navigation.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 16,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-bottom-dialpad-light-en.png",
+      "filename": "modern-bottom-dialpad-light-en.png",
+      "sha256": "ffc988bc4b8e6eaa0ae1665701236c59f78dcb57e7b407e259146431f5a3f3c2",
+      "verdict": "PASS",
+      "notes": "English light bottom dialpad has full number/letter keys, close and bottom call/delete/add actions; native navigation is legible.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 17,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-icons-all-nine-dark-he.png",
+      "filename": "modern-icons-all-nine-dark-he.png",
+      "sha256": "c2b193ce5e38fc6a151928165c05f6f5649551132e46801ad78eecf6f5ed8306",
+      "verdict": "PASS",
+      "notes": "Hebrew dark icon chooser has readable lower options/radio controls and Cancel; upper row cropping is the normal scroll viewport, not a claim all nine fit at once.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 18,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-icons-all-nine-light-en.png",
+      "filename": "modern-icons-all-nine-light-en.png",
+      "sha256": "75b9a45d35034e8be8245e24581ffa268279e46bfd1d56a691b2a071723ac752",
+      "verdict": "PASS",
+      "notes": "English icon chooser wraps long option names completely; radio choices and CANCEL remain separate in the scrolled list.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 19,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-below-inapp.png",
+      "filename": "modern-island-below-inapp.png",
+      "sha256": "ebde04f30de5acba66054bbab4041efcdcdc436fc3f41aaf693d38760b00947b",
+      "verdict": "PASS",
+      "notes": "Compact in-app island, timer/status and app controls remain readable; intentional ellipses keep the compact summary within its bounds.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 20,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-composition-background.png",
+      "filename": "modern-island-composition-background.png",
+      "sha256": "23397ce230452a7586f5d71b4e845fd8bf5288ff8c5a3e271530698768102849",
+      "verdict": "PASS",
+      "notes": "Background call list and bottom navigation have distinct controls and readable rows; long summary/hint use intentional ellipses.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 21,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-dragged.png",
+      "filename": "modern-island-dragged.png",
+      "sha256": "8e2db34ca991e56d6a4224c39b055e5b1c764404db274a6909b988fcb0ce2bb0",
+      "verdict": "PASS",
+      "notes": "Dragged external expanded island stays within the screen with complete call identity, timer, Mute/Hold/End/Open/Hide controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 22,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-hide-home.png",
+      "filename": "modern-island-hide-home.png",
+      "sha256": "827109c8ebc26a38be6977bd45ac5998091cbd524c9f09288e2faab311a2374c",
+      "verdict": "PASS",
+      "notes": "App island is hidden on the launcher; the separate Android ongoing-call status chip is still visible as expected.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 23,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-new-call-shown.png",
+      "filename": "modern-island-new-call-shown.png",
+      "sha256": "ddada58b15dd33f40894459b82a2c0ae9955180d12258941c6870bdf224abc76",
+      "verdict": "PASS",
+      "notes": "New-call compact island is visible again and distinct from Android heads-up call notification; notification actions and island timer fit.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 24,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-opacity-0.png",
+      "filename": "modern-island-opacity-0.png",
+      "sha256": "2dd5a8a9147959d477fc2a562ef4f5d637789a21d3f8d7b0b098bdcd57153c25",
+      "verdict": "PASS",
+      "notes": "Zero-opacity island shell leaves opaque text/timer backing so overlay content is legible over the call list.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 25,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-opacity-100.png",
+      "filename": "modern-island-opacity-100.png",
+      "sha256": "d91e3d5c7e6832ce52918ebefedf7a44948bb07927279df81e1faca245b116de",
+      "verdict": "PASS",
+      "notes": "Fully opaque island has readable compact identity/status/timer and a complete outlined shell.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 26,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-opacity-35.png",
+      "filename": "modern-island-opacity-35.png",
+      "sha256": "ebe590e7dba6ff77ab1c3d1762dd9246d526940eba67b256884bfe872c009b68",
+      "verdict": "PASS",
+      "notes": "Partly transparent island preserves readable opaque labels/timer over underlying call rows.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 27,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-restore-home.png",
+      "filename": "modern-island-restore-home.png",
+      "sha256": "98db0085308125f5060ba2335ddac48722646a8a257b03f538a30be7caf7893c",
+      "verdict": "PASS",
+      "notes": "Restored compact island and full two-line restoration toast are readable; launcher chrome belongs to Android.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 28,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-status-external.png",
+      "filename": "modern-island-status-external.png",
+      "sha256": "b85f46f36c63bdd9442fe2254c5d0645177ddc1bc7aa2f5e0430b4999be7ae2b",
+      "verdict": "PASS",
+      "notes": "External top-positioned compact island has complete status/timer and readable backed text over the launcher.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 29,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-status-inapp.png",
+      "filename": "modern-island-status-inapp.png",
+      "sha256": "b954f794e3712747d86f2c94ef558490408dc3ca4bd83cde8cfb6859c0aec454",
+      "verdict": "PASS",
+      "notes": "In-app status island remains distinct from favorites/list controls with readable timer and compact intentional phone ellipsis.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 30,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-nex-island-active-he.png",
+      "filename": "modern-nex-island-active-he.png",
+      "sha256": "2138184e000b7dde8615c8d840fa61be8060d0f4eaf8fc806efbf033e7d0d664",
+      "verdict": "PASS",
+      "notes": "Hebrew island variant has complete active-call caption/timer and separated avatar/waveform; native corner status glyphs remain visible.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 31,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-nex-widget-amoled-en.png",
+      "filename": "modern-nex-widget-amoled-en.png",
+      "sha256": "6d28c1420d82faa9628cba49792a46448184d42b36c5b3e97b3f8705085dda78",
+      "verdict": "PASS",
+      "notes": "AMOLED English widget chooser has complete wrapped heading, full short search hint and clear empty-state message.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 32,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-nex-widget-light-he.png",
+      "filename": "modern-nex-widget-light-he.png",
+      "sha256": "1cb71768b9e971a4849402426297b829d92b607e48e96f25752d22f378079f41",
+      "verdict": "PASS",
+      "notes": "Hebrew light widget chooser has correct RTL/back direction, complete search hint and readable empty state.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 33,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-recents-inline-dark-he.png",
+      "filename": "modern-recents-inline-dark-he.png",
+      "sha256": "ef4cab4cc0207cbb1a24d1a4ffe2551cea38139791e38f8f4cfad102273f46f9",
+      "verdict": "PASS",
+      "notes": "Expanded Hebrew recent-call row has complete number/date and four distinct action tiles; Message label remains a whole word.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 34,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-recents-inline-light-en.png",
+      "filename": "modern-recents-inline-light-en.png",
+      "sha256": "1f6ce2bc9b9bf476e56ca100719d1dc7630a65456668238dc5c26abdac4c8c5e",
+      "verdict": "PASS",
+      "notes": "English inline row has distinct Call/Message/Add contact/Details tiles; Message stays whole and Add contact wraps completely. Timestamp summary intentionally ellipsizes.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 35,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-wine-controls-dark-he.png",
+      "filename": "modern-wine-controls-dark-he.png",
+      "sha256": "dc00709210add694891baf40f6b094c33fa49f37b52070261e85550b409fc2ee",
+      "verdict": "PASS",
+      "notes": "Hebrew dark island settings show complete enable/home descriptions and distinct switch states; content scrolls below the viewport.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 36,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-wine-controls-light-en.png",
+      "filename": "modern-wine-controls-light-en.png",
+      "sha256": "a218d49ca28cf292cc8a7070a5a05dcde9f8297d8f3308d5392cd9679c70e1bb",
+      "verdict": "PASS",
+      "notes": "English light island settings have complete wrapped heading/intro and first option/switch; secondary settings continue in the scroll body.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 37,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/business-detail.png",
+      "filename": "business-detail.png",
+      "sha256": "616d1dbaae3b61ef5fa67e45791b051388dfa7563308e2114d30655fa2919f9e",
+      "verdict": "PASS",
+      "notes": "Viewed original: RTL business detail dialog is legible; source URL, timestamp, license and action row fit.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 38,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/business-search.png",
+      "filename": "business-search.png",
+      "sha256": "74ce4377dbe565f6660386a60ab46054caf6edd67dd36fa21e152a0fe67173f6",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark business number search, result card and bottom navigation have readable contrast and spacing.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 39,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/business-tab-dark.png",
+      "filename": "business-tab-dark.png",
+      "sha256": "216e5e3b102006294fcc23d653071a34cb049d8df4ab88355657865f5bc01d74",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark business list and bilingual cards legible; lower card continues naturally beneath fixed navigation.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 40,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/business-tab-light.png",
+      "filename": "business-tab-light.png",
+      "sha256": "3fbee6912016e4c91db802a36a19a782cf301cd9f4564376e4b9a2ac5b168d9c",
+      "verdict": "PASS",
+      "notes": "Viewed original: light business list, search and navigation legible; list viewport clips continuation normally.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 41,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-audio-largefont.png",
+      "filename": "call-emerald-dark-audio-largefont.png",
+      "sha256": "8a527e0a5009963f82d099a7a863d446e2b62dbae4832350983f7cf6227076ec",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald dark large-font audio picker and active call controls fit with readable RTL labels.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 42,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-audio-longname-en.png",
+      "filename": "call-emerald-dark-audio-longname-en.png",
+      "sha256": "16a059c4efbb8a2934281f202378d8fbdd401814319a0a217c451b0af8a97c7b",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald dark English long-name audio picker; intentional name ellipsis and readable controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 43,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-audio-longname-he.png",
+      "filename": "call-emerald-dark-audio-longname-he.png",
+      "sha256": "823e60cf692bd633fed7964ac02695167cb04638aa44eb2271958c31cc038624",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald dark Hebrew long-name audio picker; intentional name ellipsis and readable RTL controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 44,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-audio-standard.png",
+      "filename": "call-emerald-dark-audio-standard.png",
+      "sha256": "6efede5f0b0a580d36f8be4328ad38d260e89a7e9a39d907ec3224dcd0b5d294",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald dark standard audio picker, selected Bluetooth and call controls are clear.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 45,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-keypad-largefont.png",
+      "filename": "call-emerald-dark-keypad-largefont.png",
+      "sha256": "e59db2a23bade5c0b9d750d49993995474541bff73111b854d5f1f81f48335ac",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald dark large-font keypad digits, letter groups, control labels and hang-up fit clearly.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 46,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-keypad-standard.png",
+      "filename": "call-emerald-dark-keypad-standard.png",
+      "sha256": "97e009b5c465cce012b0af7c6bdfd12c44386a161f3983a5b13700e3413bcb80",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald dark standard keypad and active call controls are legible and unobstructed.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 47,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-more-largefont.png",
+      "filename": "call-emerald-dark-more-largefont.png",
+      "sha256": "e32bccd92196f8a69404dec6796b890e1bcf8a84651190f64430756a71fa7be2",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald dark large-font more panel has readable RTL options and clear controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 48,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-more-standard.png",
+      "filename": "call-emerald-dark-more-standard.png",
+      "sha256": "09d4727b483f9416986aeb6a61664cbbe8cb4d96d10bb5a48fa5acf6ce42eac7",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald dark standard more panel and lower actions fit cleanly.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 49,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-normal-largefont.png",
+      "filename": "call-emerald-dark-normal-largefont.png",
+      "sha256": "e2da0105ff9c4bec7b018d43058fb6bf79c57da3821344f49f7fb744d46c6e69",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald dark large-font normal call identity, timer and six controls remain legible.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 50,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-normal-longname-en.png",
+      "filename": "call-emerald-dark-normal-longname-en.png",
+      "sha256": "4688119d41d74a46e6e1de3b4112860d827eecacd2cb4d03c7b1c748c8c84b6e",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald dark English long name is intentionally ellipsized; timer and controls fit.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 51,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-normal-longname-he.png",
+      "filename": "call-emerald-dark-normal-longname-he.png",
+      "sha256": "4e6e72447cba2b2a9c7ab438cf86a4b1cf9bd43c9a120e11cc23d10b5596862d",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald dark RTL long name has intentional ellipsis; number, timer and controls are clear.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 52,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-normal-standard.png",
+      "filename": "call-emerald-dark-normal-standard.png",
+      "sha256": "38c82cc3c964ff446b0761ef02a1f565b13d691088bbe14252d35118b89a958b",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald dark standard active-call layout has clear identity, timer, controls and hang-up.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 53,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-light-audio-largefont.png",
+      "filename": "call-emerald-light-audio-largefont.png",
+      "sha256": "f9e69b52d4920694e5f125b4b40658218d0e077542d55ed8ad8b168bf924bd3a",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald light large-font audio sheet has legible labels, selected device and call actions.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 54,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-light-audio-standard.png",
+      "filename": "call-emerald-light-audio-standard.png",
+      "sha256": "b3947a044420dc6d56f097c02c2e3c4b8f41a3494abbde3b8ad04278370f559c",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald light standard audio sheet and active controls fit clearly.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 55,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-light-keypad-largefont.png",
+      "filename": "call-emerald-light-keypad-largefont.png",
+      "sha256": "dbac74f4caa6805f6b93859e653c5906ed4c3c16616c66b9f5eeddd6f8e543b6",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald light large-font keypad digits and labels are readable; hang-up fits.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 56,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-light-keypad-standard.png",
+      "filename": "call-emerald-light-keypad-standard.png",
+      "sha256": "3dd65b0f000ff05e143c3d195ba25bdec613b42174262ebb8f3ccd47d4767e99",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald light standard keypad and controls have clear contrast and spacing.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 57,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-light-more-largefont.png",
+      "filename": "call-emerald-light-more-largefont.png",
+      "sha256": "6938bf12cedecdd7c62b9355d64bd4a312b2e791e4a2f9e533dd39347f954159",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald light large-font more panel and RTL actions remain readable.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 58,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-light-more-standard.png",
+      "filename": "call-emerald-light-more-standard.png",
+      "sha256": "462feebd7bd7e8185c3101d18ce6f374ebf04c7aacd65db91c338f4ffa16c629",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald light standard more panel, identity and call controls are clear.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 59,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-light-normal-largefont.png",
+      "filename": "call-emerald-light-normal-largefont.png",
+      "sha256": "2e2eeebb5ca9fdbe7cf538338a686d66f56bc4db75834e73684560be461199a6",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald light large-font normal call has legible identity, timer and six actions.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 60,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-light-normal-standard.png",
+      "filename": "call-emerald-light-normal-standard.png",
+      "sha256": "8d0a3b36d22f329ddad2c6e8a59fe434a90aea3d3f9d9e3b2b1988a3de02a5b3",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald light standard active-call layout is legible with unobstructed controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 61,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-audio-largefont.png",
+      "filename": "call-frost-dark-audio-largefont.png",
+      "sha256": "bd17f58be0d99893e733a8ea6137bd9104f2de0d211eaad05e348271981fbfc1",
+      "verdict": "PASS",
+      "notes": "Viewed original: frost dark large-font audio panel, selection and four controls fit with readable RTL labels.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 62,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-audio-longname-en.png",
+      "filename": "call-frost-dark-audio-longname-en.png",
+      "sha256": "1341315082f2a70fa7d45e1305b7bfd9f5c7621c1fd374f2eae31ca63e715bc8",
+      "verdict": "PASS",
+      "notes": "Viewed original: frost dark English long-name audio layout is clear; name ellipsis is intentional.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 63,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-audio-longname-he.png",
+      "filename": "call-frost-dark-audio-longname-he.png",
+      "sha256": "206e001873ffb80d8d07f84351fa923ba2f0a6e3ae7d6e80191e045d2a698647",
+      "verdict": "PASS",
+      "notes": "Viewed original: frost dark Hebrew long-name audio layout has readable controls and intentional name ellipsis.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 64,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-audio-standard.png",
+      "filename": "call-frost-dark-audio-standard.png",
+      "sha256": "e6f74b6132fbb6800e07590c702ba4884b505bc1f5287af96660be49479643aa",
+      "verdict": "PASS",
+      "notes": "Viewed original: frost dark standard audio panel and selected Bluetooth device are clear.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 65,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-keypad-largefont.png",
+      "filename": "call-frost-dark-keypad-largefont.png",
+      "sha256": "0bcb37b0ef95c5e1af4601bbbff6ed4ddbe3b8de2cb35c5f2ec5ad5bf37e9763",
+      "verdict": "PASS",
+      "notes": "Viewed original: frost dark large-font keypad, letter groups and lower action row fit clearly.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 66,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-keypad-standard.png",
+      "filename": "call-frost-dark-keypad-standard.png",
+      "sha256": "9ffdd17e83f9e71a3e73ef8de2422389b08eedd15394cedd833d958e001f9973",
+      "verdict": "PASS",
+      "notes": "Viewed original: frost dark standard keypad and call actions have readable contrast and spacing.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 67,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-more-largefont.png",
+      "filename": "call-frost-dark-more-largefont.png",
+      "sha256": "409976800d75bc9f3ee804b5436b913a7a0b8fd07959a8916de84c56ec110de9",
+      "verdict": "PASS",
+      "notes": "Viewed original: frost dark large-font more panel has clear RTL options and unobstructed hang-up.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 68,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-more-standard.png",
+      "filename": "call-frost-dark-more-standard.png",
+      "sha256": "f0407694ebcd2905492ab64054919e265b0ab3cb6730f56a56872efceb25a864",
+      "verdict": "PASS",
+      "notes": "Viewed original: frost dark standard more panel, caller header and lower controls are legible.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 69,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-normal-largefont.png",
+      "filename": "call-frost-dark-normal-largefont.png",
+      "sha256": "4f7250e6d863ad000a7daa2f3dab3f024204bd29110d1c076e2be6c3684abcc8",
+      "verdict": "PASS",
+      "notes": "Viewed original: frost dark large-font normal call identity, large timer, four tiled controls and hang-up fit.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 70,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-normal-longname-en.png",
+      "filename": "call-frost-dark-normal-longname-en.png",
+      "sha256": "f194e965c0dedf55e1c4e6f3b03e6b5207de2f90f1a204e2c0b13d87253ca48e",
+      "verdict": "PASS",
+      "notes": "Viewed original: frost dark English long name uses intentional ellipsis; timer and controls remain clear.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 71,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-normal-longname-he.png",
+      "filename": "call-frost-dark-normal-longname-he.png",
+      "sha256": "076be6e41b257528f4de068630bb7f6691515722ae1dd5e998585c743d6054b7",
+      "verdict": "PASS",
+      "notes": "Viewed original: frost dark RTL long name uses intentional ellipsis with no control overlap.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 72,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-normal-standard.png",
+      "filename": "call-frost-dark-normal-standard.png",
+      "sha256": "bbfa0ccc4eace1fb04aa4ad1d60733084f07c594a9412a87e34834dee58e73f7",
+      "verdict": "PASS",
+      "notes": "Viewed original: frost dark standard active-call header, timer and tiled controls are legible.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 73,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-light-audio-largefont.png",
+      "filename": "call-frost-light-audio-largefont.png",
+      "sha256": "11902de853e884c0cdf40b93d523495158737c421ee992e6888898387f3491e4",
+      "verdict": "PASS",
+      "notes": "Viewed original: frost light large-font audio choices and selected device have clear contrast.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 74,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-light-audio-standard.png",
+      "filename": "call-frost-light-audio-standard.png",
+      "sha256": "34657754fca4d1e9ac708ee00dc22cd8ed613c114f8e9bc3715e7f4d0e4b2883",
+      "verdict": "PASS",
+      "notes": "Viewed original: frost light standard audio picker and lower controls are readable and unobstructed.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 75,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-light-keypad-largefont.png",
+      "filename": "call-frost-light-keypad-largefont.png",
+      "sha256": "c8f039b3d7e51c9553951bafd39db33a39601d9b68aa99449a06dee35b94defd",
+      "verdict": "PASS",
+      "notes": "Viewed original: frost light large-font keypad fits all digits, letters and lower call actions.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 76,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-light-keypad-standard.png",
+      "filename": "call-frost-light-keypad-standard.png",
+      "sha256": "9c6b583d495de065a889272b3c2eb5920f5f05679399eddd500e6fdf2a31ab2a",
+      "verdict": "PASS",
+      "notes": "Viewed original: frost light standard keypad and action labels are clear.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 77,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-light-more-largefont.png",
+      "filename": "call-frost-light-more-largefont.png",
+      "sha256": "017bba6a31fe01d2fa836b7ed5d72722df34fc7301625452b3e3b18ca4c501fb",
+      "verdict": "PASS",
+      "notes": "Re-viewed original after resumption: frost light large-font more panel and RTL options fit clearly.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 78,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-light-more-standard.png",
+      "filename": "call-frost-light-more-standard.png",
+      "sha256": "8d786aeca6b0d745c3207109c23f42be6a990907c075ce1aafd0d75ec7b5c15d",
+      "verdict": "PASS",
+      "notes": "Re-viewed original after resumption: frost light standard more panel, header and call actions remain legible.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 79,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-light-normal-largefont.png",
+      "filename": "call-frost-light-normal-largefont.png",
+      "sha256": "8af216dee9f68b52cf18ab1e0118634055632c9b3836e9218a39b12b94d14a02",
+      "verdict": "PASS",
+      "notes": "Re-viewed original after resumption: frost light large-font normal call identity, timer and tiled controls fit.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 80,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-light-normal-standard.png",
+      "filename": "call-frost-light-normal-standard.png",
+      "sha256": "43cff9f18dbfad6fc51a0bae36689bf2480fd3e448f292368d09685ae03e3feb",
+      "verdict": "PASS",
+      "notes": "Re-viewed original after resumption: frost light standard active-call layout has clear timer, labels and hang-up.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 81,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-audio-largefont.png",
+      "filename": "call-graphite-dark-audio-largefont.png",
+      "sha256": "bab4700363371c5f8e208cc731f9782ab8073c79af9716f46359b0fc2b1a55f7",
+      "verdict": "PASS",
+      "notes": "Re-viewed original: graphite dark large-font audio picker and four actions are readable; no clipping.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 82,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-audio-longname-en.png",
+      "filename": "call-graphite-dark-audio-longname-en.png",
+      "sha256": "48da10f5fbd93f46475052318d143b2126714c611669f6e077a7c778fca8151a",
+      "verdict": "PASS",
+      "notes": "Re-viewed original: graphite dark English long-name audio layout is clear with intentional name ellipsis.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 83,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-audio-longname-he.png",
+      "filename": "call-graphite-dark-audio-longname-he.png",
+      "sha256": "f9dc375c1538bb5e96abe68c7b2871a38df6b7e8360bcc463044d43b51385c9d",
+      "verdict": "PASS",
+      "notes": "Re-viewed original: graphite dark RTL long-name audio layout is clear with intentional name ellipsis.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 84,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-audio-standard.png",
+      "filename": "call-graphite-dark-audio-standard.png",
+      "sha256": "849800ed8ab93bd752be42aa01bde578afe39d389198ea2daedc1dcbd48ee40d",
+      "verdict": "PASS",
+      "notes": "Re-viewed original: graphite dark standard audio panel and selected Bluetooth device fit clearly.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 85,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-keypad-largefont.png",
+      "filename": "call-graphite-dark-keypad-largefont.png",
+      "sha256": "e88b3920a0bfac655865d078c220a2234c564761994e56daf231fbd5b7fbe258",
+      "verdict": "PASS",
+      "notes": "Viewed original: graphite dark large-font keypad and call actions fit with legible digits and letters.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 86,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-keypad-standard.png",
+      "filename": "call-graphite-dark-keypad-standard.png",
+      "sha256": "1cee790c02c2cccfd84cd16916f11974edba904c40917f75d36e223e9a5481ca",
+      "verdict": "PASS",
+      "notes": "Viewed original: graphite dark standard keypad and lower action row are unobstructed.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 87,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-more-largefont.png",
+      "filename": "call-graphite-dark-more-largefont.png",
+      "sha256": "5c4db990b1ea613c39e72984c9e3b1ef469a5e766450d2d8f63e1c638c46f285",
+      "verdict": "PASS",
+      "notes": "Viewed original: graphite dark large-font more panel has clear RTL options and hang-up.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 88,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-more-standard.png",
+      "filename": "call-graphite-dark-more-standard.png",
+      "sha256": "b8f313c840be506424dcca3d4298848c9baf84d16226e282aacb87c09acaed86",
+      "verdict": "PASS",
+      "notes": "Viewed original: graphite dark standard more panel and caller header are readable.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 89,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-normal-largefont.png",
+      "filename": "call-graphite-dark-normal-largefont.png",
+      "sha256": "7c5cd138fca22c76feef9a28a5d19103e978de8db7a798b39be88d5dc2c78306",
+      "verdict": "PASS",
+      "notes": "Viewed original: graphite dark large-font normal call has clear identity, timer and six controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 90,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-normal-longname-en.png",
+      "filename": "call-graphite-dark-normal-longname-en.png",
+      "sha256": "89118ea76b0416c79d197beff57b857db848e99db8043e9777ad80b6706d224a",
+      "verdict": "PASS",
+      "notes": "Viewed original: graphite dark English long-name normal call fits controls; name ellipsis is intentional.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 91,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-normal-longname-he.png",
+      "filename": "call-graphite-dark-normal-longname-he.png",
+      "sha256": "076506ce8b51ba0b80e3bf110e76ac67cb78ae2232091b1038a1037c4a8d7545",
+      "verdict": "PASS",
+      "notes": "Viewed original: graphite dark RTL long-name normal call has clear number, timer and action labels.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 92,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-graphite-dark-normal-standard.png",
+      "filename": "call-graphite-dark-normal-standard.png",
+      "sha256": "304a4405c5507a0fabc672ebab02c7f877759408fc2766b10074fad774c72bc2",
+      "verdict": "PASS",
+      "notes": "Viewed original: graphite dark standard active-call status, timer and six controls fit cleanly.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 93,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-graphite-light-audio-largefont.png",
+      "filename": "call-graphite-light-audio-largefont.png",
+      "sha256": "f1670564af3d8c2707e4bfca759bf351756282c5827c1abb18ee867312c06f85",
+      "verdict": "PASS",
+      "notes": "Viewed original: graphite light large-font audio choices and four lower actions remain legible.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 94,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-graphite-light-audio-standard.png",
+      "filename": "call-graphite-light-audio-standard.png",
+      "sha256": "f9f9c01d55874114fae6e517d6c9f5100d6c2dc9623f1991228147be5a0e5243",
+      "verdict": "PASS",
+      "notes": "Viewed original: graphite light standard audio picker and selected device have clear contrast.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 95,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-graphite-light-keypad-largefont.png",
+      "filename": "call-graphite-light-keypad-largefont.png",
+      "sha256": "105f7d7d3fbc16117245d41f5ed7eabacef7da5b1fc253723516b010c5274c3a",
+      "verdict": "PASS",
+      "notes": "Viewed original: graphite light large-font keypad fits all digits, letters and lower controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 96,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-graphite-light-keypad-standard.png",
+      "filename": "call-graphite-light-keypad-standard.png",
+      "sha256": "9a6c6bec6cf663d9f9aac23992e9f30122048fddec22e7d461534187c7d048ba",
+      "verdict": "PASS",
+      "notes": "Viewed original: graphite light standard keypad and call controls are clear and unobstructed.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 97,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-graphite-light-more-largefont.png",
+      "filename": "call-graphite-light-more-largefont.png",
+      "sha256": "d599644b218481cb3c30c12137653db3b18449d41de47dfd6ff87d5d37422de5",
+      "verdict": "PASS",
+      "notes": "Viewed original: graphite light large-font more panel and RTL action labels fit clearly.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 98,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-graphite-light-more-standard.png",
+      "filename": "call-graphite-light-more-standard.png",
+      "sha256": "6e5b0879b88b538d5b2253e5b4c499be3ac1b057aba1832f79f4482a75d798c5",
+      "verdict": "PASS",
+      "notes": "Viewed original: graphite light standard more panel and lower call controls are legible.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 99,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-graphite-light-normal-largefont.png",
+      "filename": "call-graphite-light-normal-largefont.png",
+      "sha256": "e38639a6f056c12c7b607b29e253feccdb9e009b43f84e10bfa0bd73fcda5607",
+      "verdict": "PASS",
+      "notes": "Viewed original: graphite light large-font normal call has clear identity, timer and six actions.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 100,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-graphite-light-normal-standard.png",
+      "filename": "call-graphite-light-normal-standard.png",
+      "sha256": "02c5980338bd97f18773c1827b9b36eee93faa6baa8efabac6abcb2119aeddef",
+      "verdict": "PASS",
+      "notes": "Viewed original: graphite light standard active-call status and controls are readable.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 101,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-integration-notification-active-private-en.png",
+      "filename": "call-integration-notification-active-private-en.png",
+      "sha256": "41f668a95867aa9f3f1b084ca13baf3c3310914b995108165fe16a2692a66db2",
+      "verdict": "APP_CONTENT_PASS_WITH_PLATFORM_CHROME_CAVEAT",
+      "notes": "Viewed original: English private active-call notification content, timer and three actions are legible. Android notification shade renders white three-button navigation on pale background with weak contrast; app content passes, platform chrome caveat.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 102,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-integration-notification-active-private-he.png",
+      "filename": "call-integration-notification-active-private-he.png",
+      "sha256": "12b0c201eb38f63caaa64dc1df211e9f142c7e999dbc1559d2f57592cd41918e",
+      "verdict": "APP_CONTENT_PASS_WITH_PLATFORM_CHROME_CAVEAT",
+      "notes": "Viewed original: Hebrew private active-call notification and actions fit; platform header uses ellipsis. Android shade white three-button navigation on pale background has weak contrast; app content passes with platform chrome caveat.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 103,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-integration-notification-active-speaker-en.png",
+      "filename": "call-integration-notification-active-speaker-en.png",
+      "sha256": "e0d98b0e6b87d635e8ed4d62b2626ae2652affa78b12deeb1d622b6acd0d744f",
+      "verdict": "APP_CONTENT_PASS_WITH_PLATFORM_CHROME_CAVEAT",
+      "notes": "Viewed original: English speaker active-call notification shows legible identity, status and Off action. Android shade white three-button navigation on pale background has weak contrast; app content passes with platform chrome caveat.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 104,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-integration-notification-active-speaker-he.png",
+      "filename": "call-integration-notification-active-speaker-he.png",
+      "sha256": "50d2c31acc3d4b5f24c3b0621f4ff3593110aa01af1ff9ce502e2cac9c201c0f",
+      "verdict": "APP_CONTENT_PASS_WITH_PLATFORM_CHROME_CAVEAT",
+      "notes": "Viewed original: Hebrew speaker active-call notification text and actions are legible. Android shade white three-button navigation on pale background has weak contrast; app content passes with platform chrome caveat.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 105,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-integration-notification-incoming-he.png",
+      "filename": "call-integration-notification-incoming-he.png",
+      "sha256": "b8cdba18ac848cc67ca02aa5a6563429b03f1019143aa216a3a68b2a61af61c7",
+      "verdict": "APP_CONTENT_PASS_WITH_PLATFORM_CHROME_CAVEAT",
+      "notes": "Viewed original: Hebrew incoming-call notification has readable caller/status and red/green actions. Android shade white three-button navigation on pale background has weak contrast; app content passes with platform chrome caveat.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 106,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-integration-notification-outgoing-he.png",
+      "filename": "call-integration-notification-outgoing-he.png",
+      "sha256": "6389d87ea9f7e0c164da584ba69e32b262fb87e1144bf9c1b45a3e79cfce1c7e",
+      "verdict": "APP_CONTENT_PASS_WITH_PLATFORM_CHROME_CAVEAT",
+      "notes": "Viewed original: Hebrew outgoing-call notification has readable status, sound and return controls. Android shade white three-button navigation on pale background has weak contrast; app content passes with platform chrome caveat.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 107,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-integration-return-contacts.png",
+      "filename": "call-integration-return-contacts.png",
+      "sha256": "16ff37f039286d31dc62983524f843a23b0e403e419074e953468df826c6e787",
+      "verdict": "PASS",
+      "notes": "Viewed original: returned dark contacts screen has readable search and contact rows with intentional name ellipses; lower list continues beneath navigation.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 108,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-integration-return-settings.png",
+      "filename": "call-integration-return-settings.png",
+      "sha256": "2f19f2d261da4c8d8819c9852c9769dfe6cdf4fea1952a9b1015028e7228bdcd",
+      "verdict": "PASS",
+      "notes": "Viewed original: returned dark settings viewport shows legible RTL appearance rows; partial top/bottom rows are natural scroll clipping.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 109,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-audio-largefont.png",
+      "filename": "call-ivory-dark-audio-largefont.png",
+      "sha256": "afe3e8c160304b2a48da7afca3ec075d864a282004b7a0613ddb642bf2feb04f",
+      "verdict": "PASS",
+      "notes": "Viewed original: ivory dark large-font audio panel and RTL call controls fit clearly.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 110,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-audio-longname-en.png",
+      "filename": "call-ivory-dark-audio-longname-en.png",
+      "sha256": "98919b79d05178901a1bd77c5ed44bfff1c95cb63f609d223d240bfff0013a63",
+      "verdict": "PASS",
+      "notes": "Viewed original: ivory dark English long-name audio layout has readable controls and intentional name ellipsis.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 111,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-audio-longname-he.png",
+      "filename": "call-ivory-dark-audio-longname-he.png",
+      "sha256": "e20f669264f8ff25aedfeae2208c3e0421b13af54ca2d27afa1056e79aacbf8a",
+      "verdict": "PASS",
+      "notes": "Viewed original: ivory dark RTL long-name audio layout remains legible with intentional name ellipsis.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 112,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-audio-standard.png",
+      "filename": "call-ivory-dark-audio-standard.png",
+      "sha256": "3109352c476579f39ef144a8819e2d41aa145911ff93ec753af98ba59a2b1673",
+      "verdict": "PASS",
+      "notes": "Viewed original: ivory dark standard audio choices, selection and hang-up are readable.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 113,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-keypad-largefont.png",
+      "filename": "call-ivory-dark-keypad-largefont.png",
+      "sha256": "37f16580c01609880e268bdcba2fdca205f442fd898a8cc6191c9fb2437622ee",
+      "verdict": "PASS",
+      "notes": "Viewed original: ivory dark large-font keypad and lower actions fit with readable digits and letter groups.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 114,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-keypad-standard.png",
+      "filename": "call-ivory-dark-keypad-standard.png",
+      "sha256": "13c8bf2ef7bf9550aab956a4749ba640a7b3892e2814e62fd42cb9db3a6abfa4",
+      "verdict": "PASS",
+      "notes": "Viewed original: ivory dark standard keypad and call controls remain clear against dark panels.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 115,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-more-largefont.png",
+      "filename": "call-ivory-dark-more-largefont.png",
+      "sha256": "746d530f886aca0e84a82939f5dacb25e69f0f07e5c39c178ddd2ac4e6be7ab0",
+      "verdict": "PASS",
+      "notes": "Viewed original: ivory dark large-font more panel has readable RTL options and unobstructed hang-up.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 116,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-more-standard.png",
+      "filename": "call-ivory-dark-more-standard.png",
+      "sha256": "c0049c9e083a00134b6e73569850cad260c7517601eacc22cd18f5ead05256b0",
+      "verdict": "PASS",
+      "notes": "Viewed original: ivory dark standard more panel, caller header and action labels fit clearly.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 117,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-normal-largefont.png",
+      "filename": "call-ivory-dark-normal-largefont.png",
+      "sha256": "d78812abb2278b5268a996574387efd6c76fef419fdc517e7db2f23e65a1ba69",
+      "verdict": "PASS",
+      "notes": "Viewed original: ivory dark large-font normal call identity, active status, timer and tiled actions fit.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 118,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-normal-longname-en.png",
+      "filename": "call-ivory-dark-normal-longname-en.png",
+      "sha256": "c7011494ef0fe3581e6124456ac5dee3046b3923ffb99c41849a6b91b8c3d29e",
+      "verdict": "PASS",
+      "notes": "Viewed original: ivory dark English long-name call has intentional name ellipsis; active status and controls remain clear.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 119,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-normal-longname-he.png",
+      "filename": "call-ivory-dark-normal-longname-he.png",
+      "sha256": "2c4b0a32d632149f593f09ed5fbad695c81accffb748085e998aa0953967cdb5",
+      "verdict": "PASS",
+      "notes": "Viewed original: ivory dark RTL long-name call has intentional ellipsis and clear status, timer and actions.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 120,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-ivory-dark-normal-standard.png",
+      "filename": "call-ivory-dark-normal-standard.png",
+      "sha256": "94eac0090fd88be9f9a2bb64d83f3b9ad5dc223bf75adff4d52409871bf258e6",
+      "verdict": "PASS",
+      "notes": "Viewed original: ivory dark standard active call has readable identity, timer and tiled controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 121,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-ivory-light-audio-largefont.png",
+      "filename": "call-ivory-light-audio-largefont.png",
+      "sha256": "8e6143a321730e11a9e4a4d5ed3b1a7d783e7e92d99ac9851b568ec35c924986",
+      "verdict": "PASS",
+      "notes": "Viewed original: ivory light large-font audio choices and call actions are legible against light panels.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 122,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-ivory-light-audio-standard.png",
+      "filename": "call-ivory-light-audio-standard.png",
+      "sha256": "93b2ae424506dda3f570f6e9a87c5f8bc5e041901d1cb0b6075e9a31b9678df3",
+      "verdict": "PASS",
+      "notes": "Viewed original: ivory light standard audio sheet and selected Bluetooth device fit clearly.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 123,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-ivory-light-keypad-largefont.png",
+      "filename": "call-ivory-light-keypad-largefont.png",
+      "sha256": "7f2d21573418cd66649d031e480beae8eb893e4f485bf6ccc35a1ecc47a00316",
+      "verdict": "PASS",
+      "notes": "Viewed original: ivory light large-font keypad has readable digits, letters and lower controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 124,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-ivory-light-keypad-standard.png",
+      "filename": "call-ivory-light-keypad-standard.png",
+      "sha256": "c7b3b0aa2b85c75465a2d01404f17f557527eb20d274606024bb5b2c05fb71f3",
+      "verdict": "PASS",
+      "notes": "Viewed original: ivory light standard keypad and action row remain unobstructed.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 125,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-ivory-light-more-largefont.png",
+      "filename": "call-ivory-light-more-largefont.png",
+      "sha256": "62283fd5e05ece3746a661be64bd856d6273acd870332c7ab6b90bbd605fa1c2",
+      "verdict": "PASS",
+      "notes": "Viewed original: ivory light large-font more panel and RTL options fit with clear contrast.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 126,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-ivory-light-more-standard.png",
+      "filename": "call-ivory-light-more-standard.png",
+      "sha256": "247fb61455a917047f899a37eea33eac5ab6f1ed9f42cbb9f8de62ad83d07998",
+      "verdict": "PASS",
+      "notes": "Viewed original: ivory light standard more panel, caller header and lower actions are clear.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 127,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-ivory-light-normal-largefont.png",
+      "filename": "call-ivory-light-normal-largefont.png",
+      "sha256": "1179b39d737707e55a169a53f847b63d04ae1fac81ece75d14c7785f50d4b983",
+      "verdict": "PASS",
+      "notes": "Viewed original: ivory light large-font normal call has legible identity, active status, timer and tiled controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 128,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-ivory-light-normal-standard.png",
+      "filename": "call-ivory-light-normal-standard.png",
+      "sha256": "a555c60f65eeadfe27d97e71628d3c27582b598bf1ac402f6bf14ae2dad1c9a7",
+      "verdict": "PASS",
+      "notes": "Viewed original: ivory light standard active call and tiled controls fit cleanly.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 129,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-audio-largefont.png",
+      "filename": "call-pixel-dark-audio-largefont.png",
+      "sha256": "4ff0a356c1347c177d9171bc71bf647ee2d09db7ddb9fa2d9da584969ac1db73",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel dark large-font audio sheet, selected Bluetooth and lower call controls are readable.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 130,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-audio-longname-en.png",
+      "filename": "call-pixel-dark-audio-longname-en.png",
+      "sha256": "7501919dc219a6bb981d324fe5085a316fa8b37591494aaff14a561a83ae3104",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel dark English long-name audio state has intentional name ellipsis and clear controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 131,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-audio-longname-he.png",
+      "filename": "call-pixel-dark-audio-longname-he.png",
+      "sha256": "44a803b67e98bef320a59c036b9b70c8d22a08153dedf11e88488265af3eca4f",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel dark RTL long-name audio state has intentional ellipsis and readable choices.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 132,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-audio-standard.png",
+      "filename": "call-pixel-dark-audio-standard.png",
+      "sha256": "d55d60be7b30bedcef5961a3a67e23ccea59ace834fc54481559a50bc7910ff2",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel dark standard audio selection and active controls fit clearly.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 133,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-keypad-largefont.png",
+      "filename": "call-pixel-dark-keypad-largefont.png",
+      "sha256": "b259aaf4781986be64897b9abdd808fc33a204cd956dfb3462b485e3c8c4c0ac",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel dark large-font keypad fits digits, letter groups and four action labels.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 134,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-keypad-standard.png",
+      "filename": "call-pixel-dark-keypad-standard.png",
+      "sha256": "64409e6716938e35bdaf1c0c6d1019dcd527153220d4b835e3278b0fda37f509",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel dark standard keypad and hang-up remain legible and unobstructed.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 135,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-more-largefont.png",
+      "filename": "call-pixel-dark-more-largefont.png",
+      "sha256": "1ec5d7656a25ff241c55b8984ae65b300a5c2fc60638a69d2051f3e1f7cddf95",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel dark large-font more panel has clear RTL options and lower controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 136,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-more-standard.png",
+      "filename": "call-pixel-dark-more-standard.png",
+      "sha256": "4ca5eea0d360720577cccdbc940b6ddf698e060914a850a77b4c480ca15f6bf9",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel dark standard more panel and caller header fit with readable contrast.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 137,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-normal-largefont.png",
+      "filename": "call-pixel-dark-normal-largefont.png",
+      "sha256": "72681d83564e57aeaae95eefa3b4ffbc0dbeed00e697f773b92a45129f798f39",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel dark large-font normal call identity, timer, avatar and four actions are legible.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 138,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-normal-longname-en.png",
+      "filename": "call-pixel-dark-normal-longname-en.png",
+      "sha256": "0f9e91365d6307b88a0da59ac29f8ce3307ed874f44a1011e3f7552a48510e81",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel dark English long-name normal call has intentional ellipsis; number and controls fit.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 139,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-normal-longname-he.png",
+      "filename": "call-pixel-dark-normal-longname-he.png",
+      "sha256": "2da459f6f20218b3d0a7aa19f82199bf8cf532d32cd3076cf8c73892d9329cd1",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel dark RTL long-name normal call uses intentional ellipsis; timer and controls remain clear.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 140,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-dark-normal-standard.png",
+      "filename": "call-pixel-dark-normal-standard.png",
+      "sha256": "6548d00e482b2cb5b21a14f50152ea10ad0c8a7cd18145f712511ba0b28ffd12",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel dark standard active call has readable identity and unobstructed controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 141,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-light-audio-english-no-bluetooth.png",
+      "filename": "call-pixel-light-audio-english-no-bluetooth.png",
+      "sha256": "8330e7cc1b6604ba73df63256344fac2f050637bbf08dd4b2f964bbc22c955fc",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel light English audio output without Bluetooth has clear speaker/phone choices and selected phone.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 142,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-light-audio-largefont.png",
+      "filename": "call-pixel-light-audio-largefont.png",
+      "sha256": "5a9cadd32a7592aca6ca9366379a7587728fb327dbf212c7007181ae1e95c49c",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel light large-font Bluetooth audio choices and lower actions fit clearly.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 143,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-light-audio-standard.png",
+      "filename": "call-pixel-light-audio-standard.png",
+      "sha256": "ce16692c874e0485fcce5c5813b516fbd5e9e4ecc8ec5c533630f1e98187cf3d",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel light standard audio sheet, selection and hang-up have clear contrast.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 144,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-light-keypad-largefont.png",
+      "filename": "call-pixel-light-keypad-largefont.png",
+      "sha256": "08af212091e1500674b199acdfa9620a0a7155eb89cef25963c16cad8b792914",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel light large-font keypad fits digits, letter groups and lower labels without clipping.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 145,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-light-keypad-standard.png",
+      "filename": "call-pixel-light-keypad-standard.png",
+      "sha256": "3f7d352de8faebf0faf0d84366c5050ef7e3cbc57163eefda703e140666d8419",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel light standard keypad and lower controls fit clearly.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 146,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-light-more-largefont.png",
+      "filename": "call-pixel-light-more-largefont.png",
+      "sha256": "42f6f3a2f5f41acafebce5a643934975dbdd6796bbbe2a22fe16cf509db1d2bf",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel light large-font more panel and RTL options have readable spacing.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 147,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-light-more-standard.png",
+      "filename": "call-pixel-light-more-standard.png",
+      "sha256": "caf227647f3145e32238dbb16ab107e4d422d575133d945125aebb0585c1419e",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel light standard more panel and active call controls are legible.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 148,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-light-normal-largefont.png",
+      "filename": "call-pixel-light-normal-largefont.png",
+      "sha256": "803234cb195f35f2b6ad5e40b613d6044e96f72100057b7f159d82b66d123ecb",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel light large-font normal call identity, timer and four controls fit.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 149,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-light-normal-standard.png",
+      "filename": "call-pixel-light-normal-standard.png",
+      "sha256": "f76f7fc352dc69c6219ef0dc7dad2f9225f6d746be890d4616e5a4698e4e8114",
+      "verdict": "PASS",
+      "notes": "Viewed original: pixel light standard active-call layout has clear text and unobstructed hang-up.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 150,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/callback-list-dark.png",
+      "filename": "callback-list-dark.png",
+      "sha256": "746eb3e3338355b02f9b67a5bd901e06aa88b6a2511786eae359cfa510abe455",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark callback list has readable RTL summary, explanation, contact number and return-call button.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 151,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/callback-list-light.png",
+      "filename": "callback-list-light.png",
+      "sha256": "fc3a5ee44f042de6046f00a5cfa3e174dc7301997304d32d0fbd21bf0f81377f",
+      "verdict": "PASS",
+      "notes": "Viewed original: light callback list and return-call action have clear contrast and spacing.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 152,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/callback-settings-dark.png",
+      "filename": "callback-settings-dark.png",
+      "sha256": "9668c6fb0e3c58780594e2b4856b602316cac28048e25d1e39f29287061ae369",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark callback settings accordion and reminder explanation are readable; viewport continuation above fixed navigation is natural.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 153,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/callback-settings-light.png",
+      "filename": "callback-settings-light.png",
+      "sha256": "45b886d22fb946f3b4329705cb3021acd3810f510a000a87b41cc4529765da98",
+      "verdict": "PASS",
+      "notes": "Viewed original: light callback settings accordion and reminder explanation are readable; lower viewport continuation is natural.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 154,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/changelog-dark-bottom.png",
+      "filename": "changelog-dark-bottom.png",
+      "sha256": "03dccd3ee8244910fcbf5e02f4c9309820b46364b2b0a2e3ff530179df2990a9",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark changelog bottom has clear version cards and offline availability text.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 155,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/changelog-dark.png",
+      "filename": "changelog-dark.png",
+      "sha256": "c531d840d4bf2f9b25f3eec8f14011b87fc803594044592350cafdef451d7916",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark changelog current-version card and RTL bullets are readable; lower text continues naturally off viewport.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 156,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/changelog-light-bottom.png",
+      "filename": "changelog-light-bottom.png",
+      "sha256": "8425bba71a2a6cdd0a80797dd57d943cb12d4738988a1b7044f8b78f72469830",
+      "verdict": "PASS",
+      "notes": "Viewed original: light changelog bottom has readable version cards, expanded bullet and footer.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 157,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/changelog-light.png",
+      "filename": "changelog-light.png",
+      "sha256": "c110bde970aee91b3503d7dee5784f153a787d5c463d261a42fb5104df85402d",
+      "verdict": "PASS",
+      "notes": "Viewed original: light changelog current-version card and RTL bullets fit width; bottom is natural scroll cropping.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 158,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/external-end-confirmation.png",
+      "filename": "external-end-confirmation.png",
+      "sha256": "8416cad8e48867288484174e29077bde7dcaf8bf95dafd20975ed2da3dab3738",
+      "verdict": "PASS",
+      "notes": "Viewed original: external active-call end confirmation has clear RTL title, caller and cancel/end actions over dimmed island.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 159,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/external-ended-launcher.png",
+      "filename": "external-ended-launcher.png",
+      "sha256": "948b7c4cac728f850f820f544b53648cd941d8b1f4653c0cce9ce26998a5dbbb",
+      "verdict": "PASS",
+      "notes": "Viewed original: external ended state shows clean launcher without residual call island or dialog.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 160,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/external-inapp-return.png",
+      "filename": "external-inapp-return.png",
+      "sha256": "86f7f22ab0b5ff3ddb468294be4403fb1e66403a8d0eb4e060e944ba829358fa",
+      "verdict": "PASS",
+      "notes": "Viewed original: in-app return has legible compact active-call island, timer and contact search; long names use intentional ellipsis.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 161,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/external-launcher-active-compact.png",
+      "filename": "external-launcher-active-compact.png",
+      "sha256": "9180fdf3e5e0bf5165ecf29ebeb9623e57b6eab444f691fc4adf32dafd1747f3",
+      "verdict": "PASS",
+      "notes": "Viewed original: compact external launcher call island has readable RTL identity, active status and timer; background remains visible.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 162,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/external-launcher-active-expanded.png",
+      "filename": "external-launcher-active-expanded.png",
+      "sha256": "3003f275e1d36376ed2c7b588adae9d4b642ec605f57921d61dc60e155767d85",
+      "verdict": "PASS",
+      "notes": "Viewed original: expanded launcher island shows readable caller, timer, end/hold/mute, return and hide actions.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 163,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/external-launcher-native-incoming.png",
+      "filename": "external-launcher-native-incoming.png",
+      "sha256": "75b9679eb5c0aa7469d7fc2575dbf753103ed924ceb5cfaa1f9cfc8a068c16f6",
+      "verdict": "PASS",
+      "notes": "Viewed original: incoming call notification over launcher has readable caller/status and red/green actions; platform header ellipsis is intentional.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 164,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/external-other-app-active-expanded.png",
+      "filename": "external-other-app-active-expanded.png",
+      "sha256": "60568af6b181c7e699c81e80851000ac86e6f835e4d71c4d589cf18dd4e57eba",
+      "verdict": "PASS",
+      "notes": "Viewed original: expanded call island over clock app has legible caller, timer and all action labels.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 165,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/external-permission-denied-launcher.png",
+      "filename": "external-permission-denied-launcher.png",
+      "sha256": "75b9679eb5c0aa7469d7fc2575dbf753103ed924ceb5cfaa1f9cfc8a068c16f6",
+      "verdict": "PASS",
+      "notes": "Viewed original: permission-denied launcher fallback notification has readable incoming status and answer/end/return actions.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 166,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/incoming-swipe-dragging.png",
+      "filename": "incoming-swipe-dragging.png",
+      "sha256": "b632a9fc53c9e4b415079cc9f3b61b0330f061cff12d02f1fc2b16f6148b4c10",
+      "verdict": "PASS",
+      "notes": "Viewed original: incoming swipe dragging frame has legible caller/number, swipe instruction and rejection action; name ellipsis is intentional.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 167,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/incoming-swipe-resting.png",
+      "filename": "incoming-swipe-resting.png",
+      "sha256": "5de1c35c68f788bf2fcc43422a14fe933ee9011c960d88a94c086b30e810565a",
+      "verdict": "PASS",
+      "notes": "Viewed original: incoming swipe resting frame has clear RTL instruction, caller identity and reject control.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 168,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-app-contacts-compact.png",
+      "filename": "island-app-contacts-compact.png",
+      "sha256": "6e1f49f034a9011eb5d9e2b00f12e195797bcd95a3b901a4c49a4d652f5ff210",
+      "verdict": "PASS",
+      "notes": "Viewed original: compact island above contacts fits without overlap; favorites and contact rows use intentional name ellipses and remain readable.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 169,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-app-contacts-expanded.png",
+      "filename": "island-app-contacts-expanded.png",
+      "sha256": "e43203a67fb9849611d226c133370368fd0b61106b0667f11acc28ef200b9dee",
+      "verdict": "PASS",
+      "notes": "Viewed original: expanded in-app contacts island has readable caller/timer and four controls; its bounded scroll viewport shows a scrollbar and faded lower continuation, rather than overlapping contacts.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 170,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-app-recents-compact.png",
+      "filename": "island-app-recents-compact.png",
+      "sha256": "b5e90b729827f81387990d450e1268f4fb4f05ecdf63ebf62196b611b0a950e0",
+      "verdict": "PASS",
+      "notes": "Viewed original: compact in-app recents island, summary and recent-call card remain legible; lower list continuation is natural.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 171,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-app-recents-expanded.png",
+      "filename": "island-app-recents-expanded.png",
+      "sha256": "b3b89ebf1f7fb068c13e912ce595b4187a7b195367659c9f424747ba66ca57d4",
+      "verdict": "PASS",
+      "notes": "Viewed original: expanded in-app recents island fits four readable controls; bounded viewport scrollbar/fade indicates lower island content continues by scrolling.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 172,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-apple-dark-en-compact.png",
+      "filename": "island-apple-dark-en-compact.png",
+      "sha256": "f75aaabcdf96ae3f315eb59052b9fbfed9208ca25a0e4241336b42b376a80663",
+      "verdict": "PASS",
+      "notes": "Viewed original: apple dark English compact island has clear active status/timer and intentional name ellipsis; demo contact list readable.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 173,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-apple-dark-en-expanded.png",
+      "filename": "island-apple-dark-en-expanded.png",
+      "sha256": "e34e55c25c394b1ea41324549815e74b774976d7398cdd1f17daa29dc88969eb",
+      "verdict": "PASS",
+      "notes": "Viewed original: apple dark English expanded island has readable identity and all six actions above demo contacts.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 174,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-apple-dark-he-compact.png",
+      "filename": "island-apple-dark-he-compact.png",
+      "sha256": "ec0f86ac9ec367ad40565e652774b08b5f38822f4050f3e23ff2bc841099ba5d",
+      "verdict": "PASS",
+      "notes": "Viewed original: apple dark Hebrew compact island has legible RTL status/timer; contact list and search fit.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 175,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-apple-dark-he-expanded.png",
+      "filename": "island-apple-dark-he-expanded.png",
+      "sha256": "a4cd1dae1ef1c1ea771483b6f8646e8f27086608dd1bf7d4df4b3edb71ff50de",
+      "verdict": "PASS",
+      "notes": "Viewed original: apple dark Hebrew expanded island has readable controls, open-call and hide actions.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 176,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-apple-light-en-compact.png",
+      "filename": "island-apple-light-en-compact.png",
+      "sha256": "4dc435b1e23b24185425b04decf3d0b0d4a8eb0c4d92182809cfe7ae1e002638",
+      "verdict": "PASS",
+      "notes": "Viewed original: apple light English compact dark island contrasts clearly with light contacts; lower list row is natural viewport crop.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 177,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-apple-light-en-expanded.png",
+      "filename": "island-apple-light-en-expanded.png",
+      "sha256": "c520d420d9315863caa6c53c0adf5b0782486d8a0dea2a1cf98df5a3406d3689",
+      "verdict": "PASS",
+      "notes": "Viewed original: apple light English expanded island has readable caller/timer and all actions; demo contacts remain below.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 178,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-apple-light-he-compact.png",
+      "filename": "island-apple-light-he-compact.png",
+      "sha256": "0fd0ec5891d316a54e4b57f77ba17b84e644dcd49e554f81fa050ae899ce908f",
+      "verdict": "PASS",
+      "notes": "Viewed original: apple light Hebrew compact island and RTL contacts/search fit clearly.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 179,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-apple-light-he-expanded.png",
+      "filename": "island-apple-light-he-expanded.png",
+      "sha256": "0ee0575ed39c4bef7ed5368cca0f7a26c0932aa97f29772ac92f37d26c252742",
+      "verdict": "PASS",
+      "notes": "Viewed original: apple light Hebrew expanded island has readable controls, return-call and hide actions.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 180,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-emerald-dark-en-compact.png",
+      "filename": "island-emerald-dark-en-compact.png",
+      "sha256": "faac34abc9256942b40251cb1a19d7c107528bfb68f4e5527a808378814e0fd5",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald dark English compact island has readable status/timer and intentional name ellipsis.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 181,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-emerald-dark-en-expanded.png",
+      "filename": "island-emerald-dark-en-expanded.png",
+      "sha256": "82eabd98b3988b66fc68dd3e4de9d7aa7415c619db54e59537e2fa4daedd89e8",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald dark English expanded island has clear caller, timer, six actions and spacing.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 182,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-emerald-dark-he-compact.png",
+      "filename": "island-emerald-dark-he-compact.png",
+      "sha256": "4f5661b64b89a0f3ad7d504a80eb4274b1b8ada2b0ef28692695a69f31a0aa93",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald dark Hebrew compact island has legible RTL status/timer above contact list.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 183,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-emerald-dark-he-expanded.png",
+      "filename": "island-emerald-dark-he-expanded.png",
+      "sha256": "87105176f48c5b3dc7fb2281cb020b6f0495103fdda3f611f752a88dbdbaeabd",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald dark Hebrew expanded island has clear RTL controls and readable yellow timer.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 184,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-emerald-light-en-compact.png",
+      "filename": "island-emerald-light-en-compact.png",
+      "sha256": "b600a359771766af9de4d6a10795186469a6560d6eff8f7977dcb1fa07bb5c6f",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald light English compact island has clear contrast and readable contact-list context.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 185,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-emerald-light-en-expanded.png",
+      "filename": "island-emerald-light-en-expanded.png",
+      "sha256": "60e0fc8b7ecf41aca723dcba569dd0e213bd8d61096d92b94281cfa371fe5960",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald light English expanded island shows legible caller, timer and all actions.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 186,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-emerald-light-he-compact.png",
+      "filename": "island-emerald-light-he-compact.png",
+      "sha256": "dc71294c81f82786d7c8d013f582f5918aa4baea19de0985930838d55afb5def",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald light Hebrew compact island has readable RTL identity/status and yellow timer.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 187,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-emerald-light-he-expanded.png",
+      "filename": "island-emerald-light-he-expanded.png",
+      "sha256": "3ce98b8c070bc584cfd233c371cbe4cc6d0421228af566aef98c0ff9f0c60565",
+      "verdict": "PASS",
+      "notes": "Viewed original: emerald light Hebrew expanded island has clear action labels and spacing above contacts.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 188,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-glass-dark-en-compact.png",
+      "filename": "island-glass-dark-en-compact.png",
+      "sha256": "33597bc9780439f799c4f46ef5e6cc805ed000eb316bb09fbd79ca058c65bf59",
+      "verdict": "PASS",
+      "notes": "Viewed original: glass dark English compact island has readable status/timer and intentional name ellipsis.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 189,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-glass-dark-en-expanded.png",
+      "filename": "island-glass-dark-en-expanded.png",
+      "sha256": "448e67d2770726ba4b2deba533d5a4c0a0f291f22e9efad2c8959105a81fbd9e",
+      "verdict": "PASS",
+      "notes": "Viewed original: glass dark English expanded island has clear caller identity and all controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 190,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-glass-dark-he-compact.png",
+      "filename": "island-glass-dark-he-compact.png",
+      "sha256": "4c499c724d3ab80be149ba199a6c137a906ad53be091b940d1d86727c40af917",
+      "verdict": "PASS",
+      "notes": "Viewed original: glass dark Hebrew compact island and RTL contact context remain legible.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 191,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-glass-dark-he-expanded.png",
+      "filename": "island-glass-dark-he-expanded.png",
+      "sha256": "bfb22c8f9c13a7111a36400d62e295c2e3aea787590844a2e41da8466c0a7037",
+      "verdict": "PASS",
+      "notes": "Viewed original: glass dark Hebrew expanded island has clear timer, RTL controls and lower actions.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 192,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-glass-light-en-compact.png",
+      "filename": "island-glass-light-en-compact.png",
+      "sha256": "719c859ced9fd1e4e010db5285d4edb17a882414fce38c92763197de9ff4e79f",
+      "verdict": "PASS",
+      "notes": "Viewed original: glass light English compact island has readable contrast above light contacts list.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 193,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-glass-light-en-expanded.png",
+      "filename": "island-glass-light-en-expanded.png",
+      "sha256": "744cc296a782bb1fea6bcca18a59e462fda6034ffb0772bd1d3eae919d4b3633",
+      "verdict": "PASS",
+      "notes": "Viewed original: glass light English expanded island has readable caller, timer and all six actions.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 194,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-glass-light-he-compact.png",
+      "filename": "island-glass-light-he-compact.png",
+      "sha256": "86b2ecb9d2cf2ca0a20d6f33d1e128df3d923bbf44a813434fa3af94955254f7",
+      "verdict": "PASS",
+      "notes": "Viewed original: glass light Hebrew compact island has clear RTL status and timer above contacts.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 195,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-glass-light-he-expanded.png",
+      "filename": "island-glass-light-he-expanded.png",
+      "sha256": "032a7e24bc666ee2f17ff21c1d69cb2af82a1a2ccf51762090fb309f866b00d6",
+      "verdict": "PASS",
+      "notes": "Viewed original: glass light Hebrew expanded island has readable controls and lower action labels.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 196,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-settings-dark-bottom.png",
+      "filename": "island-settings-dark-bottom.png",
+      "sha256": "269a82f8d3dd56d4e153c9b984b247b2443c94204b22fc5da3921d4a8b637551",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark island settings bottom has four clearly labeled toggles and readable interaction guidance.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 197,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-settings-dark.png",
+      "filename": "island-settings-dark.png",
+      "sha256": "8d8b5c9cf7b460a4c54c1745218d657b7b2b3ca5d53878b801cabb2e66aa4175",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark island settings top has readable RTL description and activation options; card continues naturally below viewport.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 198,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-settings-light-bottom.png",
+      "filename": "island-settings-light-bottom.png",
+      "sha256": "5bfaf0f0cb5f82fe6c55b4359fd2a7e73adf27f574cfc402fff347dfe8b93175",
+      "verdict": "PASS",
+      "notes": "Viewed original: light island settings bottom has clear toggle labels and readable interaction guidance.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 199,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-settings-light.png",
+      "filename": "island-settings-light.png",
+      "sha256": "1f01be6c18e1136a5959df4881148c171d7486fda37ae033e890ce358a0d74e4",
+      "verdict": "PASS",
+      "notes": "Viewed original: light island settings top has legible explanation, activation toggles and Android fallback text.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 200,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-state-held.png",
+      "filename": "island-state-held.png",
+      "sha256": "4cff5ada4bebf5f10acea343ed4e992b830f7b3ef548ba2d5e7e2415c6b2e7ba",
+      "verdict": "PASS",
+      "notes": "Viewed original: held island state clearly shows held status and highlighted resume control with readable remaining actions.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 201,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-state-incoming.png",
+      "filename": "island-state-incoming.png",
+      "sha256": "ea74599c4fc491560faa8fe92dedb1054a2f883ece57bfff4f3c9b3db1a4bd2a",
+      "verdict": "PASS",
+      "notes": "Viewed original: incoming island state has clear RTL caller/status and green answer/red reject controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 202,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-state-noaudio.png",
+      "filename": "island-state-noaudio.png",
+      "sha256": "6b9a1dc2fc479aa904b8ee3ae6dfa08e8ae3ce0ba6fc251e2b6d09e164756dc4",
+      "verdict": "PASS",
+      "notes": "Viewed original: no-audio island state has readable active status and correctly spaced visible end/hold actions.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 203,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/island-state-outgoing.png",
+      "filename": "island-state-outgoing.png",
+      "sha256": "fa17290c7cae70032546d064b3e053e7204b31c2e3793811575fbdf4861f9967",
+      "verdict": "PASS",
+      "notes": "Viewed original: outgoing island state has readable RTL status and all action labels.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 204,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/missed-multiple-he.png",
+      "filename": "missed-multiple-he.png",
+      "sha256": "c9b25f0ca3d8cd9a6e7acfcb46959149b859e540d6936f67c5cb3e2a89ad4f2e",
+      "verdict": "APP_CONTENT_PASS_WITH_PLATFORM_CHROME_CAVEAT",
+      "notes": "Viewed original: multiple missed-call notification has readable count, RTL caller rows and clear action with intentional row ellipses. Android shade white three-button navigation on pale background has weak contrast; app content passes with platform chrome caveat.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 205,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/missed-single-he.png",
+      "filename": "missed-single-he.png",
+      "sha256": "6b0601a64d3f93037ab9cdc82c8251be7380673253b5c5ad57543d68b1362954",
+      "verdict": "APP_CONTENT_PASS_WITH_PLATFORM_CHROME_CAVEAT",
+      "notes": "Viewed original: single missed-call notification has readable RTL status, caller and clear action with intentional row ellipsis. Android shade white three-button navigation on pale background has weak contrast; app content passes with platform chrome caveat.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 206,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-archive-dark.png",
+      "filename": "personalization-archive-dark.png",
+      "sha256": "301a81fad9c5b2a284f53dd8a59786304ce044a1bbc9a4ce3d4befd5bb044ad8",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark personalized archive has readable header, search, identity, number and call metadata.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 207,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-archive-light.png",
+      "filename": "personalization-archive-light.png",
+      "sha256": "e9a2aaf80e34420eddaea76da1dc10e5b89e9d7626fe8c373c168cb0995160a4",
+      "verdict": "PASS",
+      "notes": "Viewed original: light personalized archive has clear contrast and legible call metadata.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 208,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-backup-restore-confirmation.png",
+      "filename": "personalization-backup-restore-confirmation.png",
+      "sha256": "6fe487aea9a3c0c37210732f6889116603f36ede496be4b06185e63e1f505bc4",
+      "verdict": "PASS",
+      "notes": "Viewed original: English restore-settings confirmation has readable title, full explanatory body and cancel/restore actions; scrollbar present without obscuring actions.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 209,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-backup-saved-dark.png",
+      "filename": "personalization-backup-saved-dark.png",
+      "sha256": "c94abd523c74cfba77c1ef0e7ee4dd2bfa01c5d8029d1480e1b473cc6bbd6fb7",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark backup-saved screen has readable confirmation, Close action and privacy explanation; body continues naturally below scroll viewport.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 210,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-backup-saved-light.png",
+      "filename": "personalization-backup-saved-light.png",
+      "sha256": "452bbc1dcaf268b991e3e01b97e849a54aaa66f76fc9a50e2cc0f51fc55fd41f",
+      "verdict": "PASS",
+      "notes": "Viewed original: light backup-saved screen has readable confirmation, Close action and scrollable explanation.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 211,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-chooser-dark-avatar_shapes-bottom.png",
+      "filename": "personalization-chooser-dark-avatar_shapes-bottom.png",
+      "sha256": "590a1a17656697d437a97818097c7f9fbca73b0c40232a703bba68563e6ad283",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark avatar-shape chooser bottom shows all four labeled shapes, selection indicators and cancel clearly.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 212,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-chooser-dark-avatar_shapes.png",
+      "filename": "personalization-chooser-dark-avatar_shapes.png",
+      "sha256": "590a1a17656697d437a97818097c7f9fbca73b0c40232a703bba68563e6ad283",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark avatar-shape chooser shows readable RTL title/options and unobstructed cancel.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 213,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-chooser-dark-icons-bottom.png",
+      "filename": "personalization-chooser-dark-icons-bottom.png",
+      "sha256": "1b091da30930caa7ba6199eff5a554d9c4855e26a14d76ea46aeeb4b1d36658b",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark icon chooser bottom has legible options and cancel; upper icon is naturally partially outside scrolled options viewport.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 214,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-chooser-dark-icons.png",
+      "filename": "personalization-chooser-dark-icons.png",
+      "sha256": "f8200ef999cacbf541e9b5da4f7a479c3aa2e6a609c1a73a49386c338f1f234f",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark icon chooser top has readable title and options; lower option continues naturally below scroll viewport above fixed cancel.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 215,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-chooser-light-avatar_shapes-bottom.png",
+      "filename": "personalization-chooser-light-avatar_shapes-bottom.png",
+      "sha256": "36d82465ec345e1e6bcceda7f226b47eafb813d9f16574b0da28c40cbb8c5ec8",
+      "verdict": "PASS",
+      "notes": "Viewed original: light avatar-shape chooser bottom has clear shape previews, RTL labels and selection indicators.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 216,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-chooser-light-avatar_shapes.png",
+      "filename": "personalization-chooser-light-avatar_shapes.png",
+      "sha256": "36d82465ec345e1e6bcceda7f226b47eafb813d9f16574b0da28c40cbb8c5ec8",
+      "verdict": "PASS",
+      "notes": "Viewed original: light avatar-shape chooser shows all four legible options and clear cancel.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 217,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-chooser-light-icons-bottom.png",
+      "filename": "personalization-chooser-light-icons-bottom.png",
+      "sha256": "678a1bd847ad86ce0112c5608ad10ca7bf9a66604c590eb9546822cd9ab25689",
+      "verdict": "PASS",
+      "notes": "Viewed original: light icon chooser bottom has readable RTL labels, previews and cancel; first preview is naturally cropped by scrolled viewport.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 218,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-chooser-light-icons.png",
+      "filename": "personalization-chooser-light-icons.png",
+      "sha256": "48cf3f593b303fa567493ad70aedf1eb80ea3cc7de1154e99304df7af6cc5c10",
+      "verdict": "PASS",
+      "notes": "Viewed original: light icon chooser top shows readable title/options and scrollbar; final option continues naturally beneath viewport above cancel.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 219,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-dark-en-largefont-collapsed.png",
+      "filename": "personalization-contacts-dark-en-largefont-collapsed.png",
+      "sha256": "0046209c7b89b26dc12d57d24bab20624aa6c85aa4c30b84fced00fd85855b99",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark English large-font collapsed contacts have readable favorites summary, search and row controls; long first name uses ellipsis.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 220,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-dark-en-largefont-expanded.png",
+      "filename": "personalization-contacts-dark-en-largefont-expanded.png",
+      "sha256": "95ff6cb3725b55e3ddb83513d253e4de98a3154fefc9ccee0e1e9ad7a5db75f2",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark English large-font expanded favorites and contact rows fit; lower row continues beneath fixed navigation.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 221,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-dark-en-standard-collapsed.png",
+      "filename": "personalization-contacts-dark-en-standard-collapsed.png",
+      "sha256": "f4bd6a8c6c6c7018a9b34d9e754d73e3603bd85feb100e3ce87c89bec93c29ff",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark English standard collapsed contacts have legible name/number rows, favorites and navigation.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 222,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-dark-en-standard-expanded.png",
+      "filename": "personalization-contacts-dark-en-standard-expanded.png",
+      "sha256": "8f772d7143257a60c933a957757f7734b07571fc506fb51949fc8002c5f55d12",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark English standard expanded favorites and contacts have readable labels and spacing.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 223,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-dark-he-largefont-collapsed.png",
+      "filename": "personalization-contacts-dark-he-largefont-collapsed.png",
+      "sha256": "2cc8f7a4c805f65d7c5c83e33f5c2638bcf29e3776b9f08b29829735d2f1d279",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark Hebrew large-font collapsed contacts have clear RTL search, names, numbers and actions.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 224,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-dark-he-largefont-expanded.png",
+      "filename": "personalization-contacts-dark-he-largefont-expanded.png",
+      "sha256": "83d73b056e3ecf98fb860761f08c021305511846ecda3453e9b123fa18ac2d01",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark Hebrew large-font expanded favorites have intentional name ellipsis; contact rows and actions remain legible.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 225,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-dark-he-standard-collapsed.png",
+      "filename": "personalization-contacts-dark-he-standard-collapsed.png",
+      "sha256": "9ca5035fa388eba189c22397078805cd13cba6193e5674dfe9551641bdb62ddb",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark Hebrew standard collapsed contacts show clear RTL favorites summary, search and readable row controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 226,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-dark-he-standard-expanded.png",
+      "filename": "personalization-contacts-dark-he-standard-expanded.png",
+      "sha256": "90713d32d930bb6dbdaa4a24599c5444a6e96684bc42d66f72b7d27629178b4e",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark Hebrew standard expanded favorites and contacts have legible labels and spacing.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 227,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-light-en-largefont-collapsed.png",
+      "filename": "personalization-contacts-light-en-largefont-collapsed.png",
+      "sha256": "89f11ae3a4bdfcc455fe57e59a0029cee8001c3770714089426c0e6e22ece4d0",
+      "verdict": "PASS",
+      "notes": "Viewed original: light English large-font collapsed contacts fit search, summary and row controls; long name uses intentional ellipsis.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 228,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-light-en-largefont-expanded.png",
+      "filename": "personalization-contacts-light-en-largefont-expanded.png",
+      "sha256": "e9115b50727a819e508d8d600913aaad89ecde761332d467b4b1cdc628b4faff",
+      "verdict": "PASS",
+      "notes": "Viewed original: light English large-font expanded favorites and contacts remain readable; lower row naturally continues under fixed navigation.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 229,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-light-en-standard-collapsed.png",
+      "filename": "personalization-contacts-light-en-standard-collapsed.png",
+      "sha256": "09713adcaab289813b2a8863b9760b085a014fc66b432f92c6801b85d4f76ba0",
+      "verdict": "PASS",
+      "notes": "Viewed original: light English standard collapsed contacts and navigation have clear contrast.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 230,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-light-en-standard-expanded.png",
+      "filename": "personalization-contacts-light-en-standard-expanded.png",
+      "sha256": "bcd9dc5125677c939d4f07e25cb51e09148c358af594232931ab61295c428d9b",
+      "verdict": "PASS",
+      "notes": "Viewed original: light English standard expanded favorites and readable contact rows fit without overlap.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 231,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-light-he-largefont-collapsed.png",
+      "filename": "personalization-contacts-light-he-largefont-collapsed.png",
+      "sha256": "407061d4c1ef29d5502e6d0e87443dd31f2b5308bbd2941a53e815317cf31694",
+      "verdict": "PASS",
+      "notes": "Viewed original: light Hebrew large-font collapsed contacts show readable RTL search and contact controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 232,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-light-he-largefont-expanded.png",
+      "filename": "personalization-contacts-light-he-largefont-expanded.png",
+      "sha256": "6e7fb484533be7fa11db856f03d5c76e880212f06d51dd317300d7890796639d",
+      "verdict": "PASS",
+      "notes": "Viewed original: light Hebrew large-font expanded favorites use intentional name ellipsis; contact rows remain legible.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 233,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-light-he-standard-collapsed.png",
+      "filename": "personalization-contacts-light-he-standard-collapsed.png",
+      "sha256": "3c32db2360479fd03a8125ad8338b475ff60a5a58ea4bbcc35be576b568969ca",
+      "verdict": "PASS",
+      "notes": "Viewed original: light Hebrew standard collapsed contacts have readable RTL summary, search, numbers and actions.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 234,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-light-he-standard-expanded.png",
+      "filename": "personalization-contacts-light-he-standard-expanded.png",
+      "sha256": "85332628e621205fb084023e73832ac6f245209158bef9b80bfd5806ab9bf3b9",
+      "verdict": "PASS",
+      "notes": "Viewed original: light Hebrew standard expanded favorites and contact controls fit clearly.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 235,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-shape-circle.png",
+      "filename": "personalization-contacts-shape-circle.png",
+      "sha256": "87c42cea759378f3a0490a1668e94ccfeaf4acad38f91e7c5c34391fb8bb11f2",
+      "verdict": "PASS",
+      "notes": "Viewed original: circular personalized avatars render clearly in favorites and contact row; surrounding text/actions are legible.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 236,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-shape-hexagon.png",
+      "filename": "personalization-contacts-shape-hexagon.png",
+      "sha256": "c20f67408a4c6fad7166cf0390739ae8bead83382178b7ba86b894172f42f7ce",
+      "verdict": "PASS",
+      "notes": "Viewed original: hexagonal personalized avatars render clearly without overlapping RTL text or controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 237,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-shape-rounded_square.png",
+      "filename": "personalization-contacts-shape-rounded_square.png",
+      "sha256": "f2df0dd1ac6246ea5458fb45b97ac07584bd81dc15814d45bedd0a2955d27651",
+      "verdict": "PASS",
+      "notes": "Viewed original: rounded-square personalized avatars fit favorites/contact slots with readable labels.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 238,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-shape-square.png",
+      "filename": "personalization-contacts-shape-square.png",
+      "sha256": "80f3a847f7af24c5ec0464b2d3b9967afee8d99775b7cc4b75181db31bc0c7d8",
+      "verdict": "PASS",
+      "notes": "Viewed original: square personalized avatars fit their slots and preserve readable text/action spacing.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 239,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-dark-en-largefont-compact.png",
+      "filename": "personalization-recents-dark-en-largefont-compact.png",
+      "sha256": "d67bab219d264371d4b9c9fc43cbf7aafc1d363adb0ffa30ff8d2bdfbb9ad14d",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark English large-font compact recents has readable summary and call cards; date/time ellipses are intentional.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 240,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-dark-en-largefont-expanded.png",
+      "filename": "personalization-recents-dark-en-largefont-expanded.png",
+      "sha256": "c5ccbe272f1622205b886585361a05ccb774727c0688f03b112a6be4b4a78a55",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark English large-font expanded summary shows all counts and average clearly; call-card metadata fits with intentional ellipsis.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 241,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-dark-en-standard-compact.png",
+      "filename": "personalization-recents-dark-en-standard-compact.png",
+      "sha256": "b2f3f882d9382a715731e3adaedebcd0ee2601a9609373fe548aa9f6cb9a1366",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark English standard compact recents has readable summary, call direction/time metadata and controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 242,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-dark-en-standard-expanded.png",
+      "filename": "personalization-recents-dark-en-standard-expanded.png",
+      "sha256": "5c62a0aa25e373948638b4031dde200f65ba11bf48718f0b30615ad0709bf124",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark English standard expanded summary has clear direction counts and average; call cards remain legible.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 243,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-dark-he-largefont-compact.png",
+      "filename": "personalization-recents-dark-he-largefont-compact.png",
+      "sha256": "c12d1b4360d8bc13d59f03202b0686917d77e57503e2cb1b24d9f0542e61ec98",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark Hebrew large-font compact recents has readable RTL call cards and intentional summary/metadata ellipses.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 244,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-dark-he-largefont-expanded.png",
+      "filename": "personalization-recents-dark-he-largefont-expanded.png",
+      "sha256": "bd333960a015b620b56c170aed97cff73ff1e11839f1a7a96b825058c6b3590c",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark Hebrew large-font expanded summary wraps clearly and shows all direction counts and average.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 245,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-dark-he-standard-compact.png",
+      "filename": "personalization-recents-dark-he-standard-compact.png",
+      "sha256": "8cd8dc2332cf752f9af5d314480d4fd52d3587db806052dcc137c0295575e358",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark Hebrew standard compact recents has clear RTL summary, call numbers and metadata.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 246,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-dark-he-standard-expanded.png",
+      "filename": "personalization-recents-dark-he-standard-expanded.png",
+      "sha256": "ac4e3ce50531cb765de61fe0e915c347b3fde3b8177bfa1ca8164f63e7a550d0",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark Hebrew standard expanded recents summary and call cards are readable.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 247,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-light-en-largefont-compact.png",
+      "filename": "personalization-recents-light-en-largefont-compact.png",
+      "sha256": "5c8417ade7098f78f38091e690c7fe199cbfb6c598cb351fb33d1f95af22dae5",
+      "verdict": "PASS",
+      "notes": "Viewed original: light English large-font compact recents has clear card contrast; date/time ellipses are intentional.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 248,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-light-en-largefont-expanded.png",
+      "filename": "personalization-recents-light-en-largefont-expanded.png",
+      "sha256": "00ecf068d006667f0f58ca338934d649ec7a7ba34da14660f751c5a69ed33470",
+      "verdict": "PASS",
+      "notes": "Viewed original: light English large-font expanded summary has readable direction counts and average with unobstructed call controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 249,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-light-en-standard-compact.png",
+      "filename": "personalization-recents-light-en-standard-compact.png",
+      "sha256": "7b47d8960a7b1aa65bcad0372af1f95ca18a3527a821a23d33d912936dcd26e0",
+      "verdict": "PASS",
+      "notes": "Viewed original: light English standard compact recents has clear call numbers, direction/time metadata and controls.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 250,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-light-en-standard-expanded.png",
+      "filename": "personalization-recents-light-en-standard-expanded.png",
+      "sha256": "6305f85e47c51fabc18e48cd58d743202e94f1ca373d8dd291f5802d1477560f",
+      "verdict": "PASS",
+      "notes": "Viewed original: light English standard expanded recents has readable counts, average and call cards.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 251,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-light-he-largefont-compact.png",
+      "filename": "personalization-recents-light-he-largefont-compact.png",
+      "sha256": "bf548e09cab62e7caca723cf5312f0af8b96dac34b78a50bdf2c83a19c64c992",
+      "verdict": "PASS",
+      "notes": "Viewed original: light Hebrew large-font compact recents has readable RTL call cards and intentional summary/metadata ellipses.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 252,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-light-he-largefont-expanded.png",
+      "filename": "personalization-recents-light-he-largefont-expanded.png",
+      "sha256": "0f0219027d29e378e8eb4d1b1679da9f83b69c1ad8fab306be37b9a6f3746010",
+      "verdict": "PASS",
+      "notes": "Viewed original: light Hebrew large-font expanded summary wraps clearly and shows direction counts and average.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 253,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-light-he-standard-compact.png",
+      "filename": "personalization-recents-light-he-standard-compact.png",
+      "sha256": "bbdd3699a8f2fde95a05f970f46ec4c8ec2a40c3bfea85f21b4723be28a2b195",
+      "verdict": "PASS",
+      "notes": "Viewed original: light Hebrew standard compact recents has legible summary and RTL call metadata.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 254,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-light-he-standard-expanded.png",
+      "filename": "personalization-recents-light-he-standard-expanded.png",
+      "sha256": "b956062633ae6db1e2b546591bb36023721cb5ffeb44c5184b41ab15f719a0f4",
+      "verdict": "PASS",
+      "notes": "Viewed original: light Hebrew standard expanded summary and call cards fit clearly above fixed navigation.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 255,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-widgets-shape-circle.png",
+      "filename": "personalization-widgets-shape-circle.png",
+      "sha256": "ec78e362997d15f4e9f4b8ba02239bd8f074eaf8ff751299e4976907509cf2b1",
+      "verdict": "PASS",
+      "notes": "Viewed original: circle-avatar widget preview has readable RTL heading, five contact initials/names and intentional long-name ellipsis.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 256,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-widgets-shape-hexagon.png",
+      "filename": "personalization-widgets-shape-hexagon.png",
+      "sha256": "0dab191c7424f36491e90dcf4093081c922f1f1324600cee4604719fa6c36c9e",
+      "verdict": "PASS",
+      "notes": "Viewed original: hexagon-avatar widget preview has clear five shaped avatars, readable names and spacing.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 257,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-widgets-shape-rounded_square.png",
+      "filename": "personalization-widgets-shape-rounded_square.png",
+      "sha256": "25d8ea097e65156e1e17062c66466acdf6fed539a17f5457423aad44f30f370b",
+      "verdict": "PASS",
+      "notes": "Viewed original: rounded-square widget avatar preview has readable RTL shape heading, five names and clear spacing.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 258,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-widgets-shape-square.png",
+      "filename": "personalization-widgets-shape-square.png",
+      "sha256": "8bcccc20331b31f25b32084f4258a721ce1f6150344f16f53e7a4366ed041654",
+      "verdict": "PASS",
+      "notes": "Viewed original: square widget avatar preview fits all five avatars and readable labels.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 259,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/recents-new-contact-editor.png",
+      "filename": "recents-new-contact-editor.png",
+      "sha256": "c41474b5a27140589b9e551b09cbceaecbbdb811fe656191b7165c4a1f71557a",
+      "verdict": "PASS",
+      "notes": "Viewed original: RTL new-contact editor has legible personal fields, prefilled number and save-contact action.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 260,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/recents-unknown-number-actions.png",
+      "filename": "recents-unknown-number-actions.png",
+      "sha256": "bc19e8444137789fae415568e16cd958120d37c601200490e5c23b5d7de736d0",
+      "verdict": "PASS",
+      "notes": "Viewed original: unknown-number expanded recent-call card has readable metadata and four clear detail/add/message/call actions.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 261,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/settings-dark-bottom.png",
+      "filename": "settings-dark-bottom.png",
+      "sha256": "eb2d62832e1a160440d250a809fb0287fe250c3f42330239ff023234438391ac",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark settings bottom has readable Bluetooth permission, diagnosis, reminder, changelog/model rows and version footer; upper crop is natural scroll position.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 262,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/settings-dark.png",
+      "filename": "settings-dark.png",
+      "sha256": "166048595e11f317b5639097dc5db28615a2e244a5870522213de6626bdca482",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark permissions settings show clear RTL descriptions and active/approval status/actions; lower row continues naturally below viewport.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 263,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/settings-light-bottom.png",
+      "filename": "settings-light-bottom.png",
+      "sha256": "72d925cfe272ceddf2855ac470d886633c627817a958dce36ad42092528527d7",
+      "verdict": "PASS",
+      "notes": "Viewed original: light settings bottom has readable permission/diagnostic rows, changelog/models and version footer.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 264,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/settings-light.png",
+      "filename": "settings-light.png",
+      "sha256": "b9cf1a5c9ecca26f336c2690de79d640a98d800bd2697762a1cb820fba5c8b06",
+      "verdict": "PASS",
+      "notes": "Viewed original: light permissions settings have legible statuses and RTL descriptions with natural lower viewport continuation.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 265,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-dark-contact-2x1.png",
+      "filename": "widget-dark-contact-2x1.png",
+      "sha256": "9f6cc9643e7aa0d18a8e6ac690edb657997ccc8ceb408becf19e48081fbc6d03",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark contact-card widget has readable RTL name, full number and avatar within compact bounds.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 266,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-dark-empty.png",
+      "filename": "widget-dark-empty.png",
+      "sha256": "d9a66d59aa7d63b0fdc013a2d3e246dcdbd847f565c3658bd3602ade84ffdde0",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark empty-favorites widget has readable heading and centered empty-state guidance.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 267,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-dark-favorites-2x2-largefont.png",
+      "filename": "widget-dark-favorites-2x2-largefont.png",
+      "sha256": "810cd1b7dd3d5499d7bb1f1113eae099c9c4780a2c41b3acc02a02b34e8742ad",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark 2x2 large-font favorites widget fits four readable names/avatars; header uses intentional ellipsis.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 268,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-dark-favorites-2x2.png",
+      "filename": "widget-dark-favorites-2x2.png",
+      "sha256": "3f3dc7b42618a6c5147bc3a55eeb769c8c095b13a614a682221c60dd8cb3a445",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark 2x2 standard favorites widget has readable header and four contact labels.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 269,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-dark-favorites-4x2.png",
+      "filename": "widget-dark-favorites-4x2.png",
+      "sha256": "20e4a92709a3aa71d98f2e79187da51066d23b3854088c93c0926381148b4a8c",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark 4x2 favorites widget fits five clearly labeled avatars and heading.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 270,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-dark-permission.png",
+      "filename": "widget-dark-permission.png",
+      "sha256": "24c74b9830874b27933c95540831149e2211ac8557d2f5cd1dca7565ec3f75de",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark permission-state widget has legible contacts-permission guidance and app header.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 271,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-dark-quick-1x1.png",
+      "filename": "widget-dark-quick-1x1.png",
+      "sha256": "34fed604c05302ffccd3976506543ce2f5293dba56f2653afadef413fc4efccd",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark 1x1 quick-dial widget has clear avatar and intentional short name ellipsis within compact bounds.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 272,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-dark-two-favorites.png",
+      "filename": "widget-dark-two-favorites.png",
+      "sha256": "d3aef15b0c0f7e1e842335d77197811a579a2ad317f7917d754c8d81e235710c",
+      "verdict": "PASS",
+      "notes": "Viewed original: dark two-favorites widget has readable names, avatars and header with clear spacing.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 273,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-light-contact-2x1.png",
+      "filename": "widget-light-contact-2x1.png",
+      "sha256": "621d5ff18089643c9abc4ce0f3f1666d78a6adf3baab93470781b9156ae2bb05",
+      "verdict": "PASS",
+      "notes": "Viewed original: light contact-card widget has readable RTL name, full number and compact avatar.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 274,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-light-empty.png",
+      "filename": "widget-light-empty.png",
+      "sha256": "33957fec5314f9c6cd711857baeb3e2ce2504462b1a615ee5796344b78e159e2",
+      "verdict": "PASS",
+      "notes": "Viewed original: light empty-favorites widget has clear header and readable centered empty-state guidance.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 275,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-light-favorites-2x2-largefont.png",
+      "filename": "widget-light-favorites-2x2-largefont.png",
+      "sha256": "47229e5272416189dbc0809801abd6211a8a3fbe221cf6696d77491be7ee55ab",
+      "verdict": "PASS",
+      "notes": "Viewed original: light 2x2 large-font favorites widget fits four readable names/avatars with intentional header ellipsis.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 276,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-light-favorites-2x2.png",
+      "filename": "widget-light-favorites-2x2.png",
+      "sha256": "ba7310a69074e9762e9dc448976fd4a2d1b8828ccbb00678b54095a3c82fa078",
+      "verdict": "PASS",
+      "notes": "Viewed original: light 2x2 standard favorites widget has readable full header and four contact labels.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 277,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-light-favorites-4x2.png",
+      "filename": "widget-light-favorites-4x2.png",
+      "sha256": "7ab835a0b2f384218291aa6c048cef8815f95e8328afbd8289dcc7233f48faa2",
+      "verdict": "PASS",
+      "notes": "Viewed original: light 4x2 favorites widget has clear five avatars, names and app header.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 278,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-light-permission.png",
+      "filename": "widget-light-permission.png",
+      "sha256": "96a68b0cfabb73a92680ee46ffc41d1c7e649b452d822610eb362f5af1d7cb4b",
+      "verdict": "PASS",
+      "notes": "Viewed original: light permission-state widget has legible contacts-permission explanation and clear header.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 279,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-light-quick-1x1.png",
+      "filename": "widget-light-quick-1x1.png",
+      "sha256": "720970add357d009b7c7f48bd942e011a87ccfa5d88289c3e3e73877113ae71b",
+      "verdict": "PASS",
+      "notes": "Viewed original: light 1x1 quick-dial widget has clear avatar and intentional short-name ellipsis.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 280,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-light-two-favorites.png",
+      "filename": "widget-light-two-favorites.png",
+      "sha256": "a9ce385773ea3c610ab0c7afe8cdee88ac77edf2f946e3c18f9457580b3e3f00",
+      "verdict": "PASS",
+      "notes": "Viewed original: light two-favorites widget has readable labels and clear avatar spacing.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    },
+    {
+      "index": 281,
+      "path": "/workspace/work/da-caller-015-dec02/ad2-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-reconfigured.png",
+      "filename": "widget-reconfigured.png",
+      "sha256": "cbc2382dcd4b88413c736feb8b41d8a99edd6eb504a0f169d740a69b7eec0548",
+      "verdict": "PASS",
+      "notes": "Viewed original: reconfigured compact quick-dial widget shows readable replacement contact name and avatar with clear boundaries.",
+      "method": "Actual original compositor PNG viewed in view_image; no inherited verdict"
+    }
+  ],
+  "publication_allowed": false,
+  "counts": {
+    "PASS": 274,
+    "APP_CONTENT_PASS_WITH_PLATFORM_CHROME_CAVEAT": 8
+  },
+  "actual_reviewed": 282,
+  "unreviewed": 0,
+  "full_frame_review_completed": true,
+  "blanket_visual_GO": false
+}

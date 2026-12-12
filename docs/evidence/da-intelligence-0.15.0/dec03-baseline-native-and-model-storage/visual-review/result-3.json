@@ -1,0 +1,559 @@
+{
+  "reviewer": "/root/signed_visual_3",
+  "source_sha": "94d867374839afdb1562992c52d3e25ab3b81e9b",
+  "workflow_run_id": 46963819643,
+  "scope": "Visual inspection only of this assigned subset; no functional, device, upgrade or release approval",
+  "method": "Every assigned ORIGINAL PNG opened individually using view_image in batches of at most8; no montage, generated substitute or unseen-frame inference",
+  "assigned": 68,
+  "reviewed": 68,
+  "pass": 68,
+  "fail": 0,
+  "unreviewed": 0,
+  "usage_limit_encountered": false,
+  "files": [
+    {
+      "index": 0,
+      "basename": "call-pixel-light-more-largefont.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-light-more-largefont.png",
+      "sha256": "6670fbbdc29596b71c993acca0deff03e8ff2dbde2c98d0359ba2c710597a8b4",
+      "result": "PASS",
+      "observation": "Pixel light large-font More sheet: full caller identity and RTL title/actions readable; bottom controls and end button separated."
+    },
+    {
+      "index": 1,
+      "basename": "call-pixel-light-more-standard.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-light-more-standard.png",
+      "sha256": "5b37ef5989303012762873cc76e3eadab293f9d9ac8a97f363f317663c854190",
+      "result": "PASS",
+      "observation": "Pixel light standard More sheet: two actions, title, Bluetooth label and bottom controls fit without collision."
+    },
+    {
+      "index": 2,
+      "basename": "call-pixel-light-normal-largefont.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-light-normal-largefont.png",
+      "sha256": "643dcc1bce3c93f0ccd08806f071b7b224aad8c960b2704ed6777493cc1efcb7",
+      "result": "PASS",
+      "observation": "Pixel light large-font normal screen: full caller name/number/avatar and four control labels readable above end button."
+    },
+    {
+      "index": 3,
+      "basename": "call-pixel-light-normal-standard.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/call-pixel-light-normal-standard.png",
+      "sha256": "0d29f933804db54b274dadd3135f4d49972a5f54a26f89b06f1c0c4896934f67",
+      "result": "PASS",
+      "observation": "Pixel light standard normal screen: identity, avatar and four controls clear, no clipping or overlap observed."
+    },
+    {
+      "index": 4,
+      "basename": "callback-list-dark.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/callback-list-dark.png",
+      "sha256": "a6976ad9289443c99edcb2501a25fcf10841e617abfc04addd4af41666343e4c",
+      "result": "PASS",
+      "observation": "Dark callback list: Hebrew heading, date, explanatory text, count and callback/recent actions readable."
+    },
+    {
+      "index": 5,
+      "basename": "callback-list-light.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/callback-list-light.png",
+      "sha256": "b98f8ca4a0a5ef30bf2b09671fdb4be47b98a6ae2962fc54960ece8866e85bf8",
+      "result": "PASS",
+      "observation": "Light callback list: complete RTL summary and contact/card controls fit with clear contrast."
+    },
+    {
+      "index": 6,
+      "basename": "callback-settings-dark.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/callback-settings-dark.png",
+      "sha256": "37c22ad9957d16701814250469d3d557400f4d3e82f1cf086007311c968c6f18",
+      "result": "PASS",
+      "observation": "Dark scrolled settings: expanded reminder heading/toggle visible; lower description continues in scroller behind fixed navigation boundary."
+    },
+    {
+      "index": 7,
+      "basename": "callback-settings-light.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/callback-settings-light.png",
+      "sha256": "55cbe0d0edb32c7e68343c9c6a695d6729a490ce6f5d6ff4c7eef7daa6ff5867",
+      "result": "PASS",
+      "observation": "Light scrolled settings: category and reminder labels/toggle readable; fixed navigation remains distinct."
+    },
+    {
+      "index": 8,
+      "basename": "changelog-dark-bottom.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/changelog-dark-bottom.png",
+      "sha256": "9750bc7c883534cc0e75f894fbcf817df825267df7420703a9d5d376e0f18cad",
+      "result": "PASS",
+      "observation": "Dark changelog bottom: old versions, expanded first-release card and complete offline footer readable; top partial card reflects scroll position."
+    },
+    {
+      "index": 9,
+      "basename": "changelog-dark.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/changelog-dark.png",
+      "sha256": "51f31376ae94161f9401ff6e0ec716b3d6f1229e7c4b0b8794757b556be4e5fa",
+      "result": "PASS",
+      "observation": "Dark changelog top: installed0.15.0 version order and current-release Hebrew details readable in scroll viewport."
+    },
+    {
+      "index": 10,
+      "basename": "changelog-light-bottom.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/changelog-light-bottom.png",
+      "sha256": "6ce3aa4e4bf519be9ccecbff73a05bf34f7ae73e497bde8be3da8db31090d3c9",
+      "result": "PASS",
+      "observation": "Light changelog bottom: version/card text and full offline footer fit without clipped words."
+    },
+    {
+      "index": 11,
+      "basename": "changelog-light.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/changelog-light.png",
+      "sha256": "d2c5d44916555c7a6762cf2a831eabdb42f936a4c6f0ef0ab54f60cbae7e46f5",
+      "result": "PASS",
+      "observation": "Light changelog top: title/current version and expanded Hebrew text legible; lower content continues in scroller."
+    },
+    {
+      "index": 12,
+      "basename": "external-end-confirmation.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/external-end-confirmation.png",
+      "sha256": "78609e0b71fb17b92081d1521e4be87d5d1a45b082b6582796c12c83aecb3469",
+      "result": "PASS",
+      "observation": "External end-call confirmation: complete Hebrew title/contact and separate Cancel/End call buttons fit without overlap."
+    },
+    {
+      "index": 13,
+      "basename": "external-ended-launcher.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/external-ended-launcher.png",
+      "sha256": "6cbe527b0b7a21179d66595a07f385efad2d2bbfc34b07ffdd13506268666ccb",
+      "result": "PASS",
+      "observation": "Ended launcher: no custom island or confirmation remains visible; native launcher unobscured."
+    },
+    {
+      "index": 14,
+      "basename": "external-inapp-return.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/external-inapp-return.png",
+      "sha256": "40e36f8351901c5b13dcae2dcc9a7896a8a0f86360b318185066193a22ef2e56",
+      "result": "PASS",
+      "observation": "In-app return: compact island, search/favorites/contact and fixed navigation distinct; intentional long-name ellipses visible."
+    },
+    {
+      "index": 15,
+      "basename": "external-launcher-active-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/external-launcher-active-compact.png",
+      "sha256": "c39f0b0340ef9d5606b5351bfe7510bf330129dd0a71180afafd785397243478",
+      "result": "PASS",
+      "observation": "External compact island: timer/state/avatar readable below native status bar; launcher remains visible."
+    },
+    {
+      "index": 16,
+      "basename": "external-launcher-active-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/external-launcher-active-expanded.png",
+      "sha256": "9ff1f46e1e106b700426dfe6955330d8860914ea248d2378a9c033971189c36f",
+      "result": "PASS",
+      "observation": "External expanded island: wrapped contact identity, timer/state, three call controls and complete return/hide rows readable below native status."
+    },
+    {
+      "index": 17,
+      "basename": "external-launcher-native-incoming.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/external-launcher-native-incoming.png",
+      "sha256": "188a41771b352d98872c282b0209ffd1504561d3e3a42de9fc8077057f563def",
+      "result": "PASS",
+      "observation": "Native incoming heads-up notification: call identity/state and native action row readable without custom-overlay collision."
+    },
+    {
+      "index": 18,
+      "basename": "external-other-app-active-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/external-other-app-active-expanded.png",
+      "sha256": "7a019848c3c9154a50d7dcbda68ceb3352b134ea8e8036f6c9b8c8f2545a5d99",
+      "result": "PASS",
+      "observation": "Expanded island over clock app: complete call identity/actions/open/hide rows visible; underlying app controls remain visible below."
+    },
+    {
+      "index": 19,
+      "basename": "external-permission-denied-launcher.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/external-permission-denied-launcher.png",
+      "sha256": "188a41771b352d98872c282b0209ffd1504561d3e3a42de9fc8077057f563def",
+      "result": "PASS",
+      "observation": "Permission-denied launcher: native incoming notification and native actions visible; no competing custom island displayed."
+    },
+    {
+      "index": 20,
+      "basename": "incoming-swipe-dragging.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/incoming-swipe-dragging.png",
+      "sha256": "92021bf210bf0f4238377cd5390c328a80e060b89cfcc3f442b1fe0476e77752",
+      "result": "PASS",
+      "observation": "Incoming dragging state: large contact ellipsis/number, state, full swipe instruction and separate Decline button readable."
+    },
+    {
+      "index": 21,
+      "basename": "incoming-swipe-resting.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/incoming-swipe-resting.png",
+      "sha256": "27b81025cfeaca54d15fcba07590f54c1e92ddd6c0729c0604181bccbce779a2",
+      "result": "PASS",
+      "observation": "Incoming resting state: complete swipe instruction and red decline control distinct, no text collision."
+    },
+    {
+      "index": 22,
+      "basename": "island-app-contacts-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-app-contacts-compact.png",
+      "sha256": "64fefb340b24ffb2a4d452a4153cbc201420d4ec056f37c5f01dbe49f1783791",
+      "result": "PASS",
+      "observation": "Compact island above contacts: time/state/avatar and underlying favorites/search/list/navigation fit; long names ellipsized deliberately."
+    },
+    {
+      "index": 23,
+      "basename": "island-app-contacts-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-app-contacts-expanded.png",
+      "sha256": "fe5e2ea59f26a618a24c9673dd4426b96a85642beb8a409be527ef8b7b07bdcd",
+      "result": "PASS",
+      "observation": "Expanded in-app contacts island: all four primary controls readable; lower return row under intentional scroll fade, contacts/navigation remain distinct."
+    },
+    {
+      "index": 24,
+      "basename": "island-app-recents-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-app-recents-compact.png",
+      "sha256": "6db205b54cba7a877ba01ff3ed98dc5dbf5c7019c7ef0c7a9fcacf733d6cf8b2",
+      "result": "PASS",
+      "observation": "Compact recents island: timer/state and underlying favorites/summary/call rows remain readable above fixed navigation."
+    },
+    {
+      "index": 25,
+      "basename": "island-app-recents-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-app-recents-expanded.png",
+      "sha256": "651806b474d68764937390eedc75bf15b837d60d8ef6ce8cc1cbe1bae14f77fd",
+      "result": "PASS",
+      "observation": "Expanded recents island: four primary call controls complete; lower island row fades into scroll viewport without colliding with recents card."
+    },
+    {
+      "index": 26,
+      "basename": "island-apple-dark-en-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-apple-dark-en-compact.png",
+      "sha256": "5c3f99b1974e205e3e0d71b67dc176786f4c7e4873bc1d8b076aa500e1aa3b33",
+      "result": "PASS",
+      "observation": "Apple dark EN compact: contact ellipsis, Active call label and timer fit cleanly; demonstration list readable."
+    },
+    {
+      "index": 27,
+      "basename": "island-apple-dark-en-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-apple-dark-en-expanded.png",
+      "sha256": "c0a85b463da8b737a9edc874ab99b9c953732ccba6f9cd17e4fefabed9c16d7d",
+      "result": "PASS",
+      "observation": "Apple dark EN expanded: complete contact/status, four control labels, Open call and Hide rows visible."
+    },
+    {
+      "index": 28,
+      "basename": "island-apple-dark-he-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-apple-dark-he-compact.png",
+      "sha256": "cc2e494a78b7d9a8cec83785f188ec0be3b0e31f25cbedd008ce75398d986317",
+      "result": "PASS",
+      "observation": "Apple dark HE compact: RTL contact/state and LTR timer readable above correctly aligned Hebrew demonstration list."
+    },
+    {
+      "index": 29,
+      "basename": "island-apple-dark-he-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-apple-dark-he-expanded.png",
+      "sha256": "ac59a89247374fe3aab39079b6683455e77df0e0e321f727c03b704863c02bc9",
+      "result": "PASS",
+      "observation": "Apple dark HE expanded: full Hebrew control labels and complete return/hide actions fit in rounded card."
+    },
+    {
+      "index": 30,
+      "basename": "island-apple-light-en-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-apple-light-en-compact.png",
+      "sha256": "c281e2dd0676765a1dc97b7eaa77e620e74365b1a31002eb8e5b501092c6e89b",
+      "result": "PASS",
+      "observation": "Apple light EN compact: text/timer readable on dark capsule separated from light page."
+    },
+    {
+      "index": 31,
+      "basename": "island-apple-light-en-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-apple-light-en-expanded.png",
+      "sha256": "9ba8efaf73cba6ab9b1eb176ddba8583c707be5a82831e7d4a4d15809ad9edc7",
+      "result": "PASS",
+      "observation": "Apple light EN expanded: full control labels and open/hide rows fit without overlap."
+    },
+    {
+      "index": 32,
+      "basename": "island-apple-light-he-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-apple-light-he-compact.png",
+      "sha256": "90b20c38102ffcdf430dc4fcf779d995480be7d83ca43616865c483e6b35d131",
+      "result": "PASS",
+      "observation": "Apple light HE compact: timer/status and ellipsized contact readable on capsule, Hebrew demonstration page correctly aligned."
+    },
+    {
+      "index": 33,
+      "basename": "island-apple-light-he-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-apple-light-he-expanded.png",
+      "sha256": "f87a720c7e6289f7074a20784462add42de6f2b111d944b75f2029db0debb789",
+      "result": "PASS",
+      "observation": "Apple light HE expanded: full call-control labels and complete return/hide rows legible with clear card boundary."
+    },
+    {
+      "index": 34,
+      "basename": "island-emerald-dark-en-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-emerald-dark-en-compact.png",
+      "sha256": "64385693771462474ee03daeac5baa14537a953094ccfaea24961b6f306d2994",
+      "result": "PASS",
+      "observation": "Emerald dark EN compact: white contact/state and gold elapsed time readable on green surface."
+    },
+    {
+      "index": 35,
+      "basename": "island-emerald-dark-en-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-emerald-dark-en-expanded.png",
+      "sha256": "2e6295a0601f8e8d3fca4f19e573832a557d5861948120e22a50c12c936a830f",
+      "result": "PASS",
+      "observation": "Emerald dark EN expanded: four controls and complete Open call/Hide rows fit without collision."
+    },
+    {
+      "index": 36,
+      "basename": "island-emerald-dark-he-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-emerald-dark-he-compact.png",
+      "sha256": "9e92066ce7cdd9ac89999b32fff3a4789c273ea84f0c6862b7d744bc76672371",
+      "result": "PASS",
+      "observation": "Emerald dark HE compact: RTL identity/status and LTR timer readable, capsule separated from page."
+    },
+    {
+      "index": 37,
+      "basename": "island-emerald-dark-he-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-emerald-dark-he-expanded.png",
+      "sha256": "aad41154fec368d22961e38a14020503c51eb50752cafeca5f9fc92e0c751a65",
+      "result": "PASS",
+      "observation": "Emerald dark HE expanded: full RTL call-control labels and return/hide rows fit cleanly."
+    },
+    {
+      "index": 38,
+      "basename": "island-emerald-light-en-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-emerald-light-en-compact.png",
+      "sha256": "bf4ca2ef6753ae04232cf3ceecb8610b6fd1ad29ab71491bce36b9af5794c53b",
+      "result": "PASS",
+      "observation": "Emerald light EN compact: contrast, text and timer clear; intentional long-contact ellipsis."
+    },
+    {
+      "index": 39,
+      "basename": "island-emerald-light-en-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-emerald-light-en-expanded.png",
+      "sha256": "5365b06e2ff35b6b4c7d09a64c763a289a55ee0b0a08888e0eda207b5625a361",
+      "result": "PASS",
+      "observation": "Emerald light EN expanded: complete name/status, controls and Open/Hide actions visible."
+    },
+    {
+      "index": 40,
+      "basename": "island-emerald-light-he-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-emerald-light-he-compact.png",
+      "sha256": "47575a54503744fbd31b510a60a3d358851c83cb7613cc1a7de8c7b2ba87a17e",
+      "result": "PASS",
+      "observation": "Emerald light HE compact: complete status/timer and intentional contact ellipsis, good contrast on light page."
+    },
+    {
+      "index": 41,
+      "basename": "island-emerald-light-he-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-emerald-light-he-expanded.png",
+      "sha256": "e24e66cb0ec57df5211ef37f9edbc604d15314ac31255dc89778e7e04ba2d055",
+      "result": "PASS",
+      "observation": "Emerald light HE expanded: full Hebrew controls and return/hide actions visible and separated."
+    },
+    {
+      "index": 42,
+      "basename": "island-glass-dark-en-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-glass-dark-en-compact.png",
+      "sha256": "397e6e22b029eb388ed830a7c50ad6dcf1e8a7cbbdbf377ba46ec42cbd3b7218",
+      "result": "PASS",
+      "observation": "Glass dark EN compact: white contact/state and orange timer clear on warm capsule surface."
+    },
+    {
+      "index": 43,
+      "basename": "island-glass-dark-en-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-glass-dark-en-expanded.png",
+      "sha256": "b53d64f350d0c366cd44e79eb0a66eac0ce36f67bc56fe74983df967affebd16",
+      "result": "PASS",
+      "observation": "Glass dark EN expanded: complete name/status, four control labels and open/hide rows fit."
+    },
+    {
+      "index": 44,
+      "basename": "island-glass-dark-he-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-glass-dark-he-compact.png",
+      "sha256": "56a4f97323debcb9b1bb48f61b0eb8abca4dad48ecbf31dd5d76211d5304073b",
+      "result": "PASS",
+      "observation": "Glass dark HE compact: RTL identity/status and LTR timer fit without text overlap."
+    },
+    {
+      "index": 45,
+      "basename": "island-glass-dark-he-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-glass-dark-he-expanded.png",
+      "sha256": "46945abf40393b1cea66a50ff1cdbbabbcfe56e6d82d6b057c08aab468a32c1b",
+      "result": "PASS",
+      "observation": "Glass dark HE expanded: complete Hebrew controls, return and hide rows legible within rounded card."
+    },
+    {
+      "index": 46,
+      "basename": "island-glass-light-en-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-glass-light-en-compact.png",
+      "sha256": "14e8d9efe6a976e4e2107c81cf79bfd9cdd25a9b0f791f5324a7c3f3c9eff70e",
+      "result": "PASS",
+      "observation": "Glass light EN compact: capsule separated from page; contact ellipsis/status/timer clear."
+    },
+    {
+      "index": 47,
+      "basename": "island-glass-light-en-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-glass-light-en-expanded.png",
+      "sha256": "d928f0c933a9d3811db8f809de673ae01d4c72018cece782466db17560c6de9b",
+      "result": "PASS",
+      "observation": "Glass light EN expanded: all primary control labels and Open/Hide rows fully visible."
+    },
+    {
+      "index": 48,
+      "basename": "island-glass-light-he-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-glass-light-he-compact.png",
+      "sha256": "b1f27152cc96e1829583067d84ec4b0c596f9327e08ac0873bdcae9d1c823d66",
+      "result": "PASS",
+      "observation": "Glass light HE compact: timer/status/contact ellipsis fit with appropriate RTL placement and contrast."
+    },
+    {
+      "index": 49,
+      "basename": "island-glass-light-he-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-glass-light-he-expanded.png",
+      "sha256": "65feb157c634b669bfd29ca8a52f7d5b2da9c55b6dd42c39ae107e0de889d6a1",
+      "result": "PASS",
+      "observation": "Glass light HE expanded: complete Hebrew control labels, return and hide rows readable."
+    },
+    {
+      "index": 50,
+      "basename": "island-settings-dark-bottom.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-settings-dark-bottom.png",
+      "sha256": "317b6ad3d06d1e4173fe77c040a3f51dd68de14ad7caaa85e57030509866458f",
+      "result": "PASS",
+      "observation": "Dark island settings bottom: four switch labels/descriptions and full gesture-help footer visible without clipping."
+    },
+    {
+      "index": 51,
+      "basename": "island-settings-dark.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-settings-dark.png",
+      "sha256": "21270cdcf8d5d3db5a88838e82c84e2cf01f6ceb67256368595c82859a9a96f9",
+      "result": "PASS",
+      "observation": "Dark island settings top: full title/explanation and initial switch labels/descriptions readable in scroller."
+    },
+    {
+      "index": 52,
+      "basename": "island-settings-light-bottom.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-settings-light-bottom.png",
+      "sha256": "0995370619302e50309813f095b622b94a666072061fe8b6fe7883a9fdb56893",
+      "result": "PASS",
+      "observation": "Light island settings bottom: all displayed control/confirmation descriptions and complete footer fit with good contrast."
+    },
+    {
+      "index": 53,
+      "basename": "island-settings-light.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-settings-light.png",
+      "sha256": "fee673db9c99c9820a29745de4a9584b36c91059827ed7e9d6f31619c6386f11",
+      "result": "PASS",
+      "observation": "Light island settings top: explanation and two switch descriptions legible; lower content continues in scroll viewport."
+    },
+    {
+      "index": 54,
+      "basename": "island-state-held.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-state-held.png",
+      "sha256": "3b9d422a63ffec10b10fc2c07f2f150b55a7a1875e6daa03a5ba3a5bd2a6a84d",
+      "result": "PASS",
+      "observation": "Held island: gold held-state text and highlighted Resume button distinct; other controls and return/hide rows complete."
+    },
+    {
+      "index": 55,
+      "basename": "island-state-incoming.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-state-incoming.png",
+      "sha256": "d63e6b6a6e8a09eff9ab7a79b3a2471833c46e02c864499e21fb181b667faa89",
+      "result": "PASS",
+      "observation": "Incoming island: separate green Answer/red Decline buttons with readable Hebrew labels, return and hide rows fit."
+    },
+    {
+      "index": 56,
+      "basename": "island-state-noaudio.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-state-noaudio.png",
+      "sha256": "0e08f88adf4f8470d4fb816e32e39858560301bed353b5e0db284bdd4968439b",
+      "result": "PASS",
+      "observation": "No-audio island: End/Hold spaced clearly; contact/status and complete return/hide rows fit."
+    },
+    {
+      "index": 57,
+      "basename": "island-state-outgoing.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/island-state-outgoing.png",
+      "sha256": "0e699e6cbed919ef401e956cbe09e455bf289b51737c35c330dba4238f60760f",
+      "result": "PASS",
+      "observation": "Outgoing island: outgoing state and four primary controls readable; return/hide rows complete."
+    },
+    {
+      "index": 58,
+      "basename": "missed-multiple-he.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/missed-multiple-he.png",
+      "sha256": "bd05d142033252c1316e9020de27d7367e1a807496706d2fd3f58141b41a60bf",
+      "result": "PASS",
+      "observation": "Multiple missed native notification: Hebrew count, two caller summaries and Clear action readable; native summary ellipses intentional."
+    },
+    {
+      "index": 59,
+      "basename": "missed-single-he.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/missed-single-he.png",
+      "sha256": "7c490dd8abb89f22c8c7fcd975768ffeb30fe24899167c8c8155dafd691143f7",
+      "result": "PASS",
+      "observation": "Single missed native notification: complete missed-call title and readable caller summary/Clear action, no overlapping app surface."
+    },
+    {
+      "index": 60,
+      "basename": "personalization-archive-dark.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/personalization-archive-dark.png",
+      "sha256": "ceed3c6e8679f1ef3a490739e2a44a967cf9db5e94c1c3225850e2f465b1aecd",
+      "result": "PASS",
+      "observation": "Dark archive: heading/count/search and call card name/number/date/duration legible with clear contrast."
+    },
+    {
+      "index": 61,
+      "basename": "personalization-archive-light.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/personalization-archive-light.png",
+      "sha256": "9a40d09b1b1b823d8f3af6a0f2a5d8afaf5a3f2ef696845f83849c6ae0c418ef",
+      "result": "PASS",
+      "observation": "Light archive: complete call-card data/avatar and search/header fit cleanly."
+    },
+    {
+      "index": 62,
+      "basename": "personalization-backup-restore-confirmation.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/personalization-backup-restore-confirmation.png",
+      "sha256": "369ab18b873f40f3ebd4a5bef2d917068387b28b102abd930e83b4e593828472",
+      "result": "PASS",
+      "observation": "Restore confirmation: long warning text legible within scroll panel; Cancel and Restore buttons clearly separated and readable."
+    },
+    {
+      "index": 63,
+      "basename": "personalization-backup-saved-dark.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/personalization-backup-saved-dark.png",
+      "sha256": "8d82bbed0df9ea59b6aece2c8f84456f8ccacc1e3f889adf8fe2e18eaea615a9",
+      "result": "PASS",
+      "observation": "Dark backup saved: title wraps on word boundary, success state and Close button readable; privacy note continues in scroll viewport."
+    },
+    {
+      "index": 64,
+      "basename": "personalization-backup-saved-light.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/personalization-backup-saved-light.png",
+      "sha256": "5d69d4eff3708d9ffb8dc69ce3f4a0733463a7cfc690ff61d390a5cadb6b3509",
+      "result": "PASS",
+      "observation": "Light backup saved: title/success text/Close readable, long privacy note continues within scroller without covering controls."
+    },
+    {
+      "index": 65,
+      "basename": "personalization-chooser-dark-avatar_shapes-bottom.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/personalization-chooser-dark-avatar_shapes-bottom.png",
+      "sha256": "65b2357551bba26353d207f97736631224ba5655be088aab1003fd59b31a6972",
+      "result": "PASS",
+      "observation": "Dark avatar-shape chooser bottom: full heading, all four shape labels/previews/radio choices and Cancel visible."
+    },
+    {
+      "index": 66,
+      "basename": "personalization-chooser-dark-avatar_shapes.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/personalization-chooser-dark-avatar_shapes.png",
+      "sha256": "65b2357551bba26353d207f97736631224ba5655be088aab1003fd59b31a6972",
+      "result": "PASS",
+      "observation": "Dark avatar-shape chooser: complete title and four choices fit, Cancel readable."
+    },
+    {
+      "index": 67,
+      "basename": "personalization-chooser-dark-icons-bottom.png",
+      "path": "/workspace/work/da-caller-015-dec02/retry-21/final/ui/ui-snapshots/DA-CALLER-snapshots/personalization-chooser-dark-icons-bottom.png",
+      "sha256": "30aa712ebb9ca8836dd497c93ac7f5035e6207d98b3d9fa9fdf08fede37fca22",
+      "result": "PASS",
+      "observation": "Dark icon chooser bottom: full title/final icon choices/Cancel readable; first choice partly above viewport due scroll position."
+    }
+  ]
+}

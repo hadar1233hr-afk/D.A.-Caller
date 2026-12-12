@@ -1,0 +1,67 @@
+// CI opt-in: configure the actual Test workers, not only the Gradle daemon.
+// Ordinary developer builds and the application source tree remain unchanged.
+gradle.projectsEvaluated {
+    def directory = System.getenv('DA_CALLER_ROBOLECTRIC_SDK_DIR')
+    if (!directory || !new File(directory).isAbsolute() || !new File(directory).isDirectory()) {
+        throw new GradleException('Verified absolute DA_CALLER_ROBOLECTRIC_SDK_DIR is required')
+    }
+    rootProject.project(':app').tasks.withType(org.gradle.api.tasks.testing.Test).configureEach {
+        systemProperty 'robolectric.offline', 'true'
+        systemProperty 'robolectric.dependency.dir', directory
+        systemProperty 'robolectric.usePreinstrumentedJars', 'true'
+        doFirst {
+            // LegacyDependencyResolver checks the explicit properties-file system
+            // property BEFORE the offline branch; never allow that override.
+            def propertiesFile = 'robolectric-deps.properties'
+            def expected = [
+                'robolectric.offline': 'true',
+                'robolectric.dependency.dir': directory,
+                'robolectric.usePreinstrumentedJars': 'true'
+            ]
+            if (System.getProperty(propertiesFile) != null || systemProperties.containsKey(propertiesFile)) {
+                throw new GradleException('Competing Robolectric dependency property')
+            }
+            expected.each { key, value ->
+                if (systemProperties[key] != value) {
+                    throw new GradleException('Offline Robolectric worker properties changed')
+                }
+            }
+            ['JAVA_TOOL_OPTIONS', '_JAVA_OPTIONS', 'JDK_JAVA_OPTIONS'].each { key ->
+                def options = environment[key]?.toString() ?: ''
+                if ((expected.keySet() + [propertiesFile]).any { options.contains(it) }) {
+                    throw new GradleException('Competing Robolectric JVM environment property')
+                }
+            }
+            allJvmArgs.each { arg ->
+                if (arg.startsWith('-D' + propertiesFile) || expected.any { key, value ->
+                    arg.startsWith('-D' + key) && arg != '-D' + key + '=' + value
+                }) {
+                    throw new GradleException('Competing Robolectric JVM argument')
+                }
+            }
+            // Also reject the lower-priority classpath resource so that no later
+            // accidental loss of offline configuration can select a URL mapping.
+            classpath.files.each { entry ->
+                if (entry.isDirectory()) {
+                    if (new File(entry, 'robolectric-deps.properties').exists()) {
+                        throw new GradleException('Competing Robolectric dependency resource')
+                    }
+                } else if (entry.name.endsWith('.jar')) {
+                    new java.util.zip.ZipFile(entry).withCloseable { jar ->
+                        if (jar.getEntry('robolectric-deps.properties') != null) {
+                            throw new GradleException('Competing Robolectric dependency resource')
+                        }
+                    }
+                }
+            }
+            def report = new File(project.buildDir, 'tooling-checks/robolectric-worker.json')
+            report.parentFile.mkdirs()
+            report.text = groovy.json.JsonOutput.toJson([
+                task: path, offline: systemProperties['robolectric.offline'],
+                dependency_dir: systemProperties['robolectric.dependency.dir'],
+                preinstrumented: systemProperties['robolectric.usePreinstrumentedJars'],
+                competing_dependency_resource: false
+            ]) + '\n'
+        }
+    }
+}

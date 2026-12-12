@@ -1,0 +1,139 @@
+{
+  "scope": "Source metadata, exact byte verification and license-closure follow-up only; no app integration/load/inference",
+  "documents": [
+    {
+      "request": [
+        "csukuangfj/kaldi-native-fbank",
+        "v1.23.1",
+        "cmake/eigen.cmake"
+      ],
+      "sha": "ef02511bdd345c6787324415caf2b618682fb75a",
+      "file": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/csukuangfj/kaldi-native-fbank/v1.23.1/cmake/eigen.cmake",
+      "url": "https://github.com/csukuangfj/kaldi-native-fbank/blob/v1.23.1/cmake/eigen.cmake"
+    },
+    {
+      "request": [
+        "csukuangfj/kaldi-hmm-gmm",
+        "v1.2.1",
+        "cmake/eigen.cmake"
+      ],
+      "sha": "aeaf14ea8b5a52879c21d22886e314b2d9a61314",
+      "file": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/csukuangfj/kaldi-hmm-gmm/v1.2.1/cmake/eigen.cmake",
+      "url": "https://github.com/csukuangfj/kaldi-hmm-gmm/blob/v1.2.1/cmake/eigen.cmake"
+    },
+    {
+      "request": [
+        "k2-fsa/sherpa-onnx",
+        "38016c6e0622e90bf417c35e8b47e0eb805af417",
+        ".github/workflows/android.yaml"
+      ],
+      "sha": "942663856a19463f5991be350a673040e27a4a2d",
+      "file": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/k2-fsa/sherpa-onnx/38016c6e0622e90bf417c35e8b47e0eb805af417/.github/workflows/android.yaml",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/blob/38016c6e0622e90bf417c35e8b47e0eb805af417/.github/workflows/android.yaml"
+    },
+    {
+      "request": [
+        "k2-fsa/sherpa-onnx",
+        "38016c6e0622e90bf417c35e8b47e0eb805af417",
+        ".github/workflows/android-fdroid-reproducible-aar.yaml"
+      ],
+      "sha": "39453d39d7e76cab74d8811eef35da4e05501695",
+      "file": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/k2-fsa/sherpa-onnx/38016c6e0622e90bf417c35e8b47e0eb805af417/.github/workflows/android-fdroid-reproducible-aar.yaml",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/blob/38016c6e0622e90bf417c35e8b47e0eb805af417/.github/workflows/android-fdroid-reproducible-aar.yaml"
+    },
+    {
+      "request": [
+        "csukuangfj/onnxruntime-libs",
+        "v1.28.2",
+        "README.md"
+      ],
+      "sha": "698ca46ed8b63ec830a38e40b349dbd2ceef2ddd",
+      "file": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/csukuangfj/onnxruntime-libs/v1.28.2/README.md",
+      "url": "https://github.com/csukuangfj/onnxruntime-libs/blob/v1.28.2/README.md"
+    },
+    {
+      "request": [
+        "k2-fsa/sherpa-onnx",
+        "38016c6e0622e90bf417c35e8b47e0eb805af417",
+        "build-android-arm64-v8a.sh"
+      ],
+      "sha": "abef747a48b26f1f816896f1d7c8192db68555b9",
+      "file": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/k2-fsa/sherpa-onnx/38016c6e0622e90bf417c35e8b47e0eb805af417/build-android-arm64-v8a.sh",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/blob/38016c6e0622e90bf417c35e8b47e0eb805af417/build-android-arm64-v8a.sh"
+    },
+    {
+      "request": [
+        "k2-fsa/sherpa-onnx",
+        "38016c6e0622e90bf417c35e8b47e0eb805af417",
+        "android/fdroid-reproducible-builds.md"
+      ],
+      "sha": "777909e36d95d15a1de724632ed9e5e1f2e16009",
+      "file": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/k2-fsa/sherpa-onnx/38016c6e0622e90bf417c35e8b47e0eb805af417/android/fdroid-reproducible-builds.md",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/blob/38016c6e0622e90bf417c35e8b47e0eb805af417/android/fdroid-reproducible-builds.md"
+    },
+    {
+      "request": [
+        "csukuangfj/onnxruntime-libs",
+        "5cc3d2e84d9eade2562cf29a93fa3a520a75ca57",
+        ".github/workflows/android-shared.yaml"
+      ],
+      "sha": "7919f6b338f7e8991684d2bb45056475fd77acb3",
+      "file": "/workspace/work/da-caller-engine-audit-dec03/license-source/upstream/csukuangfj/onnxruntime-libs/5cc3d2e84d9eade2562cf29a93fa3a520a75ca57/.github/workflows/android-shared.yaml",
+      "url": "https://github.com/csukuangfj/onnxruntime-libs/blob/5cc3d2e84d9eade2562cf29a93fa3a520a75ca57/.github/workflows/android-shared.yaml"
+    }
+  ],
+  "ort_publisher_release": {
+    "url": "https://github.com/csukuangfj/onnxruntime-libs/releases/tag/v1.28.2",
+    "tag": "v1.28.2",
+    "release_id": 381917418,
+    "tag_commit": "5cc3d2e84d9eade2562cf29a93fa3a520a75ca57",
+    "published_at": "2026-09-03T10:09:15Z",
+    "android_asset": {
+      "url": "https://api.github.com/repos/csukuangfj/onnxruntime-libs/releases/assets/544593317",
+      "id": 544593317,
+      "node_id": "RA_kwDOJ4j52s4gddWl",
+      "name": "onnxruntime-android-1.28.2.zip",
+      "label": "",
+      "uploader": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "content_type": "binary/octet-stream",
+      "state": "uploaded",
+      "size": 33765715,
+      "digest": "sha256:01518867f78241138b6aa25925802e843a4fa9085af8d303d49e35bbb52aff4d",
+      "download_count": 24681,
+      "created_at": "2026-09-04T16:24:05Z",
+      "updated_at": "2026-09-04T16:24:07Z",
+      "browser_download_url": "https://github.com/csukuangfj/onnxruntime-libs/releases/download/v1.28.2/onnxruntime-android-1.28.2.zip"
+    }
+  },
+  "observations": [
+    "Both dependency Eigen references specify5.0.1 source/hash e9c326dc8c05cd1e044c71f30f1b2e34a6161a3b6ecf445d56b53ff1669e3dec; actual contributing headers and license obligations remain to audit",
+    "ORT publisher workflow builds native .so from microsoft/onnxruntime v${version}, overlays them onto Maven AAR skeleton that can fall back to1.26.0; this source mechanism does not establish which fallback actually occurred for release bytes",
+    "Actual inspected ARM64 andx86_64 libonnxruntime.so both contain a standalone1.28.2 version string; not an execution or full binary/source provenance proof",
+    "Source workflow uses floating ANDROID_NDK_LATEST_HOME; separate F-Droid reproducible build workflow pins27.2.12479018 and C API OFF. The audited public AAR includes C API; do not claim it is the separate reproducible artifact",
+    "utf8proc license includes both MIT copyright notices and distinct Unicode-data notice/change conditions; Apache notice/copyright and other dependency closure remain to collect"
+  ],
+  "full_license_closure": false,
+  "binary_source_provenance_verified": false,
+  "engine_integrated": false,
+  "inference_verified": false
+}

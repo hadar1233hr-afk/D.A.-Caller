@@ -1,0 +1,29 @@
+{
+  "configuration_only": true,
+  "application_source_unchanged_from": "4ad2d0c0bbc86d0cf31f36550ef301dc4cee0caa",
+  "app_tree": "c7d36f81a3d24c8211a99ab033ad48d33782c139",
+  "prior_local_host_546_build_lint_proof_reused_no_new_gradle_run": true,
+  "actual_selected_tooling": 177,
+  "yaml_parsed": true,
+  "both_jobs": [
+    "validate",
+    "android-ui"
+  ],
+  "read_only_by_context": {
+    "default_branch_push": false,
+    "same_repository_pull_request": false,
+    "fork_pull_request": true,
+    "nondefault_workflow_dispatch": true
+  },
+  "actual_runtime_action_source": "gradle/actions@ed408507eac070d1f99cc633dbcf757c94c7933a",
+  "official_source": "https://github.com/gradle/actions/blob/ed408507eac070d1f99cc633dbcf757c94c7933a/docs/setup-gradle.md#which-content-is-cached",
+  "configuration_cache_enabled": false,
+  "new_secret_or_encryption_key": false,
+  "private_signing_directory_remains_outside_gradle_home": true,
+  "overlapping_cache_mechanism_added": false,
+  "cache_purge_or_refresh": false,
+  "actual_new_ci_cache_write_verified": false,
+  "selected_no_branch_advance_or_ci_before_utc": "2026-12-04T03:21:22Z",
+  "chosen_backoff_not_provider_retry_after": true,
+  "publication_allowed": false
+}

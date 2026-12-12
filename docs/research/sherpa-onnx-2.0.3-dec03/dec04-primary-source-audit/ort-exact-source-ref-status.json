@@ -1,0 +1,14 @@
+{
+  "request_url": "https://api.github.com/repos/microsoft/onnxruntime/git/ref/tags/v1.28.2",
+  "lookup_scope": "Exact version reference specified by inspected publisher build workflow; no nearby version/license substitution",
+  "result": {
+    "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/git/refs#get-a-reference\",\"status\":\"404\"}",
+    "error_code": "NOT_FOUND",
+    "error_data": {
+      "message": "Not Found",
+      "documentation_url": "https://docs.github.com/rest/git/refs#get-a-reference",
+      "status": "404"
+    }
+  },
+  "full_source_provenance_verified": false
+}

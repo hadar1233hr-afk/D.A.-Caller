@@ -1,0 +1,23 @@
+{
+  "source_base_sha": "4c3701102ab013aee965521c0d7b890b5a7d81fa",
+  "app_tree": "43b3856e9315c7fd3c13ac22dae236486f93df27",
+  "app_source_changed": false,
+  "host_tests": 491,
+  "unique_host_classes": 47,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "tooling_tests": 129,
+  "final_signing_contracts": 8,
+  "final_runtime_contracts": 11,
+  "debug_build": "PASS",
+  "android_test_build": "PASS",
+  "lint_errors": 0,
+  "lint_warnings": 19,
+  "native_execution": "NOT_RUN_LOCALLY",
+  "permanent_signer": "NOT_VERIFIED",
+  "owner_backup": "NOT_CONFIRMED",
+  "same_key_upgrade": "NOT_TESTED",
+  "full_visual_review": "NOT_PASSED",
+  "local_apk_is_deliverable": false
+}

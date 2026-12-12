@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "source_sha": "c055a4b904cf61f468c9c71e71f34d2ce1c2b04a",
+  "app_tree": "da56ee984835a8838253f122dd9f858b4979be18",
+  "workflow_run_id": 47065151401,
+  "evidence_worktree": "/workspace/work/da-caller-c055-evidence/source",
+  "evidence_worktree_tracked_source_clean": true,
+  "artifact_archives": [
+    {
+      "kind": "tested",
+      "artifact_id": 15700415561,
+      "archive_path": "/workspace/attachments/8a3f7e2a-eb12-4b72-89d6-63b9516643ab/c055-tested.zip",
+      "archive_bytes": 1362349,
+      "archive_sha256": "a3eaae1a1e3734f94e2b4be99bc915d9e6e51ddc8f4251ae11363f14dca74ea3",
+      "members": 5,
+      "regular_files": 5,
+      "expanded_bytes": 1390916,
+      "crc_verified": true,
+      "path_duplicate_symlink_encryption_size_checks_passed": true,
+      "extracted_manifest_sha256": "640a5ca62c6093b08a16a0737845184d808042ba6fd16fa2e6720c1f34137671",
+      "output": "/workspace/work/da-caller-015-dec02/c055-ci/tested"
+    },
+    {
+      "kind": "checks",
+      "artifact_id": 15699506907,
+      "archive_path": "/workspace/attachments/6d16e632-4a36-4338-bfd2-015aeb81702e/c055-checks.zip",
+      "archive_bytes": 180863,
+      "archive_sha256": "3047e20bcd342bf60257163ab7ef0d57ffd39c94e70e6d98410b1bb0d22e96e0",
+      "members": 109,
+      "regular_files": 109,
+      "expanded_bytes": 618565,
+      "crc_verified": true,
+      "path_duplicate_symlink_encryption_size_checks_passed": true,
+      "extracted_manifest_sha256": "28d172a1fcf9499ab48ca239eaaacaa02422fdfaf9e08239502aea9304529606",
+      "output": "/workspace/work/da-caller-015-dec02/c055-ci/checks"
+    },
+    {
+      "kind": "ui",
+      "artifact_id": 15698924713,
+      "archive_path": "/workspace/attachments/6865c4b8-8aa2-4612-85b8-991d5e4a367a/c055-ui.zip",
+      "archive_bytes": 22039472,
+      "archive_sha256": "273b7760a50c7bd5362c18a98e7b86eac657fda6656b75f81162438be00bb74f",
+      "members": 540,
+      "regular_files": 540,
+      "expanded_bytes": 34662057,
+      "crc_verified": true,
+      "path_duplicate_symlink_encryption_size_checks_passed": true,
+      "extracted_manifest_sha256": "6160f64cca2d55110de9dd23910ed631a8be6a139c1a0cfd4ebb3f85c235c761",
+      "output": "/workspace/work/da-caller-015-dec02/c055-ci/ui"
+    }
+  ],
+  "actual_host": {
+    "tests": 523,
+    "classes": 48,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "synthetic_model_store_host_cases": 29
+  },
+  "actual_native_main": {
+    "tests": 44,
+    "classes": 13,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "ci_tooling": {
+    "signing-tests.txt": {
+      "tests": 154,
+      "seconds": 24.749,
+      "sha256": "2fe98d22c1ea7907d222c74c152b961e5363251f430cca4cd5e3fe685fab0fb4",
+      "passed": true
+    },
+    "business-data-tests.txt": {
+      "tests": 68,
+      "seconds": 0.337,
+      "sha256": "bbeac30a5a2258e0cb3cb4aecf7afdeb59f2a91a1fe974f651f0f0d36f7600b7",
+      "passed": true
+    }
+  },
+  "lint": {
+    "errors": 0,
+    "warnings": 19
+  },
+  "actual_restarted_denied_native_cases": 1,
+  "permission_uid_package_appops_restoration_verified": true,
+  "all_nine_gates_replayed_and_authentic_report_equal": true,
+  "functional_png_files": 282,
+  "native_call_bar_automatic_summary": {
+    "frames": 101,
+    "native_navigation_glyphs_each": 3,
+    "minimum_measured_navigation_pixels": 328,
+    "minimum_measured_status_pixels": 252,
+    "automatic_pixel_proof_only": true,
+    "human_visual_approval": false
+  },
+  "actual_sdk_apks": {
+    "tested-baseline": {
+      "bytes": 1386397,
+      "sha256": "a7102c040ba144fb946bbe173e0fade746e852b23b4988fe74ed39b445cb803c",
+      "application_id": "com.dacaller.app",
+      "version_code": 24,
+      "version_name": "0.15.0",
+      "certificate_sha256": "c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe",
+      "actual_sdk_signature_verified": true,
+      "signers": 1,
+      "rsa_bits": 3072,
+      "no_internet_permission": true
+    },
+    "installed-baseline": {
+      "bytes": 1386397,
+      "sha256": "a7102c040ba144fb946bbe173e0fade746e852b23b4988fe74ed39b445cb803c",
+      "application_id": "com.dacaller.app",
+      "version_code": 24,
+      "version_name": "0.15.0",
+      "certificate_sha256": "c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe",
+      "actual_sdk_signature_verified": true,
+      "signers": 1,
+      "rsa_bits": 3072,
+      "no_internet_permission": true
+    },
+    "candidate": {
+      "bytes": 1386413,
+      "sha256": "1eb2f89f51bffd9144c9d6519bb54f316465f25c8eba87b973777ba2afa52c12",
+      "application_id": "com.dacaller.app",
+      "version_code": 25,
+      "version_name": "0.15.0-upgrade.test.1",
+      "certificate_sha256": "c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe",
+      "actual_sdk_signature_verified": true,
+      "signers": 1,
+      "rsa_bits": 3072,
+      "no_internet_permission": true
+    },
+    "installed-candidate": {
+      "bytes": 1386413,
+      "sha256": "1eb2f89f51bffd9144c9d6519bb54f316465f25c8eba87b973777ba2afa52c12",
+      "application_id": "com.dacaller.app",
+      "version_code": 25,
+      "version_name": "0.15.0-upgrade.test.1",
+      "certificate_sha256": "c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe",
+      "actual_sdk_signature_verified": true,
+      "signers": 1,
+      "rsa_bits": 3072,
+      "no_internet_permission": true
+    },
+    "limits": {
+      "owner_independent_backup_confirmed": false,
+      "full_visual_review_verified": false,
+      "publication_allowed": false,
+      "physical_device_verified": false,
+      "future_016_verified": false,
+      "old_014_upgrade_verified": false
+    }
+  },
+  "tested_baseline_and_installed_bytes_equal": true,
+  "candidate_and_installed_bytes_equal": true,
+  "actual_same_key_code24_to_test_only_code25_install_r_verified": true,
+  "exact_test_data_uid_preservation_and_owned_cleanup_verified": true,
+  "preserved_fixture_sha256": "f2ff7e687025c206744f9144d5563b7e51c8ac81b954fcc791fa88749a4acbee",
+  "source_bound_permanent_signing_helper_replay_passed": true,
+  "raw_protocols_and_dumps_reparsed": true,
+  "full_visual_review_verified": false,
+  "owner_independent_backup_confirmed": false,
+  "physical_device_verified": false,
+  "future_016_verified": false,
+  "old_014_upgrade_verified": false,
+  "publication_allowed": false,
+  "new_build_or_native_execution_performed_by_auditor": false,
+  "model_ui_saf_engine_inference_verified": false,
+  "limitations": [
+    "CI execution was audited; no new build/emulator/device execution was performed by this audit.",
+    "282 PNGs and101 call-bar checks passed automated source-bound gates; these bytes have not received a fresh full human visual review here.",
+    "523 host cases include29 synthetic external-model storage tests; they do not establish SAF, model-manager UI, engine/model inference, Hebrew accuracy or8GB performance.",
+    "Code25 is only0.15.0-upgrade.test.1; no future0.16 or0.14 update compatibility was tested.",
+    "Owner-independent private signing backup and final publication approval remain unconfirmed."
+  ],
+  "report_sha256": {
+    "archive-audit.json": "c23685d9e6b257132a9a9e2e2386559478a008c40eebdefaf73145b4102e2184",
+    "junit-tooling-lint-audit.json": "4bc87552ad4c6bcaf52808c56fe9b0f018dcf0098e276ef86bf70a2c72d4b1c2",
+    "independent-nine-gate-replay.json": "94792364935c0ee837c258e3d7142a257cda4fa074705b2e95aa78f5f52e4f64",
+    "independent-sdk-apk-audit.json": "552b7bffe1d2fa950673429c53f0e8ff7e093208558356450145795eebf31e51",
+    "independent-runtime-upgrade-audit.json": "c6c7d6b4301918e569cf754689d0ef27a5d7136bd872e8c883050b964faaaf8d",
+    "independent-source-signing-context.json": "56857032339818bdc0fc7b0690232676a222c674a7c7d3f7e53951bd9f419b1a"
+  }
+}

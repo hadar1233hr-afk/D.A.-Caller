@@ -1,0 +1,26 @@
+{
+  "actual_replay_matches_original": true,
+  "source_sha": "db4b5438091223c50646811394fbf03d9d1e2791",
+  "app_tree": "320fe4f82ade08faf0d310234b033114a800225f",
+  "run_id": "47020354420",
+  "native_main": {
+    "tests": 44,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "files_sha256": {
+      "connected/debug/TEST-emulator-5554 - 13-_app-.xml": "d8601f4e5a7495cd046b80052911c0218e4c4d17b6dc5fdce80635052436912e"
+    }
+  },
+  "runtime_restarted": {
+    "class": "com.dacaller.app.LocalAssistantIntegrationTest",
+    "method": "testAssistantEffectivePermissionRevocationAndRuntimeDeniedPhase",
+    "tests": 1,
+    "raw_sha256": "9b7a6181d579b72b1fe14bc8943b2857b176281d67efcbe129f4e2849ab23132",
+    "method_of_validation": "Verbatim native InstrumentationTestRunner statuses; no synthesized JUnit"
+  },
+  "actual_png_count": 282,
+  "independent_contrast_frame_count": 101,
+  "original_report_sha256": "cf3ee68ab25722e50ac18c1f6a73e0ebb7d26bc68f1f267ab9b144c4c7b4c94e",
+  "full_visual_review": "PENDING_SEPARATE_ACTUAL_ORIGINAL_FRAME_REVIEW"
+}

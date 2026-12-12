@@ -1,0 +1,34 @@
+{
+  "source_sha": "db4b5438091223c50646811394fbf03d9d1e2791",
+  "app_tree": "320fe4f82ade08faf0d310234b033114a800225f",
+  "run_id": 47020354420,
+  "raw_phases_and_preservation_revalidated": true,
+  "actual_install_r_log_success": true,
+  "exact_installed_apk_bytes_match": true,
+  "signers": [
+    {
+      "label": "baseline",
+      "sha256": "aba0e12c699fc08e0788afd44c6d89fcceced36cd0efd3771e2f6bb500e99922",
+      "bytes": 1386325,
+      "certificate_sha256": "c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe",
+      "version_code": 24,
+      "version_name": "0.15.0"
+    },
+    {
+      "label": "candidate",
+      "sha256": "e38351a2115ded8f29116ad932c91c7cf36da0f45ffe19044da039cdb0a2b371",
+      "bytes": 1386297,
+      "certificate_sha256": "c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe",
+      "version_code": 25,
+      "version_name": "0.15.0-upgrade.test.1"
+    }
+  ],
+  "preserved_fixture_sha256": "0aafedeea711925289962369b5fd39362a09e56809fbafd129c6ccfb3945ad2c",
+  "fixture_cleanup_revalidated": true,
+  "owner_backup_confirmed": false,
+  "future_016_tested": false,
+  "old_014_upgrade_tested": false,
+  "physical_device_verified": false,
+  "model_file_retention_tested": false,
+  "publication_allowed": false
+}

@@ -1,0 +1,237 @@
+{
+  "host": {
+    "tests": 523,
+    "classes": 48,
+    "files": 48,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "file_sha256": {
+      "TEST-com.dacaller.app.AppAppearanceTest.xml": {
+        "tests": 8,
+        "sha256": "d335593b7e5c30ce9a1cfc654928099be20e609144c6ccff8823ba430545cc56"
+      },
+      "TEST-com.dacaller.app.AppIconsArtworkTest.xml": {
+        "tests": 2,
+        "sha256": "4916dbc8b751e0d1cd6a514478618deb904feef251b32a9ae68bbb5a21b712c6"
+      },
+      "TEST-com.dacaller.app.AppIconsTest.xml": {
+        "tests": 16,
+        "sha256": "c7127b2b04323c8e09215d3524f65f9e59f3729f2d34d79780436d2b255a3c97"
+      },
+      "TEST-com.dacaller.app.ArchiveActivityTest.xml": {
+        "tests": 8,
+        "sha256": "622f0f8317900146443ac10d1a1b54c168dda3a28a4833ec65cba15d684bac17"
+      },
+      "TEST-com.dacaller.app.ArchiveContactsTest.xml": {
+        "tests": 6,
+        "sha256": "2540b335b8e835ed7311c70a0ede574004293dd5bb4b8d8e0d7527342c4a83a0"
+      },
+      "TEST-com.dacaller.app.AvatarShapesTest.xml": {
+        "tests": 4,
+        "sha256": "3a94270fae967aa09db356221be1b16340806f890fff0b72da728a4249f95cb8"
+      },
+      "TEST-com.dacaller.app.BusinessDirectoryTest.xml": {
+        "tests": 18,
+        "sha256": "1d728717e4bb560986ac803c116d25cf0141e09d8f07af8e56f1d9324d9928b8"
+      },
+      "TEST-com.dacaller.app.BusinessDirectoryViewTest.xml": {
+        "tests": 15,
+        "sha256": "59d700896136fd025cb8278004f282bf8ee75a21eadc4d783d6276ea91cfc523"
+      },
+      "TEST-com.dacaller.app.CallArchiveTest.xml": {
+        "tests": 10,
+        "sha256": "5a6ae98da201e8bf3bf3846690afff3c47bf8a4814cf2c97dcfeb11b67c77354"
+      },
+      "TEST-com.dacaller.app.CallAudioRoutesTest.xml": {
+        "tests": 17,
+        "sha256": "3c280e9b9c2a8a88b07aab296040ca983e20ef0239fbd463f1a20bd49d877424"
+      },
+      "TEST-com.dacaller.app.CallHistoryTest.xml": {
+        "tests": 6,
+        "sha256": "9ff4a05bb9a9adbe38175a3a99e6c0799b13c9803af1ea1f2dafccacc4513c11"
+      },
+      "TEST-com.dacaller.app.CallIslandControllerTest.xml": {
+        "tests": 18,
+        "sha256": "41547eabec323c2442c3e07905c38a4a9b4bfa802ddb9dc286a5cdb842f1f612"
+      },
+      "TEST-com.dacaller.app.CallIslandOverlayTest.xml": {
+        "tests": 15,
+        "sha256": "1b3825a87855b56486c29a1a7b158b46d46d2106f74509878d31b9e8aa47e097"
+      },
+      "TEST-com.dacaller.app.CallIslandPositionTest.xml": {
+        "tests": 4,
+        "sha256": "691282a38fcaa9ead5423b240711587179d0a735f809f5dc05038f522e0b1231"
+      },
+      "TEST-com.dacaller.app.CallIslandSessionTest.xml": {
+        "tests": 14,
+        "sha256": "234ecbe31dcc463ab57278196145c6995da0f3bd03c700697fe70e5c5d088bf8"
+      },
+      "TEST-com.dacaller.app.CallIslandSettingsActivityTest.xml": {
+        "tests": 10,
+        "sha256": "36d56b88afe3fba462d41c8097847fa593204b066c08e98fa0d0b6067af9bc02"
+      },
+      "TEST-com.dacaller.app.CallIslandViewTest.xml": {
+        "tests": 14,
+        "sha256": "23176aeb076f8818b59af6503d64f4f42dc8d68c0a82abfe418708305cf4fa34"
+      },
+      "TEST-com.dacaller.app.CallLauncherTest.xml": {
+        "tests": 4,
+        "sha256": "df21c8b5d783689835cd5f6b18f66e7271981cc3f22baa66a7327ea2990ad0d9"
+      },
+      "TEST-com.dacaller.app.CallLayoutsTest.xml": {
+        "tests": 4,
+        "sha256": "ff01804ea09343151ad894df20043c61afb167d347f83654e8cd5cc09061e195"
+      },
+      "TEST-com.dacaller.app.CallNotificationsTest.xml": {
+        "tests": 18,
+        "sha256": "e29ccfcaa8e64e73da4ffd9a4bf11bbe71ca058e7b9d719d6d7a470660ae803d"
+      },
+      "TEST-com.dacaller.app.CallReturnNavigationTest.xml": {
+        "tests": 16,
+        "sha256": "a6f5bbe497689c9fe1eda56aea0907cb6532e681d939b1415a68bfeaa848c2e5"
+      },
+      "TEST-com.dacaller.app.CallScreenActivityTest.xml": {
+        "tests": 19,
+        "sha256": "9943e8bda1ecf99e28e52482fd9b48c5b5562e6bc4a75128a2fdac1bcd62dbe1"
+      },
+      "TEST-com.dacaller.app.CallScreenAppearanceTest.xml": {
+        "tests": 5,
+        "sha256": "225bdd6732b5e094b6682b0f492bffd9fcf66ad5e3342052e70364f1fb7c651e"
+      },
+      "TEST-com.dacaller.app.CallThemesContrastTest.xml": {
+        "tests": 1,
+        "sha256": "2040092f7bdc59608671a3c0b681b4c6a25342602b23da33e1290f3063fd63a7"
+      },
+      "TEST-com.dacaller.app.CallbackReminderModelTest.xml": {
+        "tests": 18,
+        "sha256": "3b6053d43ab66a9ba3e0d4d03c33bfd55f9cf170719955f81643ca355a9f4419"
+      },
+      "TEST-com.dacaller.app.CallbackReminderTest.xml": {
+        "tests": 28,
+        "sha256": "e5dc14146387d94b49b1bc40abc46431261845b20f136c206038564ac789ccd5"
+      },
+      "TEST-com.dacaller.app.ContactDataTest.xml": {
+        "tests": 9,
+        "sha256": "c1d214db59e9a01c693eaddacf7a5b7ef242bd6234a996dee6b08cacd135697f"
+      },
+      "TEST-com.dacaller.app.ContactPhotosTest.xml": {
+        "tests": 4,
+        "sha256": "d6d9c9d89cd116965ad711392b2c8ba9c0ec0604dd134aaed2eaac245d635efb"
+      },
+      "TEST-com.dacaller.app.ContactScrollRestoreTest.xml": {
+        "tests": 6,
+        "sha256": "5cf7ee87bfae3e8d22b09ecb5eb8907d0d3f68389ea9a1d8a6af35ed78b2f39a"
+      },
+      "TEST-com.dacaller.app.ContactsBusinessChipTest.xml": {
+        "tests": 4,
+        "sha256": "db74c215fdca69af5de29484ecd9c69c605e5cd040d475b83409c7c33cc0489d"
+      },
+      "TEST-com.dacaller.app.ExternalModelStoreTest.xml": {
+        "tests": 29,
+        "sha256": "501e9e4927c3c1e17046a29e3a9fce967a80bd0d0cd8ddaba277176ee0500bbe"
+      },
+      "TEST-com.dacaller.app.FastPagesTouchTest.xml": {
+        "tests": 17,
+        "sha256": "c2431da4a84496682312a00cc8d45a19c7c13248d683014f40e3069117e026d9"
+      },
+      "TEST-com.dacaller.app.FavoritesPresentationTest.xml": {
+        "tests": 10,
+        "sha256": "b959970bdc45895ceba7e29f8eeef044ff652058a50559efa90e9dfebcfa8683"
+      },
+      "TEST-com.dacaller.app.IncomingGestureTest.xml": {
+        "tests": 3,
+        "sha256": "7941c850a8640409f8e6b23c3f4c7def65d55f49291b13d1f7845f86bd7e9bfc"
+      },
+      "TEST-com.dacaller.app.LocalAssistantDialogTest.xml": {
+        "tests": 13,
+        "sha256": "b740bbc8878c413cdf8ced72cf9709eb5327c8f08cf24150819815459012e2fc"
+      },
+      "TEST-com.dacaller.app.LocalAssistantTest.xml": {
+        "tests": 10,
+        "sha256": "bb83e4295611479e1fb27012b44a1539f566d8c8d5d701217156f63d851ed066"
+      },
+      "TEST-com.dacaller.app.MainActivityRegressionTest.xml": {
+        "tests": 12,
+        "sha256": "e6ac00e115e10c63df1c184178784b3712eedc63de58889824b8f5366dbba003"
+      },
+      "TEST-com.dacaller.app.MainIslandSpaceTest.xml": {
+        "tests": 5,
+        "sha256": "183372471a97393d3647483a31134ea80b525897c8ac5b62fa97f184debac17e"
+      },
+      "TEST-com.dacaller.app.MissedCallNotificationsTest.xml": {
+        "tests": 21,
+        "sha256": "2d6deba6529d2a5a4c69fe3e0062f68ee99518668627dc3962b45740f34f25f4"
+      },
+      "TEST-com.dacaller.app.NativeContactsTest.xml": {
+        "tests": 3,
+        "sha256": "b2e7377f63d1078ddfe000d4cdf1ada8f277b51cda3ac01bf2ff9eede47678eb"
+      },
+      "TEST-com.dacaller.app.NexPaletteTest.xml": {
+        "tests": 2,
+        "sha256": "6f47e085b7d3b55ee2722478f10de266e7ba9daee6ec434c42fb3219b85ab15d"
+      },
+      "TEST-com.dacaller.app.PhoneSessionServiceTest.xml": {
+        "tests": 9,
+        "sha256": "335c988019096126f04612e98b33c9671e9e2ca94f997855ca3cb9994b4c1e87"
+      },
+      "TEST-com.dacaller.app.RecentInlinePresentationTest.xml": {
+        "tests": 13,
+        "sha256": "1a2134f7c682b7dbcdcc752f7210e71f46487a62bd20154a6fd33b5f8189fdc2"
+      },
+      "TEST-com.dacaller.app.SettingsArchiveBackupTest.xml": {
+        "tests": 17,
+        "sha256": "03ae9498d3c50a4c5547fe37edafa04c20f8ea9ca9d508b72245ad93e07e22bf"
+      },
+      "TEST-com.dacaller.app.SettingsBackupActivityTest.xml": {
+        "tests": 7,
+        "sha256": "7b2d893ef3fe256a4a0278c98f91a1af9901721680fa41aaca01e3a359720389"
+      },
+      "TEST-com.dacaller.app.SettingsBackupTest.xml": {
+        "tests": 15,
+        "sha256": "2db92db04bc647ee1544e32115d07b5733997cb1b33807c5e9f90f8698a9b6aa"
+      },
+      "TEST-com.dacaller.app.SettingsScreenTest.xml": {
+        "tests": 6,
+        "sha256": "c9603bed800aacd8a5cfed1aa53e15cce0f24f3c526277d9ac53798dc31c12aa"
+      },
+      "TEST-com.dacaller.app.WidgetSupportTest.xml": {
+        "tests": 10,
+        "sha256": "41a34b36303dd5f661ee27d77fe03e733451f7c302693044926725399bc03452"
+      }
+    }
+  },
+  "native_main": {
+    "tests": 44,
+    "classes": 13,
+    "files": 1,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "file_sha256": {
+      "connected/debug/TEST-emulator-5554 - 13-_app-.xml": {
+        "tests": 44,
+        "sha256": "7e0f875128350b6a1aa2ba3f51f5312581271f1e8c229b08d472e0856444a7a4"
+      }
+    }
+  },
+  "png_files": 282,
+  "lint": {
+    "errors": 0,
+    "warnings": 19
+  },
+  "tooling": {
+    "signing-tests.txt": {
+      "tests": 154,
+      "seconds": 24.749,
+      "sha256": "2fe98d22c1ea7907d222c74c152b961e5363251f430cca4cd5e3fe685fab0fb4",
+      "passed": true
+    },
+    "business-data-tests.txt": {
+      "tests": 68,
+      "seconds": 0.337,
+      "sha256": "bbeac30a5a2258e0cb3cb4aecf7afdeb59f2a91a1fe974f651f0f0d36f7600b7",
+      "passed": true
+    }
+  }
+}

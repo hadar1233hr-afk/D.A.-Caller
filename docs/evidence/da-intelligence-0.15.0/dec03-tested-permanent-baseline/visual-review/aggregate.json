@@ -1,0 +1,1736 @@
+{
+  "source_sha": "db4b5438091223c50646811394fbf03d9d1e2791",
+  "app_tree": "320fe4f82ade08faf0d310234b033114a800225f",
+  "workflow_run_id": 47020354420,
+  "full_actual_original_frame_review_completed": true,
+  "reviewed": 282,
+  "app_content_pass": 282,
+  "pass_without_caveat": 276,
+  "app_content_pass_with_platform_chrome_caveat": 6,
+  "app_content_fail": 0,
+  "incomplete": 0,
+  "unreviewed": 0,
+  "full_visual_approval": false,
+  "platform_os_chrome_approval": false,
+  "caveat": "Six Android notification-shade captures show white native navigation glyphs on pale stock SystemUI background; notification content/actions pass. Root independently viewed one. No app cause inferred or blanket visual GO.",
+  "prior_app_native_bar_defect_fixed": true,
+  "prior_denied_feedback_capture_completed": true,
+  "publication_allowed": false,
+  "owner_independent_backup_confirmed": false,
+  "reports": [
+    {
+      "file": "result-1.json",
+      "sha256": "498edf26eab400207d668c0cfb0717cee40f21d0aaa4aa121f75243c850394d6"
+    },
+    {
+      "file": "result-2.json",
+      "sha256": "1ecf0d227fb7c6d9afca3c4fdb11ff3c9f906b60f8e0601673643d97fb2b08a6"
+    },
+    {
+      "file": "result-3.json",
+      "sha256": "6d409084f16c74088217ecc7c52828208e5a6a5f987a4b85f48b131940fc42bc"
+    },
+    {
+      "file": "result-4.json",
+      "sha256": "5691c26a8d7e71189daa7831b2e7d67d9c947807e04f53a28d9010ea43ccfeb1"
+    },
+    {
+      "file": "result-assistant.json",
+      "sha256": "076bb138f0dd704958aa336c62bb282ce64923e0deb835e78e7851c1e2dd3966"
+    }
+  ],
+  "frames": [
+    {
+      "name": "modern-archive-merged.png",
+      "sha256": "9c45c16209c00d2ab8d227bf7def79c92b0e950fa18ccf20d65fad280bfbb703",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-archive-restore-off.png",
+      "sha256": "8748ab7d0168a3694d416e161be960444a535f0abbf4050f4ba34c5351fccdb8",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-archive-restore-on.png",
+      "sha256": "500bc44d369e915057b595850ab24a9a86b08511115fc3faa040c55cfe48667b",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-backup-options-off.png",
+      "sha256": "46c90f99df89d320d271ace5d97daf1e031596bd5e37eb0b4589acb810c4bd22",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-backup-options-on.png",
+      "sha256": "357598f2263cb68a38f50523174415643a40e4e6b98d9e6d60c49a82b5e73b28",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-bottom-dialpad-dark-he.png",
+      "sha256": "3e5367565cccf615c8b2c4f7258c6c41b4077a9513afadc046095a2593684a6f",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-bottom-dialpad-light-en.png",
+      "sha256": "25f1f8f96c8e3cb86a43ecc8d961233a4ef72860931e149065913b1dab4f23cb",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-icons-all-nine-dark-he.png",
+      "sha256": "84713833892790a6cdd7d08c5ecb083eb506ef1da87f8c5fb632a075b570d44d",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-icons-all-nine-light-en.png",
+      "sha256": "e54a5510fd9a81bc432e0fe52df2c4f17f068f79271e499ec0b17108cdb4d23d",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-island-below-inapp.png",
+      "sha256": "4db42e1b35efb2f260857df249d9ec13c4f6a83dee180d026fb629be9396a7d0",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-island-composition-background.png",
+      "sha256": "d42ebbd5620efcfd6fb1d4c133682c4a0b57833ed4f827e82c071b5d573496b0",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-island-dragged.png",
+      "sha256": "8a845c30a2968db191c82908a3074078a9045eb283db7d3b125605da40926996",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-island-hide-home.png",
+      "sha256": "73734ea71aac311968f7eed8bad5183ce32476c73009bda0de2135462456e226",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-island-new-call-shown.png",
+      "sha256": "edd95e7676131c0f8c868ea507041a355764f87d3f3d51c3906c813786d0c7a9",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-island-opacity-0.png",
+      "sha256": "23664b5be4428c8e539d57665d56ebe5a3358d2bc26638a063ab2c08627d69fe",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-island-opacity-100.png",
+      "sha256": "e7c99721f75030d8509908b17f1feabfb488bb6039041b1a597365dd7bca582b",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-island-opacity-35.png",
+      "sha256": "79097b0f0555da7fae818b1a8e552de5e7110913ccb3d95295284989b883dc06",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-island-restore-home.png",
+      "sha256": "067f7a09086008af567c417ead7899554fe22169ac98064a4629b7e476dd7a60",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-island-status-external.png",
+      "sha256": "557896016c351c621cf1897b4c9b39e5870bdaa364a9709b7f98b90823b84f45",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-island-status-inapp.png",
+      "sha256": "4b8557fb085ffb8deba1ae81d11828f228bb0d99c7b370481cad65e81fb17836",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-nex-island-active-he.png",
+      "sha256": "6a9abb95989f13f930816b145df2adb1a4d0634add7d57904920adeb1feb4d7b",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-nex-widget-amoled-en.png",
+      "sha256": "ba1a9eb8161a73caf2e0b2b6c168700b0b8755ac1a2eb0c094591ce74b391854",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-nex-widget-light-he.png",
+      "sha256": "53ba75fad8fb578dd94ddcff7845d07e05456894dbe5247ed7524740373764fe",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-recents-inline-dark-he.png",
+      "sha256": "c897218c0d1f60745cfcf5e2b87b3abdf0cc8dcaa6a7efe09c1d1d783f7de650",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-recents-inline-light-en.png",
+      "sha256": "acb87a4cf6f50723f86584023a1c1bb81153c509bd85758e169f7bf219e1a433",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-wine-controls-dark-he.png",
+      "sha256": "e727cf6bc982dae8bf5a23d1f7f8654e770277d54c86d53a0f85591b82d93f47",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "modern-wine-controls-light-en.png",
+      "sha256": "44f20077156ae7e6f4eb358c4cd431f878d3b1784f1ab80acab9b6f200076bf3",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "business-detail.png",
+      "sha256": "91adb638d31f0af52f0fcc7223ff29853ad76f7b8db2ecbc95278bc6d51173d6",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "business-search.png",
+      "sha256": "1f96b104acd5b57c7b28b536cb151e43b84fbbf6211e0427d06f894387253e8f",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "business-tab-dark.png",
+      "sha256": "42e67b9f08a46c65c11b42b3812aedcfdbab1df5096d5ee0ec0ec017865d6a5d",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "business-tab-light.png",
+      "sha256": "cacf563a9022cc90551e4368a5cca6c6e261af7e166cd30bcb551b1aada30290",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-emerald-dark-audio-largefont.png",
+      "sha256": "1ed03739ba21dd5c893990ac46886492f9978855f405bd9d427f96516fad8739",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-emerald-dark-audio-longname-en.png",
+      "sha256": "6e94bc141138ce67f8790f64169aadce1517b33f16914a19b4dbd1d982f5e33d",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-emerald-dark-audio-longname-he.png",
+      "sha256": "fb08f2222999f3badbb83fd79b20535b5df6d96d263ee69740a291ea7f4596ae",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-emerald-dark-audio-standard.png",
+      "sha256": "082a1487b92d0e02d6467b0d1c53efffaf51cf98bd755442c353d9942ed7d497",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-emerald-dark-keypad-largefont.png",
+      "sha256": "c75b26896ded101af3760d396ab67fd0f8b1b35df79f05524213397674839bdb",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-emerald-dark-keypad-standard.png",
+      "sha256": "66a3274cfc2599865250e0391b9e304d0300e628d030dc192f93663b22a14d5b",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-emerald-dark-more-largefont.png",
+      "sha256": "bf9d8cb9d9cda693454e0b290515b74cb25a40d2b051a27f37e29a60409d6c14",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-emerald-dark-more-standard.png",
+      "sha256": "b8f4240c6ec4a1d2b85c0619a866fae6eb2c66abd409ae79b0c347948d754c2e",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-emerald-dark-normal-largefont.png",
+      "sha256": "ae75d41534e8d73783dd9a356ea8dd1d21536308442260eb875c8635d9466699",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-emerald-dark-normal-longname-en.png",
+      "sha256": "deddb009f12087ba82413a0c6cb2cde786638c2bc078b0010389394952f3b424",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-emerald-dark-normal-longname-he.png",
+      "sha256": "8e448874b95aa88eb066838ed5dd79fa0b17d0ecb960b36f5ebdec4ac74ebd8c",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-emerald-dark-normal-standard.png",
+      "sha256": "79cb692145858fa421d7549306029d5a094d59517df0380f9fe27977f28f99c3",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-emerald-light-audio-largefont.png",
+      "sha256": "edb6bb3b0c8a99ba87d8cbc4c6b71591bdba90cb65c21fc351c8c8ae64619408",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-emerald-light-audio-standard.png",
+      "sha256": "29ec07f703d2c21753523a69e87141edca7d301a312d424ba09a14a7002f6363",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-emerald-light-keypad-largefont.png",
+      "sha256": "73bb5e3912c5b399e02d76beac73ab908c3b078ae4c31d0c8850b45fb49005a1",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-emerald-light-keypad-standard.png",
+      "sha256": "9e34de364b42416460f7a53a302408fc3efd05b76e96ab90eb14669c8bb13f07",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-emerald-light-more-largefont.png",
+      "sha256": "01e11863f9f1c599c0121bbb59b8d1e2f3f1d614c151706d5351f586e2e5b04c",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-emerald-light-more-standard.png",
+      "sha256": "2dfd268c61253fcbdcbfc78341ded797412f8953fb3fbcb67d5955888cc2342c",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-emerald-light-normal-largefont.png",
+      "sha256": "e6c7d314f0d6cc0c90daf3c202dff41583cbdcfa13539eca86bbb86eca136931",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-emerald-light-normal-standard.png",
+      "sha256": "8a7ca9cf9d4fe562ec177b552f75a5d8daeccc1ae4f4afdac224eee8d9083607",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-frost-dark-audio-largefont.png",
+      "sha256": "6cebb746410f6433499fd25c8ad82d053dbb23c41906cb3ac778a16a81104c36",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-frost-dark-audio-longname-en.png",
+      "sha256": "5df3cf8e36fc70ebbf80facb47ab69702e4e70681122adc9e8ff436d09d6193b",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-frost-dark-audio-longname-he.png",
+      "sha256": "10551ee39f21b12d68f71982489624b659b6fce8648ec9fed59e7461212add07",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-frost-dark-audio-standard.png",
+      "sha256": "c6e2d2970e66d044855b289cee081c6d14e6d08ee292730c1dffaf4b42a99d2f",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-frost-dark-keypad-largefont.png",
+      "sha256": "b75f0e6e5d889d9efcbab1fc69c5837fffba776e87b932144d23b7e0809919b4",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-frost-dark-keypad-standard.png",
+      "sha256": "808bc150a2983eeb6f37d6eec14b1d7525389252bfa00e522a989648b4485590",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-frost-dark-more-largefont.png",
+      "sha256": "52b5398503a66b77f130d41fe9adc411ee92a09244f19b63873d7696eb46c36f",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-frost-dark-more-standard.png",
+      "sha256": "b0d8879da29372d64d9a119107590fc577f2b2fb272461a5dc745206ccd4841d",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-frost-dark-normal-largefont.png",
+      "sha256": "512ccadf106d56420a8d6616316d7e4c2049675163975bd054d2a6176c4c12a0",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-frost-dark-normal-longname-en.png",
+      "sha256": "ec93b635ea27c9887392a3bad8e71ebab9893f98b8adff4739b889bfcd8f5a12",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-frost-dark-normal-longname-he.png",
+      "sha256": "9c1f19f0d5511bc8568106e9ccc13c772e2a089694e1fbfa2ff85cba92aef933",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-frost-dark-normal-standard.png",
+      "sha256": "f91d91951d7d872ee263b2da9dbf7d7d560338f8020d99d9c306c80e28710b2b",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-frost-light-audio-largefont.png",
+      "sha256": "9bcb8ac7fce85bc9f76e4bf6845e8d15d5d53eb959b9895f513d66401122069a",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-frost-light-audio-standard.png",
+      "sha256": "88aa5ae4a06baea24a1d0929144cb983ff4a801ba8c4c222bba88cd39d912cc6",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-frost-light-keypad-largefont.png",
+      "sha256": "8d18db8553b777c4419a7338ee758c24aad54a6ec1305691d947da328633a943",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-frost-light-keypad-standard.png",
+      "sha256": "0c542763d534bf73dcde7b0ccf5280c09cca66ac0c30756ad9af193b149464ee",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-frost-light-more-largefont.png",
+      "sha256": "b998a94226f0f1d005ae84da7d602e95e3644405498f590ad4537982085bef88",
+      "result": "PASS",
+      "group": "1"
+    },
+    {
+      "name": "call-frost-light-more-standard.png",
+      "sha256": "307a7fe593474ef18e152c8b655d25d93bc3eed530792cefc740cdb2071b1458",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-frost-light-normal-largefont.png",
+      "sha256": "a4fff5f815bcbe388b47b661444cc0529d9e3d84465f846285c874df906517bb",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-frost-light-normal-standard.png",
+      "sha256": "3667d4d578455c1ac690602864322b4325f9a3d5a61648e7f133c83d93eb11d2",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-graphite-dark-audio-largefont.png",
+      "sha256": "674c1bcd594ff1f5be4434fd26a82752749cfc7fb79fcd4f780abd21eaecad8f",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-graphite-dark-audio-longname-en.png",
+      "sha256": "4d3ebedee89fec2b6f3a1819cd606e09e8d5fcc0fad8f43b3915a83afb83ce64",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-graphite-dark-audio-longname-he.png",
+      "sha256": "03a0b5ecf8115ed8128cc4091b72244a82dca4dc01cce4501cbe398aa177bc45",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-graphite-dark-audio-standard.png",
+      "sha256": "8452dd1727436320dca1f3583328f4bd7940abce30bb49ee90c77392f67a9995",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-graphite-dark-keypad-largefont.png",
+      "sha256": "7b0c540e78b03a5cb5da221f3248d0dc19d0517f230efcbac00c01c664b59386",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-graphite-dark-keypad-standard.png",
+      "sha256": "9f77197ff653493812760d0aa39b25910cd1bdbf5ab71a44910b570ca923c5cc",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-graphite-dark-more-largefont.png",
+      "sha256": "a3644c933597e4d2f1df2a92744021045e70c1a95b1d5bf457f75fcf7962a5c9",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-graphite-dark-more-standard.png",
+      "sha256": "b5656798c08d2656f597ed51763bd8cabce3cfd3015e9e0db9f389e74eb2dfd8",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-graphite-dark-normal-largefont.png",
+      "sha256": "ef62f9176f24fb72f9f06929993544f1d07016301fbe9a5053d4159ae71bbeae",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-graphite-dark-normal-longname-en.png",
+      "sha256": "914dfbdd743ba42f59df3267fc23bf0252ea89d8577b8ce925e38ce99228c5be",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-graphite-dark-normal-longname-he.png",
+      "sha256": "c5287688571510a5b5487f97e31a7c1c5d00d97d7d02260e5efde6efa1b71801",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-graphite-dark-normal-standard.png",
+      "sha256": "ec43e4c26ba5b4a3d884fdf90edd3ce19608ae1b19f013e18f38f2c9e8cf4c53",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-graphite-light-audio-largefont.png",
+      "sha256": "826c1f964d9cf7dac91c25b403626c40b97b4b96967eca27f6e1213c69996072",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-graphite-light-audio-standard.png",
+      "sha256": "2545fdb7aff102a7bba7ac27b6da1862e5ac88def4ec039f3b5b21531e86db90",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-graphite-light-keypad-largefont.png",
+      "sha256": "2c54971824e0adaa430002e022945dc8953f1c43ee2af4f0eb31f1c5a9676ce9",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-graphite-light-keypad-standard.png",
+      "sha256": "04aa354536ebcb4a9bc40a958856b56b8e91c33fe8add964339e272018f42eb9",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-graphite-light-more-largefont.png",
+      "sha256": "cd96ee92e8d47ad4961d82ae34178930ef3abb8e2e878d31e1c1739022cf24aa",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-graphite-light-more-standard.png",
+      "sha256": "007181acb66a9437690e44b4ebc500142d275f590fa8e67b9294f7f3b2cf5b93",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-graphite-light-normal-largefont.png",
+      "sha256": "14f5c16ce671d4e08f21d49f521ffb6c4cfa391cbb75af08212ba5715e24ab52",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-graphite-light-normal-standard.png",
+      "sha256": "17793b05087e6e8d432b0264d6d33dc9de6cb834a31ea068481f91e4b1014ba4",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-integration-notification-active-private-en.png",
+      "sha256": "fbd3b4305d543c8aa2902ec0d9d92f763cfc461b2d075917be16eee4a764e3e5",
+      "result": "APP_CONTENT_PASS_WITH_PLATFORM_CHROME_CAVEAT",
+      "group": "2"
+    },
+    {
+      "name": "call-integration-notification-active-private-he.png",
+      "sha256": "bb919e024e437141a4260a40ae4ba3cc7d4d9200766b10b2e75671a02780e072",
+      "result": "APP_CONTENT_PASS_WITH_PLATFORM_CHROME_CAVEAT",
+      "group": "2"
+    },
+    {
+      "name": "call-integration-notification-active-speaker-en.png",
+      "sha256": "c2d30705cf04ecede53f911dab07299502fcf276a78fb47a5cda90d4de1eae27",
+      "result": "APP_CONTENT_PASS_WITH_PLATFORM_CHROME_CAVEAT",
+      "group": "2"
+    },
+    {
+      "name": "call-integration-notification-active-speaker-he.png",
+      "sha256": "fe3d80994130822b716858ab27d6e19fea7d2b7f6d96b4d805ebcc177e051360",
+      "result": "APP_CONTENT_PASS_WITH_PLATFORM_CHROME_CAVEAT",
+      "group": "2"
+    },
+    {
+      "name": "call-integration-notification-incoming-he.png",
+      "sha256": "1be7cb2762b6fa757c672c4316757c1fbfcff12cf160cf53a4fd96d3bdf44132",
+      "result": "APP_CONTENT_PASS_WITH_PLATFORM_CHROME_CAVEAT",
+      "group": "2"
+    },
+    {
+      "name": "call-integration-notification-outgoing-he.png",
+      "sha256": "1e7de9d5cce0adab3ab26f3f8d7000736fcc39fa938440845ab00f9d70bf8688",
+      "result": "APP_CONTENT_PASS_WITH_PLATFORM_CHROME_CAVEAT",
+      "group": "2"
+    },
+    {
+      "name": "call-integration-return-contacts.png",
+      "sha256": "ff49e512336177ba9cf293a5878851032066bbbc36daccb86cf43cb35e0a7ab4",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-integration-return-settings.png",
+      "sha256": "ac90c893be76090ffb80c3528cd1666191ab7796e0b5c64dd63e9e3fa3f6b9bb",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-ivory-dark-audio-largefont.png",
+      "sha256": "350f27199922574cdb5e7acb47fac7c44957cd131ee9e7305ff7559d2fbbaf24",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-ivory-dark-audio-longname-en.png",
+      "sha256": "c6dd988d700f00983f3ecc94482c0d6521c36421909f154dd55cb4e7df98c922",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-ivory-dark-audio-longname-he.png",
+      "sha256": "2c539f507767a72410ef70bbbd2b356fb1f99745b4c346fda00a86d903ef31b8",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-ivory-dark-audio-standard.png",
+      "sha256": "b99aa79999a08369f5ec688da007bcc1b1b02838238eccc309f4255960e3829d",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-ivory-dark-keypad-largefont.png",
+      "sha256": "23498ac38675a3b14238dbee2b63be1aec64f910352b6b420030b0877d57d67d",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-ivory-dark-keypad-standard.png",
+      "sha256": "5859585d1312fc6d27bd475270f7654aacedec843df6e69cc14a7af732515f7a",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-ivory-dark-more-largefont.png",
+      "sha256": "f97a653cfbf49c0ff5138808f97b40af10819f2059cc361c397f11e8b0666146",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-ivory-dark-more-standard.png",
+      "sha256": "ae3aaae9b4aa768c3e94514d4a50d0726e120803947ee975946490e3299b0a65",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-ivory-dark-normal-largefont.png",
+      "sha256": "3a12e03c05f1708ae587a4a0052297279336f07ccf2771b7944d1a269140ce57",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-ivory-dark-normal-longname-en.png",
+      "sha256": "ceb25fbf7722f43e8a66a3d832cadaf901e851fa5636526caa6a499c1195e9f0",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-ivory-dark-normal-longname-he.png",
+      "sha256": "0c7e0aebbd33f1c8d701f511610590711d74dac5954e6949ca54d5322eef94e5",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-ivory-dark-normal-standard.png",
+      "sha256": "2ebd4333916eb40c1b266cea4451b7b8d8b42877034d3cd7d16bbb7786ed2e17",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-ivory-light-audio-largefont.png",
+      "sha256": "f8ca34cb6a3f79f2d3d6f07e29bd6c543fc4a56aa46d2745866c92255103960d",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-ivory-light-audio-standard.png",
+      "sha256": "731862ae1c5f21ffecb4e4c1d631e69df96eac585c554ad069c16d719266e56f",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-ivory-light-keypad-largefont.png",
+      "sha256": "021611a1ccb95faeda6754e071b8dc5c0b5f7b8af1d7f2dbf0349298826aaca7",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-ivory-light-keypad-standard.png",
+      "sha256": "9e223a69c9790dc7acdeebd11ccabf5ba2ab4242152d5f7e42d152872560e740",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-ivory-light-more-largefont.png",
+      "sha256": "69946c3841c77747a0142bd73da46496ff81c0496ebb08bd14bc2df0cb03139e",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-ivory-light-more-standard.png",
+      "sha256": "8f1dd75389504be7320808664bed953f6f5568b7a959e0f3210c5270e1f4b02c",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-ivory-light-normal-largefont.png",
+      "sha256": "8fc94101e7fc8a1c4d8feee726ee09fa86276b341f7222fb1bd972003ecffe65",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-ivory-light-normal-standard.png",
+      "sha256": "67cb6e89827bd4365459f8a14833b9837729fd98ff5aafa88ac52795064ad8db",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-pixel-dark-audio-largefont.png",
+      "sha256": "c9d9a92ba2aa83856222df8880a471de39c45b79c1683d92d73cfcd97b43ddc6",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-pixel-dark-audio-longname-en.png",
+      "sha256": "aa71af3532eef3f01b08cb6ece0d441a3fea086326f7e238c89f460d937e0d66",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-pixel-dark-audio-longname-he.png",
+      "sha256": "e73d3098f5a50590a7db9d23daaf095fad28d7fa633139fa015e3360c21b9229",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-pixel-dark-audio-standard.png",
+      "sha256": "2de07a8de3380a1daffaa0355ca0ab13a006fbfb82bdba62af4e31308464293f",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-pixel-dark-keypad-largefont.png",
+      "sha256": "9d3d93344e1b13f9dcacce8fdf1bb4e629a8815a27ab61a3c81e4bf72ba274c5",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-pixel-dark-keypad-standard.png",
+      "sha256": "b04da9e791f9a4447558467ce42b983a32c18609500861eda4f5e75b2e25dca0",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-pixel-dark-more-largefont.png",
+      "sha256": "c0bfc26db195de9d7e06c027601d178916b65b2b7b0c4407e3c03c04862f70e6",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-pixel-dark-more-standard.png",
+      "sha256": "eb7fb9d0d40d177b8d69eb38a23528c37170d05a0fbe1184ac27c5fe18b51ad1",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-pixel-dark-normal-largefont.png",
+      "sha256": "cffbf08954691d3186079d2c76efa3c05aba68573e7af441be4e6a59972bd0e8",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-pixel-dark-normal-longname-en.png",
+      "sha256": "3414d7cc47925bcb6426ee9c3fe6e5fd084f3e17b41ece7be3a0ebbd23ec6f5f",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-pixel-dark-normal-longname-he.png",
+      "sha256": "afcaf0d8c6f10140997ca649364093cefe8c3775c34669374a5552de5708eaba",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-pixel-dark-normal-standard.png",
+      "sha256": "8b6e9ab03b9455793a1260a575a6f61a88a99fb67ab277b46f423cb57703a228",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-pixel-light-audio-english-no-bluetooth.png",
+      "sha256": "d2fb503892df3d27baf3fe50290608ade17549b4e1f593062b5325894e54ad3c",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-pixel-light-audio-largefont.png",
+      "sha256": "9e24e42f99b1e5f9140f49629983f01f399c8ea4043d72ba6f50120c75d45e55",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-pixel-light-audio-standard.png",
+      "sha256": "6a71ef0d133ebc0b807e113273293a56cdfd2895f1f7916fecb5f2d31174ef2a",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-pixel-light-keypad-largefont.png",
+      "sha256": "a7f2a1eda9d4c5a58c7cb79276406760bec2997fd087815692c3fb75fc69f9da",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-pixel-light-keypad-standard.png",
+      "sha256": "97770368b840ee98cdadb8e79f4e0516d3c2635a942f902cea1488857fc8e815",
+      "result": "PASS",
+      "group": "2"
+    },
+    {
+      "name": "call-pixel-light-more-largefont.png",
+      "sha256": "ac66470164880a2190a71d9d5a4e6e6a2b4f0b4eeddc02217a78f5eb9a8dfe2e",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "call-pixel-light-more-standard.png",
+      "sha256": "ca94a236836423aeaf378bfbae1d751f56bef6930946996e62386da8443239e1",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "call-pixel-light-normal-largefont.png",
+      "sha256": "47931436cc26e7d2ab56f1c406152cab2987df38b5c5cc336bd9a333d7614b6d",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "call-pixel-light-normal-standard.png",
+      "sha256": "18cd244bd1c328f2c20d0816ef28e2a82d7828958be52a1b662a92888faad22b",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "callback-list-dark.png",
+      "sha256": "25384665437dcc97c00483c47dc8b428d0ddb661ad9968db77d53c09be7966e8",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "callback-list-light.png",
+      "sha256": "ca51452419c2a188175e1cfe62c5ecb804240c7f789ec6eaf5ed52868a00325d",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "callback-settings-dark.png",
+      "sha256": "17150305a9f35ccd73c47e5b3012bfc91c1a5b94732eb1aa8ef0ec97fc375a21",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "callback-settings-light.png",
+      "sha256": "16ca16efeea5049c3963547a1e782528fecc8802d49b804cd172186da4336cf1",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "changelog-dark-bottom.png",
+      "sha256": "edd4488240f243cc0c354936e4f5104bf7c4f91aff3ec700e4ad2d4613b6d92b",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "changelog-dark.png",
+      "sha256": "b0d2858f2c9ff2a93b3fd2f1602c8d9f150a8bb62989a7e53e045c48fc7a8fb1",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "changelog-light-bottom.png",
+      "sha256": "0f07050aedb411992783cb49f64580b7a4998e010600d671a8786c6686536cdd",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "changelog-light.png",
+      "sha256": "622508d79db0c982281edc7af678b2bcbc24451e81214a15515740dfb0fcb2d9",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "external-end-confirmation.png",
+      "sha256": "1dbe89694516def755f7ca30a6e166a8a96f9a754cd980fac914b80af1a5a612",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "external-ended-launcher.png",
+      "sha256": "a2a7384bb9db02a83dfa202475bb5cc50d623f66c11bf421d253f7e0436ce8e9",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "external-inapp-return.png",
+      "sha256": "e4a73f260f98f8f61feaed647b2972f706bae8bc739701275c30ce7fc6a381b6",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "external-launcher-active-compact.png",
+      "sha256": "0875e4b4d595e7982dd26b1328f7f67eccf569c0510ebb5f406daee2609971cb",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "external-launcher-active-expanded.png",
+      "sha256": "4fe1a9eccb9f872cf5ac3748933dce9da97dd9a01af4344e3f7338ba105f44bb",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "external-launcher-native-incoming.png",
+      "sha256": "75b9679eb5c0aa7469d7fc2575dbf753103ed924ceb5cfaa1f9cfc8a068c16f6",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "external-other-app-active-expanded.png",
+      "sha256": "d0933fc7ddd494a21b16176cc5e0ed448818fef28ec35b75bebea711065c8a2e",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "external-permission-denied-launcher.png",
+      "sha256": "75b9679eb5c0aa7469d7fc2575dbf753103ed924ceb5cfaa1f9cfc8a068c16f6",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "incoming-swipe-dragging.png",
+      "sha256": "65589fd6b67c10b3b975307ec19f3ef4a473f89c87cc08028597873fdb9ceda2",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "incoming-swipe-resting.png",
+      "sha256": "430d408cdde91c5f25e1535d9b9f7b32263cdde970d7a0417ae847eaa44cf59d",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-app-contacts-compact.png",
+      "sha256": "4afc5c49287cf5158a4e04a1da87f07dedd79d4e4473b00585601d00fc1b9dcb",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-app-contacts-expanded.png",
+      "sha256": "ffe00193b27960b3c89132ed0cd2ecb7fa6768d75c57fecd6001c553735e5b46",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-app-recents-compact.png",
+      "sha256": "12326a4820ff405ffe933ead87cc76e4c56cf777c798ef683eb3c3be65d7c0c6",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-app-recents-expanded.png",
+      "sha256": "8c2d537b14087f898704d5a271bed484dc8cc87b4cf85b994b30e2388bf9d6a7",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-apple-dark-en-compact.png",
+      "sha256": "039ce9720831722dd889a73b5e28168136b9ee9f47d0e260afbc4e8d6f18313f",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-apple-dark-en-expanded.png",
+      "sha256": "8ca5b0a764bb4e720476a9db4bfcfa2eacc0debfb3c2458be2cd7c660f8d030e",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-apple-dark-he-compact.png",
+      "sha256": "d2e19249734efbabf9e6dfa7b08f10e881043b676d1490494982f162faeca0a9",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-apple-dark-he-expanded.png",
+      "sha256": "be1a19e2822aeda1733d1d8b25fab3ab5640ac4b4147f7984fcde17d6ca1db23",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-apple-light-en-compact.png",
+      "sha256": "b9cc0742c235e7408d38e3d7f9fb94ab8a7ce5d8c51f2f202c82b0dc4255c740",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-apple-light-en-expanded.png",
+      "sha256": "0a135a71b4616ff515b8d186f0a35d9661b0bb407df5d1c740fcd71fc66a37da",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-apple-light-he-compact.png",
+      "sha256": "56b56a6dbfd996aa6d913d22519c6b1a63c7f902a5d996ddfc20a57cfab09604",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-apple-light-he-expanded.png",
+      "sha256": "75e04497b8ea78d5c9f50d2c211f76524a7e0c3aca1053201d8d35946885c44a",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-emerald-dark-en-compact.png",
+      "sha256": "0a90d05c99727d3cf7e786a0057ab1391c77ce0b4d5bb71a55852d70851c260f",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-emerald-dark-en-expanded.png",
+      "sha256": "5a3ecd451fc4942714eb1b681a5f7b88b1e2847d36f734b3f98b15b3f04b2b0a",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-emerald-dark-he-compact.png",
+      "sha256": "008d4a6ee825f44daaaece41bddf65252261a519e15f29d71f25af2e5e7272b0",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-emerald-dark-he-expanded.png",
+      "sha256": "7a99f439e178784e733ce3b97822ae696ad00b350395c06e16ffd659d31b29bc",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-emerald-light-en-compact.png",
+      "sha256": "824a70b0ae70a7323f0ffab56e79c335f78998d0578c336ce12b6ef8c16c071f",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-emerald-light-en-expanded.png",
+      "sha256": "9ff6e088a31ed182ad86feb9e6c595b7e42fcf3aa9e5b5656d2a00e66d03e213",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-emerald-light-he-compact.png",
+      "sha256": "264f807a5325f38c6e762d133b1dc8bfd63da3e3702046d7be93ec524eb9dea3",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-emerald-light-he-expanded.png",
+      "sha256": "83188b7939f5ce85c6395d11a4eb0e5c6a49fe08ba918ab8981335f8d72037cc",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-glass-dark-en-compact.png",
+      "sha256": "7b0857e521320ad57925892039acb34d059a60ce6553c86cfee7296c9eea7fde",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-glass-dark-en-expanded.png",
+      "sha256": "5d0998f0d072ee16592e43bf54c2bb832b34341a48533ea779a391640e85e66b",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-glass-dark-he-compact.png",
+      "sha256": "3dfab28733ac6e65fdfd8204ef3aefc33be6c5283b925fef891ce28e13032c20",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-glass-dark-he-expanded.png",
+      "sha256": "e7d1f05207ae76e58efa409f02d3ebfa9ce653979f7704f114dbb2861239714e",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-glass-light-en-compact.png",
+      "sha256": "35b31d6da24566296b866d4c8c81e4cbc3b3eb550522ccf868673ee3535e133e",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-glass-light-en-expanded.png",
+      "sha256": "fb2b20da124a60352d5f18b4b3f8bd07572270faa8d256952d50926a13610da2",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-glass-light-he-compact.png",
+      "sha256": "1426e537304d98e7abfcf017a8cadb3b314f9d89c5fa9108e69b3b5478b5bf6f",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-glass-light-he-expanded.png",
+      "sha256": "82b302b108612cba7d16a71734ee0ca810b3e54aa73885595626950063698e36",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-settings-dark-bottom.png",
+      "sha256": "b0ad41a8720dab2f77835cd33b880752b626baa6668b2267ae4141fffff43537",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-settings-dark.png",
+      "sha256": "e840a4684986cd9054f6aeccc0a99e417ccf6af4db43ddeb0904a2d5d0c79a8e",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-settings-light-bottom.png",
+      "sha256": "2a42657a5e5e509fca50f726740c2b45b259fa02506c5eb528324cfd458c248b",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-settings-light.png",
+      "sha256": "6914c63dfc26109db9ccb3084c62c1b8d6179e4b3e16518f3f198ea35ff63e21",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-state-held.png",
+      "sha256": "2dea996c2ddb1b5ee94b6f2ae4b57feb17b7d2cfa05830618281370e4842f1f1",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-state-incoming.png",
+      "sha256": "8f21658742e7252b9366ef6639b7709dffc590d9352c5ed887a07e6f0e5600a2",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-state-noaudio.png",
+      "sha256": "21ab1d486b5c67d9075731be1cf763226e52e37f62d62e833629f85ac5d53771",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "island-state-outgoing.png",
+      "sha256": "87b8d5caf5b33b5879fbdda3ff40d40b9325722e7cf6089074ba41d0555bfe34",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "missed-multiple-he.png",
+      "sha256": "7911eefb8a10a600d13dd6403dbaf390be08afd0434072f0e3c5c77424cb5dd3",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "missed-single-he.png",
+      "sha256": "441119874f9865ee7f558e2adafd099de5e8d9152d6383b92127bc84ad2701e8",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "personalization-archive-dark.png",
+      "sha256": "81122005f2b7cb8d83e2f25c6e99dee32ac3f29fb137d5444336165a6d3f903e",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "personalization-archive-light.png",
+      "sha256": "e9aee8e4d9644127c0e4df7e1cd42ec57f7933c885a422e5b33f48c1dd6a2455",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "personalization-backup-restore-confirmation.png",
+      "sha256": "357e1b3d288ea2711a3d4e6f94885d96b5293c386f48d2441f970fb30d2d7052",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "personalization-backup-saved-dark.png",
+      "sha256": "ea17c330884757c0cc782eab44b2a082438b1293c2a88d1c9e9ca58df794a8ee",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "personalization-backup-saved-light.png",
+      "sha256": "26b2f430002ae45a5889925eeb3112c90cb43291e6ad1a62e7d1da1e62509800",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "personalization-chooser-dark-avatar_shapes-bottom.png",
+      "sha256": "e070799351362e55572c55e18b73f8ddf080aa50c5e497344a614168ecea1572",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "personalization-chooser-dark-avatar_shapes.png",
+      "sha256": "e070799351362e55572c55e18b73f8ddf080aa50c5e497344a614168ecea1572",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "personalization-chooser-dark-icons-bottom.png",
+      "sha256": "8c221bc36712ce948faf088cedef025ca71e578573163acc31988bf400737f65",
+      "result": "PASS",
+      "group": "3"
+    },
+    {
+      "name": "personalization-chooser-dark-icons.png",
+      "sha256": "5aae2e5003dc6fde44a678db261f81f8687923e1dcd8140e6f5befda36cb7da9",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-chooser-light-avatar_shapes-bottom.png",
+      "sha256": "c6cf96eeeda30592bd9335ab111015e668563f197dc186a43bfe111c5502eb1a",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-chooser-light-avatar_shapes.png",
+      "sha256": "c6cf96eeeda30592bd9335ab111015e668563f197dc186a43bfe111c5502eb1a",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-chooser-light-icons-bottom.png",
+      "sha256": "01197b9262ea458dd13ad69d6eaceceee6fec945f09fa4eef63ad7528d122621",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-chooser-light-icons.png",
+      "sha256": "f41c89df3777f5c05374f452f007cf5e195b4ca32f75a04e2fafa696677b10a2",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-contacts-dark-en-largefont-collapsed.png",
+      "sha256": "beb48c8127f45ad7c26a03a39855b9f81a33a99d8a8e53e2725619fe0ffc3320",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-contacts-dark-en-largefont-expanded.png",
+      "sha256": "f12232d2716a100358b2d7ae1c97f74d89b2b6b1cec587c1ba9409c074e41c9f",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-contacts-dark-en-standard-collapsed.png",
+      "sha256": "52bda02952682c456fe4ca328f7022361819a06799576be66b63ccb3530bbf74",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-contacts-dark-en-standard-expanded.png",
+      "sha256": "f76884c5a9c4642319d20cb411c255a249ac8aa82bedf50f288102c4f31879f4",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-contacts-dark-he-largefont-collapsed.png",
+      "sha256": "89e40c0901d05f07c84419bb9580a731b7e53d0c887a22f12a9c84ef34b4c332",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-contacts-dark-he-largefont-expanded.png",
+      "sha256": "9c87fd7ff0aa618ae79cddba8faa58215624eccdaa3e85436bb32bd0883f6fd1",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-contacts-dark-he-standard-collapsed.png",
+      "sha256": "e215bc0a38b1e133afe5552785d38e34e59a004ad56bf82c9a1690d86673cfb8",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-contacts-dark-he-standard-expanded.png",
+      "sha256": "7896f3a49f82042a142fdb40f270826e4e6690a5b24342ca58f77f1a4cfee3c3",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-contacts-light-en-largefont-collapsed.png",
+      "sha256": "2042e9127dedc0f7b30186492e038af6027d2406402f2d3cdaa0e692f19a7916",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-contacts-light-en-largefont-expanded.png",
+      "sha256": "647d73488d61a7b0facec7faf69d10408525fa12dccc35ef92bdb475a55ff68a",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-contacts-light-en-standard-collapsed.png",
+      "sha256": "3aaa5d62b737ac7652f3da0b65380b595b8c54c8065cd962316490066867d08a",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-contacts-light-en-standard-expanded.png",
+      "sha256": "a37b31e744317421d83100d69061f42b724312765285859116be00e761215e40",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-contacts-light-he-largefont-collapsed.png",
+      "sha256": "a8f173c4fbc9f5d7820e734551f2ef5581cdf2ceb72bf28ab2b77e9d07e9f7f0",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-contacts-light-he-largefont-expanded.png",
+      "sha256": "35891eeeb4fff39b236c2675cc11f66dee9a06b2b242e57a9982ce93770f917a",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-contacts-light-he-standard-collapsed.png",
+      "sha256": "8771e1723ffeebbddf56188e5646f56209f634da8e21d15c06d7c3648e775a7d",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-contacts-light-he-standard-expanded.png",
+      "sha256": "2a83e1943f75d5ef0fa7da52a35ed0028c7c10faccb172dba7f4cb1fc730b7c5",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-contacts-shape-circle.png",
+      "sha256": "11cd794c8c3781fd2b87d5f9c1ffdca517836edfb9ff347b0f72baa22e77f17a",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-contacts-shape-hexagon.png",
+      "sha256": "5bc8e6ca3f950a57dfc48e90b20db68f7cd50848d9fafc6068758fbcc8e09cec",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-contacts-shape-rounded_square.png",
+      "sha256": "99f48cda77c92f161034558780e40b76b24eac238cc9e490ce772d215b877262",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-contacts-shape-square.png",
+      "sha256": "25117b7f0332da7c53be747d5ad19ba758efa2284a1ff9b46be1feaa62cf51d9",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-recents-dark-en-largefont-compact.png",
+      "sha256": "0834c4a9fd86dcd6b85eb771aa3eb2c564e8502cdb927723ce56adc3ec0e6262",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-recents-dark-en-largefont-expanded.png",
+      "sha256": "11f1b57f7d8ba42fc535bd0c939b7ac137515da416d005b7e5b7dc99d6e908e6",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-recents-dark-en-standard-compact.png",
+      "sha256": "856654d6dd6becc27e9560c762dd7756314c1e8ff8380cc53abe1f6e6f5d6bbf",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-recents-dark-en-standard-expanded.png",
+      "sha256": "bba03c3cd79c98e40df84c3c1f48f270dec270ccaba6a4f75258d52323fd7339",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-recents-dark-he-largefont-compact.png",
+      "sha256": "df504b0f4e1253534f51783b7990e3dcc75b010a31187c89aac84ac99436c62b",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-recents-dark-he-largefont-expanded.png",
+      "sha256": "a3b784eba607efbe4d82fa19659cd552c74b5f23bda1ba15b1068c368b8ed6a3",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-recents-dark-he-standard-compact.png",
+      "sha256": "8f7aa321185314c70e8c21cca56b4eb5d768ed21abf9f1c85b61bcae4485d91f",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-recents-dark-he-standard-expanded.png",
+      "sha256": "00e12310b966a2a2924fb72031bec1f75179ea180dcf00ccb49762857f7fb81f",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-recents-light-en-largefont-compact.png",
+      "sha256": "c601f4720d1a89a03fd6ad5b795d1fb7fad852e6f707c0f109c63d557806785f",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-recents-light-en-largefont-expanded.png",
+      "sha256": "78467a3fc1bb7227f0af7d831a635ab0f27c97920612bd327908beb2f434299c",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-recents-light-en-standard-compact.png",
+      "sha256": "ad97a036c8898bdca5bce5a30408c86c79d626228409e96d729a6970bf2e14ae",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-recents-light-en-standard-expanded.png",
+      "sha256": "1b84ae879606524182110efbeb77323af960f4fbe95485ab5e65cccc0170cf02",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-recents-light-he-largefont-compact.png",
+      "sha256": "64ca616b3b28d3b825c77cafa4fbc78ee14df70b73a39a3634b0b603c605f57d",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-recents-light-he-largefont-expanded.png",
+      "sha256": "323d9ac4dfd436deba52a880b2fff25c1cca2e61af2923328cd5c3490a7185f4",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-recents-light-he-standard-compact.png",
+      "sha256": "3a52455e7d2238cd1c00f92268b5d542a236be2d2c4301ab2ae4331318ea9a03",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-recents-light-he-standard-expanded.png",
+      "sha256": "0ac426cb44a1cbda1f69c2dd552b3a6c09bf4f44769814ef5fc4111f8ae2cd0a",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-widgets-shape-circle.png",
+      "sha256": "d57c57e536868bc8892770a1bf91dc6cec9370547421fab674a4414b4e167d2b",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-widgets-shape-hexagon.png",
+      "sha256": "c6366c5fcb0f9c1062d6bdf420ac5a7192ba747f2e95dc35b1583d81a9be9f1c",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-widgets-shape-rounded_square.png",
+      "sha256": "36b5048e0eb9ecb8182ce37c38bb7f8cd9d327a38d3ab9490f49c35f17433514",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "personalization-widgets-shape-square.png",
+      "sha256": "f48363e1aecc2a033547c6fe16efa2093a357168288788a46b118e846cd81fd2",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "recents-new-contact-editor.png",
+      "sha256": "eff8f94b1719c20b8d4ce51b1120b09198118f003035b447c04935b1645ad282",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "recents-unknown-number-actions.png",
+      "sha256": "59ccc5737afd23468c0fbb7593e6c52292438e3468dc291dde2f2c2681d060ac",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "settings-dark-bottom.png",
+      "sha256": "e22afb485d8ea4ab542a382ab82e408b3a3b27a58e04d514e0dddbdae16e5260",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "settings-dark.png",
+      "sha256": "e970509980795971c6013d13daefd0f3385f6899ba2afbfc8b1ae0ef0f188047",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "settings-light-bottom.png",
+      "sha256": "3b083e0c3c1abca1c553ee10f27a643299c2f892783503dc7a1593473128d93f",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "settings-light.png",
+      "sha256": "2a2fe765277dd0dc376dc42bde75e68ca2efda80371495777f6937e9e3ac8880",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "widget-dark-contact-2x1.png",
+      "sha256": "8566d9cdc7b893531f1f228d076e67e2932657b7382c880aa1de1a796c05a56d",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "widget-dark-empty.png",
+      "sha256": "d1d62b247f52836f5e24da99c8f56f4514991f97ed372f3944bac096aefb0080",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "widget-dark-favorites-2x2-largefont.png",
+      "sha256": "d3447707354826a41c03267651a42efef5aa7d8da02a5459d14e80721df300b3",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "widget-dark-favorites-2x2.png",
+      "sha256": "46d379e13feb61c42e435ce46da32325d5863c247568ec8309319471405db983",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "widget-dark-favorites-4x2.png",
+      "sha256": "2325777a8ad249ab19f021240e5d55dda93d1a57262a111194e70949898e1845",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "widget-dark-permission.png",
+      "sha256": "fc33d5204854ecd29dc737cfb6287842493939823a6ac355edece7ecfd668a53",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "widget-dark-quick-1x1.png",
+      "sha256": "a845b593e06e1220ec0213b839f6ce1fc6aacfab8f577c58ec37cd946ab52814",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "widget-dark-two-favorites.png",
+      "sha256": "dd76dcd2a345729743f954ddc7d4fba6de82eee9ae74a1627c0e3fb12ff47d7c",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "widget-light-contact-2x1.png",
+      "sha256": "1b208c56a2ca26a857b7e4c1155210e01095d520ae566b9c48da33bcd921db0d",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "widget-light-empty.png",
+      "sha256": "85f2b21158900e39b216f8dad1c9fa2dc05b43ad2a9451edf7eede5a6768370e",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "widget-light-favorites-2x2-largefont.png",
+      "sha256": "e7923da47fee4505c2013bb90d22ff4e34c45042010c5e2a1a24fc024698e13a",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "widget-light-favorites-2x2.png",
+      "sha256": "5ace24e6f73bb09f2805d56594682365c932aeffecc8630a72685881ecf8ff65",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "widget-light-favorites-4x2.png",
+      "sha256": "b40ae8c3db4573c5ae8324c5431e53692be99ab0a20aacb719eb8c095c1befec",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "widget-light-permission.png",
+      "sha256": "da1746f01a96563d4194e41f5c0a88203818d6684ed85f225b24ab51ac308ee1",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "widget-light-quick-1x1.png",
+      "sha256": "66d0737a43a075231fcaa7742b9b0d94f0557df2a717ad9f4bbb083de5c04fa0",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "widget-light-two-favorites.png",
+      "sha256": "748994d51a0f8536ea9e6ddd6fe3fe962d23a4cbbb4ae57a5c713d4386548129",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "widget-reconfigured.png",
+      "sha256": "64c89a7bf52f65747b8092eafc8df874b1e8c29f7022981c135b9321a741b4cd",
+      "result": "PASS",
+      "group": "4"
+    },
+    {
+      "name": "assistant-entry-light-en.png",
+      "sha256": "3e46af7fe0df50039e50e7a3951c550abfbfd1491abdb80d1cf65684657957cf",
+      "result": "PASS",
+      "group": "assistant"
+    },
+    {
+      "name": "assistant-contact-matches-light-en.png",
+      "sha256": "69667b3f657260cdd37a3a52f8c2e717c7041c9b6b5cdd951a223cb8c330fb6b",
+      "result": "PASS",
+      "group": "assistant"
+    },
+    {
+      "name": "assistant-history-dark-he.png",
+      "sha256": "6f5406e5002d7ef7e1d3c18ed69de56018f69897617fb8b4ca10c9a0955fe326",
+      "result": "PASS",
+      "group": "assistant"
+    },
+    {
+      "name": "assistant-runtime-permissions-denied.png",
+      "sha256": "c2eb8a398fc8927e429b2a6bedf97165f040b84aa917bacc9d738790c3c2ec7d",
+      "result": "PASS",
+      "group": "assistant"
+    },
+    {
+      "name": "assistant-confirmation-cancel-light-en.png",
+      "sha256": "027e7073ca1653949a40881355f9ff222636325f29c0c4a0fb12d2dc4dc8a622",
+      "result": "PASS",
+      "group": "assistant"
+    },
+    {
+      "name": "assistant-confirmation-amoled-he.png",
+      "sha256": "3e82fa1060330040959298701abba7bb3172389d4263be87bf64496fbfb91a5c",
+      "result": "PASS",
+      "group": "assistant"
+    },
+    {
+      "name": "assistant-business-dark-he.png",
+      "sha256": "bbb1cf8531a3da0a9f30bb505e0bab3ec20a9845719a51f2124150f3dc0f4385",
+      "result": "PASS",
+      "group": "assistant"
+    },
+    {
+      "name": "assistant-unsupported-dark-he.png",
+      "sha256": "3affeda0ff93e502a1bb5be3c6f1fc4a1f4e2b04a887ee102ec5366d9c1f4266",
+      "result": "PASS",
+      "group": "assistant"
+    },
+    {
+      "name": "assistant-real-call-confirmed.png",
+      "sha256": "2dd06e137e0ef373ad510240a3ad4df071495ebb036ec2d4596a8ad8f229a422",
+      "result": "PASS",
+      "group": "assistant"
+    },
+    {
+      "name": "assistant-permission-revoked-amoled-he.png",
+      "sha256": "c6914ec13136e3e24c17c7122a98ee51c04331c7d7cf7c7a96cac0b144ee5e4b",
+      "result": "PASS",
+      "group": "assistant"
+    }
+  ]
+}

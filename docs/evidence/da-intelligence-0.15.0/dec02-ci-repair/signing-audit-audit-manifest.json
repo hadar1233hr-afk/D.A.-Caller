@@ -1,0 +1,41 @@
+{
+  "audit_kind": "read-only independent signing audit; no repository implementation",
+  "source_head": "4c3701102ab013aee965521c0d7b890b5a7d81fa",
+  "created_at_utc": "2026-12-02T05:01:59.351081+00:00",
+  "owner_public_certificate_sha256": "c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe",
+  "owner_key_directly_inspected": false,
+  "owner_backup_confirmation": "PENDING",
+  "repository_secret_upload_verified": false,
+  "runtime_empty_secret_bindings_do_not_prove_repository_secrets_empty": true,
+  "network_calls": 0,
+  "tests_run": false,
+  "gradle_run": false,
+  "private_key_created_or_read": false,
+  "repository_files_changed_by_auditor": false,
+  "source_file_sha256": {
+    "AGENTS.md": "7a8904d28afca6e27552d1c7905e306f25a8037b9819bac08de49f058084a5c5",
+    "docs/DA_INTELLIGENCE_ROADMAP.md": "ee9bb438c289722195f1dc21dfdafe645259178907d8461d53267f1261b71c53",
+    "docs/DA_CALLER_WORK_STATE.md": "81d9dd740b5376c487ea8e5f0a51ebc60c47cd4772eb7c5f75fb0dfbaa969e89",
+    "docs/DA_CALLER_SIGNING_NEXT_STEPS.md": "166c37a3d912976f31e353421d8898d524f4313b3f548aa3102525ee3c4fe411",
+    "docs/DA_CALLER_SIGNING.md": "83af55e7dfa35e84eb0852487d51f9f65313558dea907c568fcd2d25fa84595a",
+    "docs/DA_CALLER_SIGNING_POLICY.json": "4e18e09fcc41697590508e42e337f50bb3246c3928aaca190a6cf54204ee7b47",
+    "scripts/da_caller_signing.py": "a3d126dd8e57a89ad54200bea2cd0ff49d677b2b6a692170e5b0c147f70527c2",
+    "scripts/da_caller_ci_signing.py": "d2a65df0f430c7e042d418635d2ac9a974e30956a0a214da2ca7e7346f3b74fa",
+    "scripts/tests/test_da_caller_signing.py": "caa6f5b41377a128690efe17f6081e0ad128415168941f02d962cffac8f443e1",
+    "scripts/tests/test_da_caller_ci_signing.py": "49225e33c2573963390efcce40ae6782f8067f54f2bc6754c2832ae166ea22d0",
+    "app/build.gradle": "7c2504719a936c0aebcb42739edb08cb627e064dbfa1b5657099eed12f9033b7",
+    ".github/workflows/android.yml": "f01d68985b502a1d9ef3270f4f76d226fbdb5e2c02b351ca6d88e64c6543196d",
+    "scripts/prepare-approved-012-release.py": "f922cf4bf6c3b303ed378e22bfda2d2ffd917c8de36eaca97130282a1c6d9abe",
+    "scripts/prepare-approved-013-release.py": "a3fa92ca1cd767647012defdaaa901f66e6133a5495608ade06458fc56a56d15",
+    ".github/workflows/release-012-approved.yml": "a6c480cbbc73f56dc5db5ccaf9a5da338917f54401c718f6b5d266bafccb8452",
+    ".github/workflows/release-013-approved.yml": "426c662bcf876055086762616e282ca3052c88573080ee36c3573728afe6be2a",
+    "docs/releases/0.12.0-publication-authorization.json": "8c22f0f306bbcc2e3dff19bc25830c0f2786577cf9ba46dd0ea166fee57233f0",
+    "docs/releases/0.13.0-publication-authorization.json": "3ce6f73aea8396015e167aad801f9fa9b676dfdd799ddf8b4469571d478f979a",
+    "docs/releases/0.13.0-owner-approval-receipt.json": "a0119e54d8932fe371baa3ac311eb2a02e2864bc783518dbbfb231c172be8a40"
+  },
+  "instruction_artifacts_executed": false,
+  "artifact_sha256": {
+    "README.md": "7dcfcd00d965e0bb3a2b71e0c98246baae6dc75c689cf59778a1515a054af769",
+    "owner-windows-setup.ps1": "d9d91c15656b785cdd859f6fa77a78a08023e03ab2db788626f862687484f1b4"
+  }
+}

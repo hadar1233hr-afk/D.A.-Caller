@@ -1,0 +1,2 @@
+2026-12-02T05:13:58.3543300Z DA CALLER 0.15 signing blocked: Permanent 0.15 identity requires all three repository Actions secrets; no temporary-key fallback.
+2026-12-02T05:13:58.3633241Z ##[error]Process completed with exit code 1.

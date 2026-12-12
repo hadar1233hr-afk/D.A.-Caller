@@ -1,0 +1,20 @@
+[
+  {
+    "repo": "csukuangfj/kaldi-native-fbank",
+    "ref": "v1.23.1",
+    "path": "cmake/eigen.cmake",
+    "verified_git_blob": "ef02511bdd345c6787324415caf2b618682fb75a",
+    "sha256": "8239d74b44e37e1bb05be2e1c86f6b1e931f0daca93b325fb2e0b6d6e996b2ed",
+    "build_testing_forced_off": true,
+    "doc_build_forced_off": true
+  },
+  {
+    "repo": "csukuangfj/kaldi-hmm-gmm",
+    "ref": "v1.2.1",
+    "path": "cmake/eigen.cmake",
+    "verified_git_blob": "aeaf14ea8b5a52879c21d22886e314b2d9a61314",
+    "sha256": "462fe54139904f73f57c65214d771e833dbe88e4935d7764937b0fc018212243",
+    "build_testing_forced_off": true,
+    "doc_build_forced_off": true
+  }
+]

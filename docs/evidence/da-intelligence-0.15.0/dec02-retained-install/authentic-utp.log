@@ -1,0 +1,82 @@
+INFO: Constructing runner from config.
+INFO: Configuring Android Instrumentation driver: android_instrumentation_runtime {
+  instrumentation_info {
+    app_package: "com.dacaller.app"
+    test_package: "com.dacaller.app.test"
+    test_runner_class: "com.dacaller.app.UpgradeFixtureInstrumentation"
+  }
+  instrumentation_args {
+    args_map {
+      key: "additionalTestOutputDir"
+      value: "/sdcard/Android/media/com.dacaller.app/additional_test_output"
+    }
+  }
+}
+am_instrument_timeout: 31536000
+
+INFO: Configuring AndroidTestApkInstallerPlugin: apks_to_install {
+  apk_paths: "/home/runner/work/D.A.-Caller/D.A.-Caller/app/build/outputs/apk/debug/app-debug.apk"
+  install_options {
+  }
+  uninstall_after_test: true
+}
+apks_to_install {
+  apk_paths: "/home/runner/work/D.A.-Caller/D.A.-Caller/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk"
+  install_options {
+  }
+  uninstall_after_test: true
+}
+
+INFO: No installables found in test fixture. Nothing to install.
+INFO: Installing [/home/runner/work/D.A.-Caller/D.A.-Caller/app/build/outputs/apk/debug/app-debug.apk] on device emulator-5554.
+INFO: Installing [/home/runner/work/D.A.-Caller/D.A.-Caller/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk] on device emulator-5554.
+INFO: Start logcat streaming.
+INFO: Running Android Instrumentation driver.
+INFO: Copying files from device to host: /sdcard/Android/media/com.dacaller.app/additional_test_output to /home/runner/work/D.A.-Caller/D.A.-Caller/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 13
+INFO: Stop logcat streaming.
+INFO: Uninstalling com.dacaller.app for device emulator-5554.
+INFO: Uninstalling com.dacaller.app.test for device emulator-5554.
+INFO: Execute com.dacaller.app.CallIntegrationSnapshotTest.testNativeNotificationStatesActionsAndDirectReturn: PASSED
+INFO: Execute com.dacaller.app.CallIntegrationSnapshotTest.testSystemBackReturnsToLastContactQueryAnchorAndSettingsScroll: PASSED
+INFO: Execute com.dacaller.app.CallIslandExternalIntegrationTest.testActualTelecomExternalIslandOnLauncherAndOtherApps: PASSED
+INFO: Execute com.dacaller.app.CallIslandSnapshotTest.testAllStylesLanguagesThemesAndCallStatesAtLargeFont: PASSED
+INFO: Execute com.dacaller.app.CallIslandSnapshotTest.testCommandsConfirmationPauseReturnRecreationAndContentRestore: PASSED
+INFO: Execute com.dacaller.app.CallIslandSnapshotTest.testCustomizationPreviewBothThemesAndBottomControlsAtLargeFont: PASSED
+INFO: Execute com.dacaller.app.CallLayoutSnapshotTest.testAudioSelectionAndMuteRemainSynchronizedInEveryDesign: PASSED
+INFO: Execute com.dacaller.app.CallLayoutSnapshotTest.testFiveDesignsBothThemesFourPanelsAndLargeFonts: PASSED
+INFO: Execute com.dacaller.app.CallLayoutSnapshotTest.testLongCallerNamesInBothLanguagesAtLargeFont: PASSED
+INFO: Execute com.dacaller.app.CallLayoutSnapshotTest.testNoBluetoothRouteWithoutConnectedDeviceAndEnglishLayout: PASSED
+INFO: Execute com.dacaller.app.CallLayoutSnapshotTest.testSequentialPanelsCloseAndNeverOverlap: PASSED
+INFO: Execute com.dacaller.app.CallbackBusinessIntegrationTest.testBundledBusinessDirectoryNativeIsolationSearchAndProvenance: PASSED
+INFO: Execute com.dacaller.app.CallbackBusinessIntegrationTest.testBundledBusinessManualNativeCallUsesExactSourceIdentity: PASSED
+INFO: Execute com.dacaller.app.CallbackBusinessIntegrationTest.testCallbackReminderFromActualTelecomAndPrivateOsAlarm: PASSED
+INFO: Execute com.dacaller.app.CallbackBusinessIntegrationTest.testUnknownActualRecentCallerOpensNewEditorWithoutDialOrWrite: PASSED
+INFO: Execute com.dacaller.app.ContactScrollDispatchTest.testContactReturnPreservesStableIdentityOffsetAndQueryAfterReorder: PASSED
+INFO: Execute com.dacaller.app.ContactScrollDispatchTest.testNewTouchCancelsQueuedReturnRestore: PASSED
+INFO: Execute com.dacaller.app.ContactScrollDispatchTest.testRepeatedRebuildBeforeSelectionLayoutDoesNotLoseAnchor: PASSED
+INFO: Execute com.dacaller.app.ContactScrollDispatchTest.testSearchFilterSurvivesDetailReturnWithoutReset: PASSED
+INFO: Execute com.dacaller.app.FollowupIntegrationTest.testChangelogNativeSettingsHistoryAndBack: PASSED
+INFO: Execute com.dacaller.app.FollowupIntegrationTest.testMissedCallsFromActualTelecomAndNativeNotificationActions: PASSED
+INFO: Execute com.dacaller.app.ListDialDispatchTest.testConfiguredHorizontalSwipeCallsCorrectContactOnce: PASSED
+INFO: Execute com.dacaller.app.ListDialDispatchTest.testContactRowAndStarHaveIndependentActionsWithoutCalling: PASSED
+INFO: Execute com.dacaller.app.ListDialDispatchTest.testContactsTopMiddleEndDialExactDisplayedNumberWithoutJump: PASSED
+INFO: Execute com.dacaller.app.ListDialDispatchTest.testRecentDialExactNumberAndIndependentDetailsRegion: PASSED
+INFO: Execute com.dacaller.app.ListDialDispatchTest.testRecentInlineOwnershipSurvivesRecreationAndBackWithoutMovingAnchor: PASSED
+INFO: Execute com.dacaller.app.ListDialDispatchTest.testVerticalFlickStartingAtCallIconNeverCalls: PASSED
+INFO: Execute com.dacaller.app.LocalAssistantIntegrationTest.testAssistantEffectivePermissionRevocationAndRuntimeDeniedPhase: PASSED
+INFO: Execute com.dacaller.app.LocalAssistantIntegrationTest.testAssistantExplicitConfirmedCallUsesActualTelecom: PASSED
+INFO: Execute com.dacaller.app.LocalAssistantIntegrationTest.testAssistantLocalHistoryBusinessAndUnsupportedCommands: PASSED
+INFO: Execute com.dacaller.app.LocalAssistantIntegrationTest.testAssistantProductionSearchDisambiguationAndCancel: PASSED
+INFO: Execute com.dacaller.app.ModernFeaturesIntegrationTest.testGenuineTelecomIslandDragCancelHideRestoreTopAreaAndTransparency: PASSED
+INFO: Execute com.dacaller.app.ModernFeaturesIntegrationTest.testModernInlineNavigationNineIconsAndWineSwitchPointer: PASSED
+INFO: Execute com.dacaller.app.ModernFeaturesIntegrationTest.testSameFileArchiveBackupRequiresSeparateExportAndRestoreOptIns: PASSED
+INFO: Execute com.dacaller.app.PersonalizationSnapshotTest.testAllAvatarShapesClipActualContactPhotoAndWidgetInitials: PASSED
+INFO: Execute com.dacaller.app.PersonalizationSnapshotTest.testArchiveResolvesRealProviderNamePhotoAndSearchesNames: PASSED
+INFO: Execute com.dacaller.app.PersonalizationSnapshotTest.testContactsAndRecentsCompactPresentationInBothLanguagesThemesAndFontSizes: PASSED
+INFO: Execute com.dacaller.app.PersonalizationSnapshotTest.testDocumentBackupRestoreRequiresConfirmationAndCancelKeepsPreferences: PASSED
+INFO: Execute com.dacaller.app.PersonalizationSnapshotTest.testEveryRealLauncherAliasRemainsUniqueAndDialIntentStillResolves: PASSED
+INFO: Execute com.dacaller.app.PersonalizationSnapshotTest.testHorizontalFavoritesReachAllContactsWithoutDialingAndRememberSharedCollapse: PASSED
+INFO: Execute com.dacaller.app.PersonalizationSnapshotTest.testSettingsIconAndAvatarChoosersAtLargeFontInBothThemes: PASSED
+INFO: Execute com.dacaller.app.SettingsInteractionTest.testLastSettingsCategoryStaysInteractiveAndCallsCategoryHasNoPhoneSymbol: PASSED
+INFO: Execute com.dacaller.app.WidgetSnapshotTest.testNarrowFavoritesFitAtLargeSystemFont: PASSED
+INFO: Execute com.dacaller.app.WidgetSnapshotTest.testRealHostAdditionResizeThemeEmptyAndRemoval: PASSED

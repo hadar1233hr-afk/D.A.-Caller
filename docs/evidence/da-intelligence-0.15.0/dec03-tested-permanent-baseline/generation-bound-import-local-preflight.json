@@ -1,0 +1,22 @@
+{
+  "basis": "Changes after tested db4; only ExternalModelStore and its tests changed under app; native/signing/manifest/weights/permissions unchanged",
+  "actual_host_cases": 523,
+  "actual_host_classes": 48,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "storage_cases": 29,
+  "python_contracts": 190,
+  "ci_selected_python_contracts": 154,
+  "debug_build": "PASS",
+  "androidtest_build": "PASS",
+  "lint_errors": 0,
+  "lint_warnings": 19,
+  "gradle_offline": true,
+  "verified_source_inputs": 236,
+  "all_match_tested_db4_except_reviewed_two_files": true,
+  "changed_source_native_visual_upgrade_verified": false,
+  "model_ui_saf_engine_inference_verified": false,
+  "owner_backup_confirmed": false,
+  "publication_allowed": false
+}

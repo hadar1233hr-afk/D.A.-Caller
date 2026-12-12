@@ -1,0 +1,105 @@
+Compiled from "OnlineRecognizer.kt"
+public final class com.k2fsa.sherpa.onnx.OnlineRecognizer {
+  public static final com.k2fsa.sherpa.onnx.OnlineRecognizer$Companion Companion;
+  public com.k2fsa.sherpa.onnx.OnlineRecognizer(android.content.res.AssetManager, com.k2fsa.sherpa.onnx.OnlineRecognizerConfig);
+  public com.k2fsa.sherpa.onnx.OnlineRecognizer(android.content.res.AssetManager, com.k2fsa.sherpa.onnx.OnlineRecognizerConfig, int, kotlin.jvm.internal.DefaultConstructorMarker);
+  public final com.k2fsa.sherpa.onnx.OnlineRecognizerConfig getConfig();
+  protected final void finalize();
+  public final void release();
+  public final com.k2fsa.sherpa.onnx.OnlineStream createStream(java.lang.String);
+  public static com.k2fsa.sherpa.onnx.OnlineStream createStream$default(com.k2fsa.sherpa.onnx.OnlineRecognizer, java.lang.String, int, java.lang.Object);
+  public final void reset(com.k2fsa.sherpa.onnx.OnlineStream);
+  public final void decode(com.k2fsa.sherpa.onnx.OnlineStream);
+  public final boolean isEndpoint(com.k2fsa.sherpa.onnx.OnlineStream);
+  public final boolean isReady(com.k2fsa.sherpa.onnx.OnlineStream);
+  public final com.k2fsa.sherpa.onnx.OnlineRecognizerResult getResult(com.k2fsa.sherpa.onnx.OnlineStream);
+  public static final native void prependAdspLibraryPath(java.lang.String);
+  static {};
+}
+Compiled from "OnlineStream.kt"
+public final class com.k2fsa.sherpa.onnx.OnlineStream {
+  public static final com.k2fsa.sherpa.onnx.OnlineStream$Companion Companion;
+  public com.k2fsa.sherpa.onnx.OnlineStream(long);
+  public com.k2fsa.sherpa.onnx.OnlineStream(long, int, kotlin.jvm.internal.DefaultConstructorMarker);
+  public final long getPtr();
+  public final void setPtr(long);
+  public final void acceptWaveform(float[], int);
+  public final void inputFinished();
+  public final void setOption(java.lang.String, java.lang.String);
+  public final java.lang.String getOption(java.lang.String);
+  protected final void finalize();
+  public final void release();
+  public final void use(kotlin.jvm.functions.Function1<? super com.k2fsa.sherpa.onnx.OnlineStream, kotlin.Unit>);
+  public com.k2fsa.sherpa.onnx.OnlineStream();
+  static {};
+}
+Compiled from "OnlineRecognizer.kt"
+public final class com.k2fsa.sherpa.onnx.OnlineModelConfig {
+  public com.k2fsa.sherpa.onnx.OnlineModelConfig(com.k2fsa.sherpa.onnx.OnlineTransducerModelConfig, com.k2fsa.sherpa.onnx.OnlineParaformerModelConfig, com.k2fsa.sherpa.onnx.OnlineZipformer2CtcModelConfig, com.k2fsa.sherpa.onnx.OnlineNeMoCtcModelConfig, com.k2fsa.sherpa.onnx.OnlineToneCtcModelConfig, java.lang.String, int, boolean, java.lang.String, java.lang.String, java.lang.String, java.lang.String);
+  public com.k2fsa.sherpa.onnx.OnlineModelConfig(com.k2fsa.sherpa.onnx.OnlineTransducerModelConfig, com.k2fsa.sherpa.onnx.OnlineParaformerModelConfig, com.k2fsa.sherpa.onnx.OnlineZipformer2CtcModelConfig, com.k2fsa.sherpa.onnx.OnlineNeMoCtcModelConfig, com.k2fsa.sherpa.onnx.OnlineToneCtcModelConfig, java.lang.String, int, boolean, java.lang.String, java.lang.String, java.lang.String, java.lang.String, int, kotlin.jvm.internal.DefaultConstructorMarker);
+  public final com.k2fsa.sherpa.onnx.OnlineTransducerModelConfig getTransducer();
+  public final void setTransducer(com.k2fsa.sherpa.onnx.OnlineTransducerModelConfig);
+  public final com.k2fsa.sherpa.onnx.OnlineParaformerModelConfig getParaformer();
+  public final void setParaformer(com.k2fsa.sherpa.onnx.OnlineParaformerModelConfig);
+  public final com.k2fsa.sherpa.onnx.OnlineZipformer2CtcModelConfig getZipformer2Ctc();
+  public final void setZipformer2Ctc(com.k2fsa.sherpa.onnx.OnlineZipformer2CtcModelConfig);
+  public final com.k2fsa.sherpa.onnx.OnlineNeMoCtcModelConfig getNeMoCtc();
+  public final void setNeMoCtc(com.k2fsa.sherpa.onnx.OnlineNeMoCtcModelConfig);
+  public final com.k2fsa.sherpa.onnx.OnlineToneCtcModelConfig getToneCtc();
+  public final void setToneCtc(com.k2fsa.sherpa.onnx.OnlineToneCtcModelConfig);
+  public final java.lang.String getTokens();
+  public final void setTokens(java.lang.String);
+  public final int getNumThreads();
+  public final void setNumThreads(int);
+  public final boolean getDebug();
+  public final void setDebug(boolean);
+  public final java.lang.String getProvider();
+  public final void setProvider(java.lang.String);
+  public final java.lang.String getModelType();
+  public final void setModelType(java.lang.String);
+  public final java.lang.String getModelingUnit();
+  public final void setModelingUnit(java.lang.String);
+  public final java.lang.String getBpeVocab();
+  public final void setBpeVocab(java.lang.String);
+  public final com.k2fsa.sherpa.onnx.OnlineTransducerModelConfig component1();
+  public final com.k2fsa.sherpa.onnx.OnlineParaformerModelConfig component2();
+  public final com.k2fsa.sherpa.onnx.OnlineZipformer2CtcModelConfig component3();
+  public final com.k2fsa.sherpa.onnx.OnlineNeMoCtcModelConfig component4();
+  public final com.k2fsa.sherpa.onnx.OnlineToneCtcModelConfig component5();
+  public final java.lang.String component6();
+  public final int component7();
+  public final boolean component8();
+  public final java.lang.String component9();
+  public final java.lang.String component10();
+  public final java.lang.String component11();
+  public final java.lang.String component12();
+  public final com.k2fsa.sherpa.onnx.OnlineModelConfig copy(com.k2fsa.sherpa.onnx.OnlineTransducerModelConfig, com.k2fsa.sherpa.onnx.OnlineParaformerModelConfig, com.k2fsa.sherpa.onnx.OnlineZipformer2CtcModelConfig, com.k2fsa.sherpa.onnx.OnlineNeMoCtcModelConfig, com.k2fsa.sherpa.onnx.OnlineToneCtcModelConfig, java.lang.String, int, boolean, java.lang.String, java.lang.String, java.lang.String, java.lang.String);
+  public static com.k2fsa.sherpa.onnx.OnlineModelConfig copy$default(com.k2fsa.sherpa.onnx.OnlineModelConfig, com.k2fsa.sherpa.onnx.OnlineTransducerModelConfig, com.k2fsa.sherpa.onnx.OnlineParaformerModelConfig, com.k2fsa.sherpa.onnx.OnlineZipformer2CtcModelConfig, com.k2fsa.sherpa.onnx.OnlineNeMoCtcModelConfig, com.k2fsa.sherpa.onnx.OnlineToneCtcModelConfig, java.lang.String, int, boolean, java.lang.String, java.lang.String, java.lang.String, java.lang.String, int, java.lang.Object);
+  public java.lang.String toString();
+  public int hashCode();
+  public boolean equals(java.lang.Object);
+  public com.k2fsa.sherpa.onnx.OnlineModelConfig();
+}
+Compiled from "OnlineRecognizer.kt"
+public final class com.k2fsa.sherpa.onnx.OnlineTransducerModelConfig {
+  public com.k2fsa.sherpa.onnx.OnlineTransducerModelConfig(java.lang.String, java.lang.String, java.lang.String, com.k2fsa.sherpa.onnx.QnnConfig);
+  public com.k2fsa.sherpa.onnx.OnlineTransducerModelConfig(java.lang.String, java.lang.String, java.lang.String, com.k2fsa.sherpa.onnx.QnnConfig, int, kotlin.jvm.internal.DefaultConstructorMarker);
+  public final java.lang.String getEncoder();
+  public final void setEncoder(java.lang.String);
+  public final java.lang.String getDecoder();
+  public final void setDecoder(java.lang.String);
+  public final java.lang.String getJoiner();
+  public final void setJoiner(java.lang.String);
+  public final com.k2fsa.sherpa.onnx.QnnConfig getQnnConfig();
+  public final void setQnnConfig(com.k2fsa.sherpa.onnx.QnnConfig);
+  public final java.lang.String component1();
+  public final java.lang.String component2();
+  public final java.lang.String component3();
+  public final com.k2fsa.sherpa.onnx.QnnConfig component4();
+  public final com.k2fsa.sherpa.onnx.OnlineTransducerModelConfig copy(java.lang.String, java.lang.String, java.lang.String, com.k2fsa.sherpa.onnx.QnnConfig);
+  public static com.k2fsa.sherpa.onnx.OnlineTransducerModelConfig copy$default(com.k2fsa.sherpa.onnx.OnlineTransducerModelConfig, java.lang.String, java.lang.String, java.lang.String, com.k2fsa.sherpa.onnx.QnnConfig, int, java.lang.Object);
+  public java.lang.String toString();
+  public int hashCode();
+  public boolean equals(java.lang.Object);
+  public com.k2fsa.sherpa.onnx.OnlineTransducerModelConfig();
+}

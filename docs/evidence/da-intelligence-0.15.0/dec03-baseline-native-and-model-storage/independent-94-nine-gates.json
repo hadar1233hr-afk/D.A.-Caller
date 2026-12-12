@@ -1,0 +1,70 @@
+{
+  "source_sha": "94d867374839afdb1562992c52d3e25ab3b81e9b",
+  "app_tree": "ca830ea2896862c389c25bb51a7bee3426c75c39",
+  "workflow_run_id": "46963819643",
+  "api": 33,
+  "package": "com.dacaller.app",
+  "version_name": "0.15.0",
+  "version_code": 24,
+  "legacy_native_cases": 40,
+  "assistant_native_cases": 4,
+  "native_junit": {
+    "tests": 44,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "files_sha256": {
+      "connected/debug/TEST-emulator-5554 - 13-_app-.xml": "fdc6ec85566a1ec0e529385a48ef5fc32b6f9e18a8e23aaf2beb5f7be1debfdf"
+    }
+  },
+  "runtime_denied_restarted_phase": {
+    "class": "com.dacaller.app.LocalAssistantIntegrationTest",
+    "method": "testAssistantEffectivePermissionRevocationAndRuntimeDeniedPhase",
+    "tests": 1,
+    "raw_sha256": "62b03519a595ce00c54c14a251583c96c8955b12d4daa1b67f050f5fd7bfc37c",
+    "method_of_validation": "Verbatim native InstrumentationTestRunner statuses; no synthesized JUnit"
+  },
+  "runtime_host_observations_sha256": {
+    "runtime-permission-host-phase.json": "770e30ceb2f3a7708edd165abaf05aca4a99ddacc5f6dec58f70d15edbca1fe5",
+    "runtime-permission-before.txt": "70fed91dacce7d219049ab57fd2e609da4354bf5abeda3eb266246ea167b720d",
+    "runtime-permission-denied.txt": "bb7f77fe1214e43dd6b27d65e7d73d734202af8ba89516e10ba6bc16478f9f00",
+    "runtime-permission-restored.txt": "b0ae0202410a3c0f24a9e498b1d51029250ec6a3cdbd81167a330761063c4890",
+    "runtime-permission-phase.stderr.txt": "3f5854d93a2496effd0f16a20da7bdac12a7c95f5fdbc2e5ceec11c889ebe15c",
+    "runtime-appops-before-READ_CONTACTS-package.txt": "a48895d3fdcf738a3ad05b0969c0f219eb446f8c93cdfc3f6e410b75ff913c8e",
+    "runtime-appops-before-READ_CONTACTS-uid.txt": "a33a2389c40961b7ed2bcf02faf43b20efec6da0d6709840b6307c574d98ceb0",
+    "runtime-appops-before-READ_CALL_LOG-package.txt": "b9f33e7a175b7049997f93a5f3783419fff34caffdc039123f8c2f4291e1a22f",
+    "runtime-appops-before-READ_CALL_LOG-uid.txt": "e28e5eaba01c674dc2dfcd8280c4d62ae15ba7216f61baa3723bcc9cf29b316e",
+    "runtime-appops-restored-READ_CONTACTS-package.txt": "e9ef0eb538c2ae062c81fdc723ad2da5a421a8491174ac49398d4856a14ca1f6",
+    "runtime-appops-restored-READ_CONTACTS-uid.txt": "c215a3e22ee63e973d18d86af92e09b2cf2b8af20ed730959391727d7d821074",
+    "runtime-appops-restored-READ_CALL_LOG-package.txt": "23a9be66767f1ea13a723e3fd3ef2518e567e0be051f1b2250ca794f4bc9e280",
+    "runtime-appops-restored-READ_CALL_LOG-uid.txt": "6ac5d5a8d817c4af1f0ae7c860b5543fd3b628ec515fcad3220c12c3db9eec34"
+  },
+  "prior_functional_pngs": 272,
+  "required_real_png_files": 10,
+  "total_functional_pngs": 282,
+  "sha256": {
+    "assistant-business-dark-he.png": "10437ce1f80190ee5150a1d910a4abbed41d6f0d51fd7183fd912f1594f9933a",
+    "assistant-confirmation-amoled-he.png": "c44541870432d38cdfaa3db8c867fb7620f8c0b7611be4f12337d6bf2adca0d9",
+    "assistant-confirmation-cancel-light-en.png": "e156e39673ef85777a4abf50cae4832cf4f7f554589c09c9c5b92905645f4c28",
+    "assistant-contact-matches-light-en.png": "bb895e91cb000340df436518612782c381f331de0a495ba01d00ef373fce0819",
+    "assistant-entry-light-en.png": "bc9e2856cdc64ebe55f9b8b53c1e1013dad7c26627f11a6503b9731e8f6575dc",
+    "assistant-history-dark-he.png": "82aebdbaf648d6c4270a966fb0b4e3bb12a9ecc365cd1cfddd894d0849ae60ee",
+    "assistant-permission-revoked-amoled-he.png": "15a3c99a82fc5b2ed2b9d934b91f3b12f81853d505b13657107268ade9443eed",
+    "assistant-real-call-confirmed.png": "8b513b3ed227464162cfbcccfaebec4680b3711bbdb4594b95e824711db7db84",
+    "assistant-runtime-permissions-denied.png": "26f8a74b7d0b5e8b01111d0e23fe1850503f6b26c5daeffcc56e64ee15972314",
+    "assistant-unsupported-dark-he.png": "1e94bb97b9d185fc445602db4b6f29c8b8ee43d01690db15a28a5f3a489bf29c"
+  },
+  "proof_sha256": {
+    "assistant-native-testAssistantProductionSearchDisambiguationAndCancel-main.json": "a9adfca948b6d90799fea0ddd1d4cb4bb6a84d71f2dc0b9a6ac9d5ace6630373",
+    "assistant-native-testAssistantLocalHistoryBusinessAndUnsupportedCommands-main.json": "fb1662e3f55dea33efb61db991572d3d215fce2f5cd45e917858ec89362b5984",
+    "assistant-native-testAssistantEffectivePermissionRevocationAndRuntimeDeniedPhase-main.json": "2d526c95a71770f4c46e1189dde3b777ef1403a5674acc15d0c8a40166102235",
+    "assistant-native-testAssistantExplicitConfirmedCallUsesActualTelecom-main.json": "5d8ef2aedf4bbe8ed8e72c8edce35205671a03a73d729a4efbf1bf9b3e2af0e3",
+    "assistant-native-testAssistantEffectivePermissionRevocationAndRuntimeDeniedPhase-runtime-denied.json": "7ce19f48021b832301769857c1a863ead8b1fed35022bdc7c7c5f82416fd1534"
+  },
+  "original_modern_report_sha256": "fbaf2db2a6572fe7162b8408b843df3ed4c6de395dc226ae83e25164cffb3ad5",
+  "all_prior_gates_preserved": true,
+  "full_visual_review": "NOT_ESTABLISHED_BY_THIS_AUTOMATIC_GATE",
+  "live_same_process_runtime_flag_revocation": "NOT_TESTED_PROCESS_MAY_BE_KILLED",
+  "physical_carrier_audio_verified": false,
+  "matching_key_upgrade_verified": false
+}

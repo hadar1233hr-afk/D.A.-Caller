@@ -1,0 +1,146 @@
+[
+  {
+    "file": "jni/arm64-v8a/libonnxruntime.so",
+    "machine": "AArch64",
+    "class": "ELF64",
+    "needed": [
+      "libdl.so",
+      "liblog.so",
+      "libm.so",
+      "libc.so"
+    ],
+    "load_segments": [
+      "LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x547b58 0x547b58 R   0x4000",
+      "LOAD           0x547b60 0x000000000054bb60 0x000000000054bb60 0xf7b7e0 0xf7b7e0 R E 0x4000",
+      "LOAD           0x14c3340 0x00000000014cb340 0x00000000014cb340 0x0733a0 0x073cc0 RW  0x4000",
+      "LOAD           0x15366e0 0x00000000015426e0 0x00000000015426e0 0x001088 0x009788 RW  0x4000"
+    ]
+  },
+  {
+    "file": "jni/arm64-v8a/libsherpa-onnx-c-api.so",
+    "machine": "AArch64",
+    "class": "ELF64",
+    "needed": [
+      "libandroid.so",
+      "liblog.so",
+      "libonnxruntime.so",
+      "libm.so",
+      "libdl.so",
+      "libc.so"
+    ],
+    "load_segments": [
+      "LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x4c58f0 0x4c58f0 R E 0x4000",
+      "LOAD           0x4c58f0 0x00000000004c98f0 0x00000000004c98f0 0x00c058 0x00c710 RW  0x4000",
+      "LOAD           0x4d1948 0x00000000004d9948 0x00000000004d9948 0x000222 0x004189 RW  0x4000"
+    ]
+  },
+  {
+    "file": "jni/arm64-v8a/libsherpa-onnx-cxx-api.so",
+    "machine": "AArch64",
+    "class": "ELF64",
+    "needed": [
+      "libsherpa-onnx-c-api.so",
+      "libandroid.so",
+      "liblog.so",
+      "libonnxruntime.so",
+      "libm.so",
+      "libdl.so",
+      "libc.so"
+    ],
+    "load_segments": [
+      "LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x0411f0 0x0411f0 R E 0x4000",
+      "LOAD           0x0411f0 0x00000000000451f0 0x00000000000451f0 0x002118 0x002e10 RW  0x4000",
+      "LOAD           0x043308 0x000000000004b308 0x000000000004b308 0x000158 0x001128 RW  0x4000"
+    ]
+  },
+  {
+    "file": "jni/arm64-v8a/libsherpa-onnx-jni.so",
+    "machine": "AArch64",
+    "class": "ELF64",
+    "needed": [
+      "libandroid.so",
+      "liblog.so",
+      "libonnxruntime.so",
+      "libm.so",
+      "libdl.so",
+      "libc.so"
+    ],
+    "load_segments": [
+      "LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x516a80 0x516a80 R E 0x4000",
+      "LOAD           0x516a80 0x000000000051aa80 0x000000000051aa80 0x00bda8 0x00c580 RW  0x4000",
+      "LOAD           0x522828 0x000000000052a828 0x000000000052a828 0x000262 0x0041c9 RW  0x4000"
+    ]
+  },
+  {
+    "file": "jni/x86_64/libonnxruntime.so",
+    "machine": "Advanced Micro Devices X86-64",
+    "class": "ELF64",
+    "needed": [
+      "libdl.so",
+      "liblog.so",
+      "libm.so",
+      "libc.so"
+    ],
+    "load_segments": [
+      "LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x57abe0 0x57abe0 R   0x4000",
+      "LOAD           0x57abe0 0x000000000057ebe0 0x000000000057ebe0 0x1277840 0x1277840 R E 0x4000",
+      "LOAD           0x17f2420 0x00000000017fa420 0x00000000017fa420 0x071ad0 0x071be0 RW  0x4000",
+      "LOAD           0x1863ef0 0x000000000186fef0 0x000000000186fef0 0x000e60 0x009310 RW  0x4000"
+    ]
+  },
+  {
+    "file": "jni/x86_64/libsherpa-onnx-c-api.so",
+    "machine": "Advanced Micro Devices X86-64",
+    "class": "ELF64",
+    "needed": [
+      "libandroid.so",
+      "liblog.so",
+      "libonnxruntime.so",
+      "libm.so",
+      "libdl.so",
+      "libc.so"
+    ],
+    "load_segments": [
+      "LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x54f9c0 0x54f9c0 R E 0x4000",
+      "LOAD           0x54f9c0 0x00000000005539c0 0x00000000005539c0 0x00bbc0 0x00c640 RW  0x4000",
+      "LOAD           0x55b580 0x0000000000563580 0x0000000000563580 0x000222 0x004189 RW  0x4000"
+    ]
+  },
+  {
+    "file": "jni/x86_64/libsherpa-onnx-cxx-api.so",
+    "machine": "Advanced Micro Devices X86-64",
+    "class": "ELF64",
+    "needed": [
+      "libsherpa-onnx-c-api.so",
+      "libandroid.so",
+      "liblog.so",
+      "libonnxruntime.so",
+      "libm.so",
+      "libdl.so",
+      "libc.so"
+    ],
+    "load_segments": [
+      "LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x03ff80 0x03ff80 R E 0x4000",
+      "LOAD           0x03ff80 0x0000000000043f80 0x0000000000043f80 0x002068 0x002080 RW  0x4000",
+      "LOAD           0x041ff0 0x0000000000049ff0 0x0000000000049ff0 0x000160 0x001120 RW  0x4000"
+    ]
+  },
+  {
+    "file": "jni/x86_64/libsherpa-onnx-jni.so",
+    "machine": "Advanced Micro Devices X86-64",
+    "class": "ELF64",
+    "needed": [
+      "libandroid.so",
+      "liblog.so",
+      "libonnxruntime.so",
+      "libm.so",
+      "libdl.so",
+      "libc.so"
+    ],
+    "load_segments": [
+      "LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x597950 0x597950 R E 0x4000",
+      "LOAD           0x597950 0x000000000059b950 0x000000000059b950 0x00b938 0x00c6b0 RW  0x4000",
+      "LOAD           0x5a3288 0x00000000005ab288 0x00000000005ab288 0x000262 0x0041c1 RW  0x4000"
+    ]
+  }
+]

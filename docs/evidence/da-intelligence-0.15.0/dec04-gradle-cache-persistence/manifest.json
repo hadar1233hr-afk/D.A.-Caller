@@ -1,0 +1,37 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4247,
+      "sha256": "894f0e3f17141f3dea93e8a839cfaa1fb8d4fb3ebe092ceb1d245d7fa2c9db23"
+    },
+    {
+      "path": "actual-4ad2-checks.zip",
+      "bytes": 8616,
+      "sha256": "77947fec93bb3ae960e1601ab9f1712eae43501a4a6d905a627d40a624315406"
+    },
+    {
+      "path": "actual-4ad2-failure.json",
+      "bytes": 2472,
+      "sha256": "2c60fa0502ee1a877bc77d3c6ff6558b764e38b00ab7a3eb27962b0b02a05bea"
+    },
+    {
+      "path": "actual-ci-failure-excerpts.log",
+      "bytes": 3841,
+      "sha256": "07b808dd5ab0d78e76a5ee66450ec81eb6093f1f7db80154aaa726a536f1c6a1"
+    },
+    {
+      "path": "actual-local-tooling-177.log",
+      "bytes": 35247,
+      "sha256": "b5ba715d6abcd428481e177dae2a27027d9e8323017b5cf32c2f41d5a053c363"
+    },
+    {
+      "path": "reviewed-cache-policy.json",
+      "bytes": 1214,
+      "sha256": "9e074240401095a54af79be9c597c7a9a4dc6afffeacddb529ad8339fa0649b3"
+    }
+  ],
+  "new_maven_requests_after_failure": 0,
+  "new_ci_requested": false,
+  "publication_allowed": false
+}

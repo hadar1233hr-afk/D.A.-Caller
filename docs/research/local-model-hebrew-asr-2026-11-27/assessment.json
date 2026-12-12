@@ -1,0 +1,92 @@
+{
+  "assessed_at_utc": "2026-11-27",
+  "scope": "Read-only primary-source research; no app changes, model download, native build, inference or hardware execution.",
+  "recommendation": "After assistant native/visual foundation passes, prototype foreground push-to-talk Hebrew ASR with whisper.cpp v1.9.6 and multilingual base-q5_1. Evaluate Qwen3-0.6B official Q8_0 only as an optional proposal parser behind existing grounded search and explicit confirmation.",
+  "runtimes": [
+    {
+      "name": "whisper.cpp",
+      "tag": "v1.9.6",
+      "commit": "96ec4d9823e9d0211944172da35f9f29134af990",
+      "published_at": "2026-11-23T17:51:11Z",
+      "license": "MIT",
+      "source": "https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.6",
+      "android_readme_blob": "cf8a328c0e42e18bb43c623fb4d4942ede640d06",
+      "android_java_jni_blob": "5f92810356b45f3f02d3fef1e13a8f508c037c28",
+      "api_header_blob": "545084ef26ee80af25db1d43479d0187abd979c4",
+      "observed_demo_hazards": [
+        "language is hard-coded en",
+        "print_realtime and print_timestamps enabled"
+      ],
+      "performance_measured": false
+    },
+    {
+      "name": "llama.cpp",
+      "tag": "v1.1.0",
+      "commit": "074f1f3f730c1d17f34645d62c1859c74bedbdd8",
+      "published_at": "2026-11-26T09:16:47Z",
+      "license": "MIT",
+      "source": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0",
+      "android_docs_blob": "f74e59f6b15f34a79fafabb9885881cb40774290",
+      "performance_measured": false
+    }
+  ],
+  "artifacts": [
+    {
+      "purpose": "Hebrew ASR first experimental candidate",
+      "owner": "ggerganov",
+      "repository": "whisper.cpp",
+      "filename": "ggml-base-q5_1.bin",
+      "format": "GGML Q5_1 multilingual; excludes .en variant",
+      "published_size_rounded": "59.7 MB",
+      "published_sha256": "422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898",
+      "bytes_exact": null,
+      "bytes_exact_status": "HF raw-pointer/API pages inaccessible through web tool; no alternate network route attempted.",
+      "bytes_downloaded": false,
+      "hash_locally_verified": false,
+      "license": "MIT per source model repository and OpenAI license",
+      "source": "https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-base-q5_1.bin"
+    },
+    {
+      "purpose": "Optional local text proposal parser experiment",
+      "owner": "Qwen",
+      "repository": "Qwen3-0.6B-GGUF",
+      "filename": "Qwen3-0.6B-Q8_0.gguf",
+      "format": "GGUF Q8_0",
+      "published_size_rounded": "639 MB",
+      "published_sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
+      "file_commit_abbreviated": "1eaf4d9",
+      "observed_tree_commit_abbreviated": "23749fe",
+      "bytes_exact": null,
+      "bytes_exact_status": "HF raw-pointer/API pages inaccessible through web tool; no alternate network route attempted.",
+      "bytes_downloaded": false,
+      "hash_locally_verified": false,
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/blob/main/Qwen3-0.6B-Q8_0.gguf",
+      "note": "Official tree showed only Q8_0 model file. Third-party Q4_K_M artifacts were not adopted or authenticated."
+    }
+  ],
+  "language_evidence": [
+    {
+      "claim": "Whisper tokenizer lists he/Hebrew",
+      "source": "https://github.com/openai/whisper/blob/main/whisper/tokenizer.py",
+      "blob": "2af837570b1e6e87457179f07d63d046cbe0d4f3"
+    },
+    {
+      "claim": "Qwen3 family language table includes Hebrew; not a measured 0.6B accuracy result.",
+      "source": "https://qwenlm.github.io/blog/qwen3/"
+    }
+  ],
+  "measured_results": {
+    "android13_arm64_compatibility": null,
+    "hebrew_asr_word_error_rate": null,
+    "contact_name_entity_error_rate": null,
+    "number_exact_match_rate": null,
+    "real_time_factor": null,
+    "model_peak_pss": null,
+    "cold_load_ms": null,
+    "local_llm_parse_accuracy": null,
+    "first_token_latency_ms": null,
+    "thermal_battery_cost": null
+  },
+  "publication_allowed": false
+}

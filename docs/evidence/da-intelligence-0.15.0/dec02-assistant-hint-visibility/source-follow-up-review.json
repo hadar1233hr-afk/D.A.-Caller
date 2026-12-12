@@ -1,0 +1,21 @@
+{
+  "kind": "read-only independent source review",
+  "reviewed_at_utc": "2026-12-02T06:04:47.978995+00:00",
+  "base_head": "1de008ba588471cd2dcbbb7261f34f54a641d258",
+  "input_sha256": {
+    "app/src/main/java/com/dacaller/app/LocalAssistantDialog.java": "2d508c9a14612aa502ad3fc5c5238726ce2539b55fc079811ef15dec680539d1",
+    "app/src/test/java/com/dacaller/app/LocalAssistantDialogTest.java": "320347cd3201a72d60f78fd5651f7ce51e1622748afdcd8aeadcff8778241b99",
+    "app/src/androidTest/java/com/dacaller/app/LocalAssistantIntegrationTest.java": "20f36e42d9ebc21f387c84d082dae817e24209ac794b5f5eda03d68aa68d996d",
+    "scripts/verify-local-assistant-native.py": "e31a65dc48c3bcf99f3f609ceee2e9868b927eabcd4352fbbd1ad53c64b82fbb",
+    "scripts/tests/test_da_caller_local_assistant_native.py": "1cf9118ef9e2b101d237005fae6af88ed4a6201630514177c33e91fa2382791d"
+  },
+  "production_review": "GO: short hint + static AccessibilityNodeInfo hint delegate only; existing editable text, generation/permission/confirmation/privacy behavior preserved",
+  "host_regression_review": "Meaningful NATIVE TextPaint measurement at252dp/1.3font for EN+HE, editable node text preservation, privacy flags and dismiss cleanup; auditor did not run tests",
+  "native_review": "Strict full physical/global/AX geometry + full layout height/last-end/noellipsis before actual response screenshot; measured input hint fit and AX example carried in palette",
+  "metric_finding": "getLineWidth includes invisible trailing whitespace; prefer getLineMax for visible-text clipping while retaining all other full-text/layout/native geometry assertions",
+  "original_confirmation_review_erratum": "Original exact image24c02b1589f795643756f311a5123b786155f8184b32723df6f924a0690008ed has clear CANCEL/CALL gap; preserve previous failure report and add an explicit erratum, no button source change justified",
+  "tests_run": false,
+  "native_execution": false,
+  "new_visual_review": "NOT_ESTABLISHED",
+  "repository_files_changed_by_auditor": false
+}

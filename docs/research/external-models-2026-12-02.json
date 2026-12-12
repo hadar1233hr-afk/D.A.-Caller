@@ -1,0 +1,53 @@
+{
+  "assessed_at_utc": "2026-12-02",
+  "scope": "Read-only accessible primary-source/license metadata; no APK extraction, weights download, source edits in NEX, engine build or inference.",
+  "owner_contract": {
+    "models_optional": true,
+    "external_weights_only": true,
+    "weights_in_apk_allowed": false,
+    "basic_dialer_requires_models": false,
+    "local_import": "Android SAF without network",
+    "online_download": "Explicit user initiation only; reviewed authorized source/license/hash/format/compatibility/free space/cancel/error checks",
+    "inference": "Offline; no personal data uploads",
+    "sensitive_actions": "Grounded local proposals with explicit confirmation"
+  },
+  "elch_release": {
+    "requested": "Hebrew Offline Dictation 1.10.1 ARM64 / ELCH",
+    "primary_release_thread": "https://mitmachim.top/topic/102860/להורדה-הקלדה-קולית-ותימלול-הקלטות-אופליין-לאנדרואיד",
+    "model_identity_verified": false,
+    "exact_bundle_bytes_verified": false,
+    "release_model_license_verified": false,
+    "lead": "A participant named צדיק 0, not ELCH, suggested zipformer2-66m-streaming-he. ELCH's post links Ogen; that listing was inaccessible through the research tool. This does not authenticate the1.10.1 ARM64 bundle.",
+    "apk_or_weights_extracted": false,
+    "redistribution_authorization_assumed": false
+  },
+  "public_upstream_candidate": {
+    "repository": "thewh1teagle/zipformer2-66m-streaming-he",
+    "model_card": "https://huggingface.co/thewh1teagle/zipformer2-66m-streaming-he",
+    "author": "Yakov Kolani",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution_and_change_notice_required": true,
+    "publisher_commit": "6c07526ebfdfc71d12ed4ce6aaebe32774a2613a",
+    "mirror_attribution_commit": "https://huggingface.co/ivrit-ai/zipformer2-66m-streaming-he/commit/ee769a2a13b887f91572eec349458bfb0fe79e7a",
+    "parameters_published": "66M",
+    "audio_format_documented": "16kHz mono",
+    "engine_route": "sherpa-onnx transducer; Apache-2.0, Android ARM64/Java/Kotlin upstream support, not verified DA CALLER execution",
+    "engine_source": "https://github.com/k2-fsa/sherpa-onnx",
+    "metadata_limit": "Weight hashes/sizes observed in publisher raw/main Git LFS pointer text. File pages attribute last change to the commit above; immutable-revision raw/API pages were inaccessible. Tokens hash remains unknown. Direct shell metadata request returned403 and was stopped without retries/bypass.",
+    "files": [
+      {"path": "sherpa-onnx/encoder.int8.onnx", "bytes_published": 70478964, "sha256_published": "6c6febcb74a09435315a1d872a6539f6e7fc2c333533f14c74edc0e85c49ffcd", "source": "https://huggingface.co/thewh1teagle/zipformer2-66m-streaming-he/raw/main/sherpa-onnx/encoder.int8.onnx"},
+      {"path": "sherpa-onnx/decoder.int8.onnx", "bytes_published": 1049105, "sha256_published": "feb03e7c8aa761593a9284a6fa1e91259be3702de75f630062256c1a59c5a906", "source": "https://huggingface.co/thewh1teagle/zipformer2-66m-streaming-he/raw/main/sherpa-onnx/decoder.int8.onnx"},
+      {"path": "sherpa-onnx/joiner.int8.onnx", "bytes_published": 771805, "sha256_published": "1d2c6d8e6dabc5eb52de52e95718e9bdfbffbfe7ead3808fb5ffd74e83bd9cae", "source": "https://huggingface.co/thewh1teagle/zipformer2-66m-streaming-he/raw/main/sherpa-onnx/joiner.int8.onnx"},
+      {"path": "sherpa-onnx/tokens.txt", "bytes_published": 17086, "sha256_published": null, "source": "https://huggingface.co/thewh1teagle/zipformer2-66m-streaming-he/blame/main/sherpa-onnx/tokens.txt"}
+    ],
+    "files_downloaded": false,
+    "binary_hashes_independently_verified": false,
+    "catalog_enabled": false,
+    "catalog_blockers": ["Complete immutable source and token hash", "Actual compatible pinned engine", "Airplane-mode native inference/contact-name tests", "Attribution packaging and8GB-device measurements"]
+  },
+  "verified_da_caller_engine_inference": false,
+  "verified_hebrew_accuracy": false,
+  "verified_8gb_performance": false,
+  "publication_allowed": false
+}

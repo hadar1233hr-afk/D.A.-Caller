@@ -1,0 +1,31 @@
+{
+  "actual_unique_host_cases": 546,
+  "host_classes": 50,
+  "host_failure_error_skip": 0,
+  "new_host_cases": 3,
+  "focused_cases_before_final_lifecycle_extension": 8,
+  "actual_tooling": 177,
+  "debug_and_android_test_builds": true,
+  "lint_errors": 0,
+  "lint_warnings": 19,
+  "all_local_gradle_offline": true,
+  "local_apk_is_not_permanent_signing_proof": true,
+  "new_native_execution": false,
+  "new_upgrade_execution": false,
+  "new_visual_review": false,
+  "publication_allowed": false,
+  "old_helpers_signing_pins_unchanged": true,
+  "actual_old_production_negative_regression": {
+    "cases": 1,
+    "failures": 1,
+    "expected_failure": "expected24actual0 after real framework control reacquisition",
+    "production_source": "dc678e1",
+    "same_new_host_test_bytes": true,
+    "main_worktree_untouched": true
+  },
+  "checked_app_file_sha256": {
+    "app/src/main/java/com/dacaller/app/CallScreenActivity.java": "4e34584a497fea7c9a44ae3e9a79a6db2a511860bba6710832e040e3215ae0c8",
+    "app/src/androidTest/java/com/dacaller/app/CallLayoutSnapshotTest.java": "e3170e5a5d5f67833e621e2c21e5c8c4d5df62ac823b3fb14fa249ebfed43209",
+    "app/src/test/java/com/dacaller/app/CallScreenAppearanceTest.java": "11493ee2e67486ad09fe123efc56e3cffe8ef60e6942b90be137412513cfd8ad"
+  }
+}

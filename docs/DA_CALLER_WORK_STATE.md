@@ -1,5 +1,327 @@
 # DA CALLER continuation state
 
+## 4 December 07UTC — model fixture cleanup and capture candidate
+
+The native fixture discarded replacement cleanupPending, so selection-only
+cleanup could overlook an old owned generation. It now tracks all published
+generations before rejecting pending cleanup, checks directory absence with
+NOFOLLOW and requires3 generations. The host rejects missing/invalid removal
+proof. Actual synthetic old-gate acceptance/new-gate rejection retained. Captures
+now write app-owned external files and shell-export exact frames to Downloads;
+no shared-storage permission added or observed EACCES claimed.
+
+Actual178 tooling/11 focused cases/AndroidTest build/lint0errors19warnings PASS.
+Main/host source and original44/nine gates/signing/upgrade/workflow unchanged;
+prior546 host proof reused, not rerun. Read
+[precise evidence](evidence/da-intelligence-0.15.0/dec04-model-fixture-cleanup/README.md).
+Same reviewer hit6AM usage cap and stopped; normal07:05UTC resumption is after
+the boundary, with no replacement/bypass.03:21:22 Maven backoff elapsed. Fresh
+HEAD/no-active guard then ONE direct advance from4ad through941/5bf to latest
+saved fix. Actual new44/denied/model18/upgrade/fullvisual and real model/ELCH/
+license/8GB/ownerbackup remain open. No APK delivery/release/key/secret re-upload,
+PR7/other-product/schedule change. Root sole editor/CI owner.
+
+## 4 December 02UTC — exact engine dependency source/notice audit
+
+During the Maven backoff, the actual primary Eigen5.0.1 source archive matches
+both consumer pins; both CMake file bytes match their Git blob receipts. Exact
+MPL2/additional Apache/BSD/MINPACK notices are retained. There is no active
+EIGEN_MPL2_ONLY guard; optional GPL benchmark source does not prove AAR inclusion.
+The actual ORT publisher ZIP hash is verified, and all four native libraries
+exactly match the inspected Sherpa AAR. The ZIP has no LICENSE/NOTICE; primary
+headers declare Microsoft MIT/C API26. The exact Microsoft v1.28.2 ref lookup
+returned404. This advances source/publisher identity and notice collection;
+complete compiled-source/license closure and actual runtime remain open.
+See [receipts and limits](research/sherpa-onnx-2.0.3-dec03/dec04-primary-source-audit/README.md).
+
+Research only: app/workflow/scripts are unchanged from941. Actual identical-app
+546 host/177 tooling/build/lint proof is retained without new tests. No model
+weights, ELCH APK, engine integration, Maven or CI request. Save the next
+unadvanced checkpoint after941; remote PR8 remains4ad2d0c. Keep the selected
+03:21:22UTC backoff; afterward recheck HEAD/no active CI and fast-forward directly
+to the latest checkpoint once. Current native/denied/model18/upgrade/full visual/
+AI/license/8GB proof and owner backup remain open. No delivery, release, key,
+secrets, PR7, other-product or schedule change.
+
+## 4December01UTC — actual SDK cache hit; compile-classpath Maven429
+
+Remote4ad2d0c/CI47242521154attempt1 actually executes177tooling/68business and
+four pinned SDK cache verification PASS/0SDKGET. MainJava compiles, then three
+fixed host-test dependency POMs return MavenCentral429 at unit-test compilation.
+No CIhost/newAPK/native/model18/upgrade. The empty APIstep summary was incomplete;
+actual job log and downloaded3-file checks artifact prove execution.
+
+The new configuration-only candidate lets default-branch/same-repoPR jobs save
+normal Gradle dependency metadata, retaining fork/nondefault-dispatch read-only
+scope, all signing/privatepath/configcache and test safeguards. Workflowparsed,
+four policycontexts reviewed,177tooling PASS. App/14helpers/pins/version/tests
+unchanged; reuse4adactual local546host/build/lint proof, no newGradle execution.
+ActualCIcachepersistence is unverified; it cannot fill a cache during ongoing429.
+
+Save this candidate as an unadvanced GitHub checkpoint. No PR8 branch move/CI/
+Maven before chosen03:21:22UTC backoff; this is ourpolicy, no provider header was
+available. AfterboundaryfreshHEAD/noactive check and oneCI. Read
+[actual evidence and precise resume step](evidence/da-intelligence-0.15.0/dec04-gradle-cache-persistence/README.md).
+All current native/denied/model18/upgrade/fullvisual/model/inference/ELCH/license/
+8GB/ownerbackup requirements remain open. No newAPK or official publication,
+secrets/key/PR7/otherproduct/schedule change.
+
+## 4December — actual native43/44; call navigation-control repair candidate
+
+dc678e1/CI47224349010 validate actually passes543host/177tooling/68business,
+builds/lint and independent permanentAPK5a3/c48signature verification. Main
+native43/44 fails only Graphite/light/normal/font1.3 white navigation glyphs on
+pale background. Three actual originals viewed;45samples/stable0/terminalnav
+counts0 do not constitute a full sample history. Font/config/navigation-window
+recreation supports a control-handoff hypothesis, not an established cause.
+Restarteddenied/nine-gate completion/model18/upgrade did NOT run; no newAPK.
+
+Candidate production ownership/focus resync and bounded numeric sample history
+now actually pass546uniquehost/50classes,177tooling, debug+Androidtest builds,
+lint0errors19warnings offline. Three new host cases exercise real cached
+framework controls, lifecycle cancellation andAPI26; the same reacquisition
+test actually fails on isolated oldproduction24vs0. Original14helpers/signing/
+pins/version/44IDs and contrast thresholds/timing remain exact. Fresh CI and
+native/denied/model18/upgrade/fullvisual still required. Read
+[actual evidence and limits](evidence/da-intelligence-0.15.0/dec04-call-bar-ownership/README.md).
+
+An actual usage error stopped the initial Gradle attempt BEFORE execution;
+SAME command/reviewer resumed normally after the displayed boundary at01UTC.
+No bypass/parallelCI or model/account/agent replacement. Preserve PR7, schedule,
+other products and existing secrets/key; ownerbackup/realmodel/inference/ELCH/
+license/8GB remain open. The prior ad2 full282review does not approve this
+changed application tree. No official publication or APK delivery.
+
+## 3December22UTC — actual offline543; public runtime SDK cache checkpoint
+
+Latest actual c7390da/CI47137866298attempt2 FAILURE reports543host cases:
+85PASS/458runtime-SDK HTTP429/0skip; native/model/upgrade did not execute.
+New CI-only verified four-jar cache and offline Test-worker configuration
+actually pass543uniquehost/50classes,177tooling including13new contracts,
+68business, debug+Androidtest builds and lint0errors/19warnings. All76Gradle
+tasks were rerun offline; no registry request or newCI. App/old9/signing/pins/
+upgrade unchanged. Save GitHub commit/checkpoint without advancing PR8 until
+selected23:06:57UTC backoff, then freshHEAD/noactive check and one CI; no gate
+skip, endpoint switch or rate-limit bypass. Read [actual evidence and exact next
+step](evidence/da-intelligence-0.15.0/dec03-robolectric-cache/README.md).
+
+The actualad2 full282-original visual review is now completed:274PASS plus8
+app-content passes with explicit Android shade-navigation contrast caveats.
+Fullledger retained; no blanketvisualGO/connecting-layout/model18/upgrade proof.
+This supersedes only the earlier incomplete-review checkpoint. No new APK
+delivery/release or owner-backup confirmation. Optional external model import,
+downloads/format/engine/inference/ELCH license/8GB proof remain open. No changes
+to schedule, PR7, other products or existing permanent key/secrets.
+
+## 3 December2026 — actual44/44 and denied/restoration; model host setup repair
+
+ad2c03f/CI47131214716 completed FAILURE only after actual543host/50classes,
+160CI+68business/permanent signature and main44/44/restarteddenied1/permission-
+UID-package-AppOps restoration PASS. Root replayed all9gates from cleanad2,
+with exact report equality/282automatic PNGs. The current ACTIVE call frame was
+actually viewed: full hangup/separated labels; no full282review or connecting
+layout claim. Its model host failed at the direct airplane broadcast(exit255)
+before model instrumentation; restore broadcast also failed. Raw settings match
+the original0/1/1.0 but `state_restored:false` correctly rejects the phase. No18
+model frames/upgrade/new delivery. Authentic evidence and limits:
+[dec03-airplane-control](evidence/da-intelligence-0.15.0/dec03-airplane-control/README.md).
+
+CurrentPython-only repair uses ConnectivityService's airplane command and actual
+before/during/restored service queries. Raw stdout/stderr/command/status/timeout
+bytes are saved before checking; all restoration steps remain independent and
+any error still fails despite matching final settings. Actual10focused/164CI
+contracts PASS. App/238inputs and all9old/signing/upgrade helpers unchanged;
+ad2 host/build/lint/native evidence remains scoped to that run, not a new model
+phase. Fresh wholeCI/model-center18/upgrade/visual is required. Owner backup,
+official release, real model/engine/import/download/inference/8GB work remain open.
+
+## 3 December2026 — actual native transition failure and bounded repair
+
+CI47125337937/31bb648 completed FAILURE: validate542host/50classes,
+160CI+68business/signing PASS; Android main43/44. Only the assistant confirmed
+call's end-button geometry failed. Original44-case JUnit/raw failing-case logcat
+and both actual screenshots were downloaded, digest/CRC checked and retained in
+[dec03-native-call-transition](evidence/da-intelligence-0.15.0/dec03-native-call-transition/README.md).
+The connecting frame is incomplete; the later ACTIVE frame has full controls.
+Raw DIALING->ACTIVE transition and production dock replacement support a stale
+target hypothesis; no original per-view attachment/AX dump exists. Current
+test repair waits exact owned Call/token ACTIVE, resolves the current end for
+strict geometry/capture and again for native touch, and retains safe numeric
+failure diagnostics. Original geometry/44IDs/nine verifiers/signing/upgrade
+guards remain. Actual20focused host/all5styles regression,160tooling/builds/
+lint0errors19warnings PASS; fresh full host/native/denied/restoration/model-center/
+upgrade and actual visual review are still pending. The model-center phase has
+not executed and no new APK may be delivered from this failed run.
+
+34 exact public engine source/notice documents were collected and Git-blob
+verified; see research/sherpa-onnx-2.0.3-dec03/license-closure-followup. Complete
+binary/dependency license closure, ELCH/model identity/license/tokens, real
+import/download/engine/Hebrew inference/8GB proof remain open. Existing permanent
+secrets are accepted; owner-independent backup remains unconfirmed and official
+publication remains blocked. Last delivered db4 test APK must not be resent.
+
+## Model status/file-inspection screen; fresh native phase pending — 2026-12-03 UTC
+
+Remote parent c055a4b904cf61f468c9c71e71f34d2ce1c2b04a / CI47065151401 actually succeeds523host/48classes,154CItooling+68business,44native + restarted-denied/restoration,9gates/282automaticPNGs and same-permanent-key baselinecode24 -> test-onlycode25 upgrade/data preservation/cleanup. An independent auditor downloaded/checked all3archives, actual APK/candidate and pulled installed bytes/signatures, raw protocols and clean c055 nine-gate replay. Baseline1386397bytes/SHA256a7102c040ba144fb946bbe173e0fade746e852b23b4988fe74ed39b445cb803c; candidate1386413bytes/SHA2561eb2f89f51bffd9144c9d6519bb54f316465f25c8eba87b973777ba2afa52c12. Approved c48c08f7…efd4fe, no new key/re-upload. No fresh full c055 visual review or delivery. The last test APK link was actually sent in the previous final: db4b543/artifact15679896834/aba0e12c…e99922; do not resend or attach that proof to newer bytes. Backup/fullvisual/publication remain unconfirmed/closed.
+
+New ModelManagerActivity is nonexported/reachable from the existing final Settings card without section-key renumbering. Actual per-slot missing/stored-engine-unavailable/corrupt/unavailable status reads off UI. Explicit deletion binds the displayed generation, rejects stale replacements, preserves the other slot and explains cleanup uncertainty. Unknown/corrupt pointers never yield guessed deletion scope. A local SAF inspection action reads an explicitly selected contentURI without persistent grant/network or file retention;2GiB-bound actual bytes, complete EOF+successfulclose SHA and prefix-only feedback. No real import/catalog/model validation/engine/inference is added. Cancellation closes stream/provider opening on separate executor tasks, suppresses partial/late hashes, remains Cancelling until actual exit and bounds active provider reads. Rotation retains application-context work; only a request counter is saved, never URI/action replay after death. Light/dark/AMOLED/RTL use current palette and modern native bars. Basic dialer/data/permissions/version/signing remain intact.
+
+Actual local542uniquehost/50classes,196Python/160CI-selected, debug+Androidtest builds and lint0errors/19warnings PASS with --offline caches.19newhost cases:10stream/hash/bounds/cancellation,8screen/descriptor/lifecycle/deletion/palettes and1Settings route/key-preservation. Initial focused failure (23/24) concerns Robolectric's two launch queues, not an app replay defect; corrupt-pointer classification was a real review fix/regression. Native-only final layout wait retains exact full-visibility assertion and needs final compile evidence. Original8helper files/ninthgate/44defaultIDs unchanged; actual mainDEX excludes all new/old test fixtures. See dec03-model-center-local logs/JUnit/lint/manifest/scope and independent c055 protocols.
+
+New separate model_center_phase runs after all original44/denied/restoration/9gates and before unchanged upgrade probe. It requires disposable API33/permanent code24, actual airplane/WiFi-off/font1.3,6palette/RTL observations and13native checks/18compositor captures with actual descriptor/hash/prefix/error and scoped-delete assertions. Host keeps raw before parse and restores radio/font independently after pull failures; native independently restores owned selections/sentinel/provider/preferences without touching unknown selection. Actual picker intent is intercepted to a local synthetic provider: no manual DocumentsUI or real model import claim. Native phase/new18images/300total and fresh visual proof are NOT executed yet. Stop on actual usage limit, no overlap/new CI until current source is saved/tested. Continue authenticated catalog/real validator and SAF import/download/engine/reader-lifetime work; exact ELCH/license/token hash and8GB evidence remain unresolved. Do not change PR7/NEX/other products/schedule.
+
+## Actual tested permanent baseline and generation-bound model import — 2026-12-03 UTC
+
+PR8 source db4b5438091223c50646811394fbf03d9d1e2791 / CI47020354420 is SUCCESS. Actual520uniquehost/48classes,154CItooling+68business,debug/lint/permanent signature,44/44main native, separately restarted denied-runtime1 and exact permission/UID/package AppOps restoration, retained exact installed APKs/runner,9gates/282PNGs and real same-key code24 -> test-onlycode25 install-r/data preservation/cleanup all passed. Root independently downloaded/checked archives and actual baseline/candidate signatures, compared installed APK bytes, revalidated raw seed/verify/cleanup and replayed all9gates from unchanged db4 source. Tested baseline1386325bytes/SHA256aba0e12c699fc08e0788afd44c6d89fcceced36cd0efd3771e2f6bb500e99922, permanent c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe. Artifact15679896834 is test-only, not approved official publication. No old0.14/future0.16/physical-device/model-file-retention claim; all3 secrets accepted, private independent owner backup still unconfirmed. See dec03-tested-permanent-baseline for exact URL/archive hash/protocols.
+
+All282fresh original PNGs were actually opened:276PASS +6APP_CONTENT_PASS_WITH_PLATFORM_CHROME_CAVEAT,0app-contentfailure/0incomplete/0unreviewed. Six Android-owned notification-shade frames have poor white navigation glyph contrast on pale stock SystemUI; notification content/actions fit. Root independently viewed one; no app cause or unchanged comparison inferred. Full visual/OS-chrome approval remains false, not blanket282PASS. The previous app-owned Pixel light call bar is now readable with actual328/468/480 contrasting glyph pixels, and the real denied response is fully visible. All101call-bar sidecars match independently decoded PNG pixels, all prior8helpers/44IDs/strong permission assertions/signing pins unchanged.
+
+The subsequent unused ExternalModelStore import API now requires expectedGeneration captured when confirmation was displayed, including null for explicitly empty. Under Guard, the actual pointer must match before source opening, budget or staging; a later identical replacement, newly selected model or deletion rejects STALE rather than replacing another selection. Three new meaningful file-transaction regressions and the previous26 pass with direct javac/JUnit29; independent source review GO. UI must not refresh expectedGeneration inside its positive-click handler. Actual new-source full local preflight passes523uniquehost/48classes,190Python/154CI-selected,debug+Androidtest builds and lint0errors/19warnings using --offline caches. All236app inputs match testeddb4 except the two independently reviewed new hashes. Fresh CI/native remains required for this changed source; db4's tested APK is separate. This remains storage only: no SAF/model screen/catalog/real format validator/download/engine/inference or reader lease. Basic dialer remains independent, both models optional/external-only.
+
+One public sherpa-onnx2.0.3 AAR was actually downloaded:52411426bytes, published/actualSHA2564c766e2e74c9d33d595338c21fe3b305c73ba45d47e96a235675c33142a2ec50,26safeCRC-checked entries, four ABIs and actual64bit ELF/compiledJava API inspected. No model weights or AAR/native binary committed/packaged. AAR has no license/notices; transitive closure, Android load, actual Hebrew inference and8GB measurements pending. Raw-pointer wrappers/no inspected native cancel require serialized ownership, mic stop/stale result invalidation, join before release, and tested process boundary for crash-containment claims. Kotlinstdlib dependency is absent from flat AAR. Exact ELCH identity/license and Zipformer token hash remain unverified, catalog disabled. Public v2 source/removal notes and actual JNI contradict an automatic old eSpeak/Piper GPL assumption; no full SBOM/provenance claim. Metadata/API/ELF/license-source inspection retained in docs/research/sherpa-onnx-2.0.3-dec03. No schedule/other-product/PR7 changes or overlapping code/Gradle owners.
+
+## Actual baseline upgrade PASS; new visual repair and model-storage foundation — 2026-12-03 UTC
+
+Remote parent remains94d8673/PR8. One bounded CI46963819643 retry after the Maven429 cooldown succeeded:150 CI tooling+68business+493host47classes, permanent signing,44/44main native, actual restarted-denied1 with permission/AppOps restoration, nine gates/282frames, and real same-key0.15/code24 ->0.15.0-upgrade.test.1/code25 install-r with exact owned contacts/settings/archive/private-journal/UID preservation and cleanup. Root independently downloaded/hashed/verified the APK and replayed9gates from clean94source. Native-tested/validation APK bytes match1373145bytes/SHA2560e5ca442dab3ddbc025a7ec7bfa3129e9826d1084691fd28a275a82d737b26ce and approved c48c08f7…efd4fe. No0.14 or future0.16 claim; no new key/secret upload request. Owner-independent backup still unconfirmed; publication remains closed.
+
+Actual complete review of all282 original94PNGs:280PASS/1FAIL/1INCOMPLETE/0unreviewed. Fresh Message fit passes. White-on-light native Back/Home/Recents in call-pixel-light-audio-english-no-bluetooth.png was independently reopened; raw decoded counts in three glyph regions0/0/0 versus historical readable328/468/480. Runtime-denied screenshot has no sensitive rows but omits its response below the viewport. No fullvisualGO or APK delivery despite functional CI success. All raw results, independent reports, archive bindings and per-frame visual records preserved under docs/evidence/da-intelligence-0.15.0/dec03-baseline-native-and-model-storage.
+
+Current source reapplies legacy/InsetsController bar appearance after call-window focus. CallLayout capture now awaits3 consecutive actual contrasting frames within5s/50samples and exports the exact checkedBitmap, replacing the differently timed shell capture. Null/transient geometry resets stability. Native sidecars and the ninth Python gate independently require status+each of3native glyph contrast in all101five-style call frames, excluding8notification/return frames. Pixel audit actually rejects the observed failure. Runtime denied now requires revealed full native physical/AX/text layout and exact production response before capture; unsupported response uses same strict helper. All44default IDs, original8gate helpers, noteOpNoThrow/runtime flags/restoration checks and version/signing guards remain unchanged. Actual root cause of the earlier SystemUI timing is not claimed proven; fresh native/visual execution is required.
+
+ExternalModelStore now implements only a package-private unused AI/STT storage foundation: immutable reviewed multi-file specs/hashes/license receipt, bounded stream/disk checks, stream-closing cancellation and commit linearization, complete audits before/after generation promotion, CREATE_NEW/synced files/atomic pointer/readback, conservative checked/unchecked uncertain-outcome retention, stale-confirmation-bound scoped deletion, corruption handling and owned-staging recovery under a store-wide file lock.26 actual host transaction tests use tiny synthetic fixtures only. State is STORED_HASH_VERIFIED_ENGINE_UNAVAILABLE, never READY. No UI/SAF/catalog/download/microphone/model weights/engine/inference or actual model-format validation is added. Future engine readers need coordinated unload/leases before replacement/deletion. SAF/Android-filesystem/airplane-mode/real-model/8GB/model-data-upgrade/physical-power-loss checks remain pending. Both models stay optional and external; dialer/archive/backups/features remain independent.
+
+Final actual local preflight on236 frozen source inputs:520unique host/48classes,190broad Python (154CI-selected), debug+Androidtest builds, lint0errors/19warnings PASS. Gradle used --offline with authorized local caches; no Maven bypass/mirror/version or historical gate change. All frozen inputs unchanged; logs/JUnit/lint ZIP/source hashes saved. Earlier quota stopped the read-only review; same work resumed after displayed cooldown, no model/account switch. Root alone edited/ran Gradle; read-only reviewers found/corrected transaction and capture issues. PR7 WIP/otherproducts/schedule untouched. Next: save one cohesive source/evidence commit to feature/da-intelligence-0.15, one fresh CI (no overlap), inspect actual44/denied/restoration/101bar-proofs/282images/upgrade and perform full newvisual review before APK delivery; continue actual model manager/SAF/engine work without fake capabilities.
+
+
+## Permanent signer accepted; installed native handoff and whole-word action repair — 2026-12-02 20UTC
+
+Owner explicitly confirms all3 repository Actions secrets uploaded. Do not request another upload without a new demonstrated failure. Checked HEAD55bd1c0/PR8/no active run, requested one authorized failed-job retry of46858627541. Validate now succeeds with the existing owner private entry, actual builds/tests/lint and permanent certificate. Root downloaded native-failure and validation APK archives, verified their ZIP hashes/CRC and equal1372405byte APK SHA25644fe7e839358a55c09701865659c1b48f50e651c43577d62e103a00428d21a17, independently ran real apksigner/aapt/current helper: one RSA3072 signer exactly c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe. This proves key acceptance/signature for that source, not owner-independent backup or release approval. Backup remains unconfirmed; no new key, upload request or publication.
+
+Actual main native44/44 passed in both19:31 and fresh20:20 artifacts. Raw UTP sets uninstall_after_test:true for main AND test APK, then raw runtime dumpsys says Unable to find package: com.dacaller.app. Both stopped before actual restarted denied/restoration/upgrade. Cached AGP8.7.3 bytecode independently confirms the exact retention property. Repair: connectedDebugAndroidTest uses -Pandroid.injected.androidTest.leaveApksInstalledAfterRun=true; new verify-native-retained-install.py pins API33/emulator serial, pulls both installed User0 APKs, compares exact built hashes and actual packaged wrapper/target before other gates or permission mutations. Raw failures/hash observations are retained. It never reinstalls, uninstalls, clears data or changes permissions. No original gate/assertion or44-case count removed. Both workflow path lists include the new helper.
+
+Full actual visual review of all281 present19:31 original PNGs:280PASS/1FAIL/0unreviewed. The missing required runtime-denied frame prevents282GO.9assistant frames passed visible review, including corrected short hint and full unsupported response. Sole failure modern-recents-inline-light-en.png SHA4721cd66…27144f breaks Message intoMessag/e. Root reopened it; PR8 now uses native-measured whole-word action text with cached TextPaint and11sp recovery, keeping every target/style/description/number handler intact. Implementation/tests copied from already-existing isolated PR7 WIP; its original files were not modified, reset or pushed. Only FastPages.java changed in production. Native Graphics tests cover EN/HE,3palettes, known/unknown contact,320dp/font1.3/full-word actual linebreaks/48dp/AX and wider-row size recovery.
+
+Actual local final preflight:493 unique host cases/47classes,186 broad Python contracts (150 CI-selected, including7 new retention cases), debug+Androidtest builds, lint0errors/19warnings PASS. Initial broad run found2 historical0.12 fixture errors using today's stronger followup file; tests now copy existing exact byte-pinned historical fixtures and explicitly reject today's changed source. Old signing policies/helpers/pins/functional gates/release workflows remain unchanged. Source hashes, authentic logs/JUnit/lint ZIP, raw failure evidence, independent signature and complete per-frame review are under docs/evidence/da-intelligence-0.15.0/dec02-retained-install. Independent source reviewGO is not native execution. Fresh repaired new-source44/restarted-denied/restoration/nine gates/282visual/same-key higher-code install-r+data-preservation still required before APK delivery. No0.16/physical-device/owner-phone claim.
+
+New owner model contract overrides older bundling plans: BOTH weights external and optional; basic dialer independent, local SAF import offline, deliberate authorized online downloads with validation/cancel/delete/replace/errors, offline inference, no personal uploads. Updated roadmap records concrete storage/download/engine/read-tool/consent/testing sequence. Current APK still has no model center, inference engine or network permission; no AI/STT/recording/transcription/summary/memory execution is claimed. Read-only primary research found a public CC-BY-4.0 Hebrew Zipformer2/sherpa-onnx candidate with three exact published LFS hashes/sizes, but token hash, actual engine/runtime/device measurements and exact ELCH1.10.1 ARM64 bundle identity/license remain unverified. No weights/APKs extracted/downloaded or NEX repo accessed/changed. New research docs/research/external-models-2026-12-02.json keeps catalog disabled. Continue actual model-center implementation after repairing native handoff; no schedule/other-product change or overlapping code/Gradle work.
+
+
+## Same-key0.15 higher-code upgrade fixture implemented, execution pending — 2026-12-02
+
+PR8 continues froma8c107e only; previous CI46822553381 remained signing-blocked with native skipped. No duplicate retry or key generation. New verify-upgrade-baseline-015.py builds0.15.0-upgrade.test.1/code25 in an isolated version-only worktree with the existing verified permanent identity; original source/tested baseline bytes stay untouched. It runs after and replays all44/native/restarted-denied/restoration/nine gates, pins the actual API33 emulator serial, checks pulled installed APK bytes and actual PackageManager signer/version/UID, performs adb install-r, compares ContactsProvider raw/Data IDs/values, typed real settings, private archive metadata/unrelated-row hash, binary sentinel and finalized ownership-journal hash, then performs narrowly owned cleanup. No uninstall/downgrade or0.16-tested claim.
+
+The test-only runner wraps InstrumentationTestRunner: ordinary arguments delegate to the original platform onCreate/onStart; explicit fixture_phase selects seed/verify/cleanup. Runtime-denied launcher now targets that packaged wrapper; default44 method IDs remain unchanged. Actual aapt verified final component/target/functional-test metadata, and test class is absent from main APK. Native default44 dispatch and real install-r are UNEXECUTED, not inferred from compile. Missing/corrupt journal and ambiguous identity fail cleanup rather than claiming data removal. Marker original-values hash is bound across upgrade and back into cleanup. Candidate processes/worktrees are owned and bounded; raw failure evidence is preserved without secrets.
+
+Actual143tooling/13upgrade contracts PASS, including unmocked real temporary public-source Git + signing source-context interoperability. Debug+Androidtest builds PASS; lint0errors/19warnings. Main local APK bytes, all app main/test sources and production manifest are unchanged; prior authentic492host/47classes are retained, not rerun. Independent final source review GO and authentic logs/manifest/hashes under docs/evidence/da-intelligence-0.15.0/dec02-upgrade-fixture. No permanent-key/candidate APK/native/data-preservation/visual/publication PASS claim. Owner backup/secrets still required; fresh CI after source push remains necessary. Existing signing helpers/pins/old release workflows, PR7 WIP/data/otherproducts/schedule unchanged.
+
+
+## Assistant hint and visible unsupported-response proof — 2026-12-02 06:00UTC
+
+PR8-only continuation from1de008b; no other agent/Gradle work was active. Remote still pointed at1de008b. Its CI46815815993/validate143237023971 had also stopped at permanent-signing preparation; Android native was skipped. No redundant retry or key/policy change was attempted. Owner-controlled existing-key backup/secret setup remains required as previously documented.
+
+A real visual defect in assistant-entry-light-en.png is corrected at source: the long clipped example is replaced by short visible EN/HE Name or command / שם או פקודה, while the full original example is available as AccessibilityNodeInfo hint text. The delegate calls super and keeps live editable node text; state saving, autofill/IME privacy, generation, permission and explicit confirmation behavior stay intact. Actual focused13/13 host cases passed, including Native Graphics font measurement at252dp input width/font1.3 for both languages, full accessible hint/current text, no implicit call and dismiss cleanup.
+
+The native unsupported-command case now reveals the real response TextView, requires full stable physical/global/native-accessible bounds plus complete nonellipsized layout before taking its real compositor screenshot. Native palette proof additionally measures hint width against the actual field and checks the full accessible example/current text. The ninth Python gate independently validates these new fields; synthetic schema/refusal tests do not imply native execution. All40legacy+4assistant method IDs,10assistant captures and eight original gates remain required. Full492host/47classes+130tooling and both APK builds PASS; lint0errors/19warnings. The reviewed native line metric now uses getLineMax to exclude invisible trailing wrap whitespace; final Androidtest compile/lint PASS. Production/host inputs stayed identical after the full suite. Fresh native execution/visual is still PENDING.
+
+Correction to the previous partial visual review: root and independent reviewer reopened the exact original English confirmation PNG24c02b1589f795643756f311a5123b786155f8184b32723df6f924a0690008ed. CANCEL and CALL are clearly separate; the prior joined-label failure was incorrect. The original review is preserved and an explicit hash-bound erratum is retained under dec02-assistant-hint-visibility. No confirmation-button layout/handler was changed. This does not approve full282visual review. PR7 word-fit WIP, other products, signing guards, data and hourly schedule remain untouched.
+
+
+## FreshCI46815530308 blocked on missing permanent identity — 2026-12-02 05:14UTC
+
+Implementation commit83677bb0e4adcd459bf239950bc93caa7341d8cf was pushed to PR8. Fresh CI46815530308/validate143236082833 actually FAILED in permanent signing preparation before build/tests; all three job environment entries (`DA_CALLER_KEYSTORE_BASE64`, `DA_CALLER_KEYSTORE_PASSWORD`, `DA_CALLER_CERT_SHA256`) were empty in the actual GitHub log. This proves they were not supplied to that job, not whether any inaccessible repository/environment secret exists elsewhere. Native/android-ui was SKIPPED, so new runtime-denied/restoration and actual permanent APK signer are still NOT VERIFIED. The explicit error was: "Permanent0.15 identity requires all three repository Actions secrets; no temporary-key fallback." Verbatim sanitized failure lines and availability-only JSON are in dec02-ci-repair/current-ci-signing-block.*. No retry/duplicate CI, key generation or guard weakening was attempted.
+
+Local actual final results remain491host/47classes,129tooling, both APK builds PASS, lint0errors/19warnings; authenticated logs/JUnit/lint and separate final contracts retained. Workspace local debug APK is not delivered. Owner must verify independent private backup of EXISTING JKS/password and run the documented Windows setup script to configure all three REPOSITORY Actions secrets using the already authorized account. Do not send secrets in chat. Resume coordinated CI after the real setup change, then fix recorded visual findings/complete runtime evidence and the actual same-key higher-code upgrade fixture. Model/speech integration remains later roadmap work. Existing hourly schedule stays unchanged; PR7 isolated work and unpublished local historical evidence are preserved.
+
+
+## Permanent0.15 baseline and runtime-denied repair — 2026-12-02 UTC
+
+The latest owner decision replaces all old0.14/beta.9 matching-key requirements for0.15. The owner has already made the permanent RSA3072 JKS with alias `da-caller`; public cert `c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe`. No new key was created or requested here. Independent private backup confirmation and repository-secret upload/contents remain unverified. Runtime secret bindings being empty is not evidence that repository secrets are empty.
+
+A separate `DA_CALLER_SIGNING_BASELINE_015.json` and `da_caller_baseline_signing.py` pin that certificate and com.dacaller.app/0.15.0/code24. Both build jobs now require the complete permanent identity, verify its private-entry certificate before Gradle, then cryptographically verify the actual built/native-tested APK and aapt identity/source/input hashes. Missing/partial/mismatched identity fails without a temporary-key fallback. Historical default policy, beta.9/0.12/0.13 pins, helpers, release workflows and receipts remain byte-identical. Publication stays blocked: owner backup, actual same-key higher-code install-r/data retention, fresh software/native/full visual evidence and final approval still required. No future0.16 or compatible upgrade claim.
+
+Independently downloaded and authenticated artifact15319671206 from CI46282667886 at4c37011:18129778bytes/SHA256fd979996bba5c49d130925bde1f7a79dc7bfaa67375b125d297076b9c9199c08,390safe entries/CRC valid, real44/44 mainJUnit0fail/error/skip. All272legacy automatic frames passed. Host runtime-denied phase failed in the initial permission parser; no raw runtime-permission files were included because the old script saved them after parsing. Actual raw job excerpt/JUnit/audit retained under `docs/evidence/da-intelligence-0.15.0/dec02-ci-repair`.
+
+The host parser now selects exactly one package record, User0 and runtime permissions section, rejects duplicate grants/records, and saves raw dumpsys before parsing. AppOps gets/sets explicitly use User0, parse UID/package modes independently (even get --uid may show both), resolve absent API33 overrides to allow, restore both scopes and bind before/restored raw observations into evidence. Actual noteOpNoThrow denial and all44 native assertions remain unchanged.129Python contracts and actual491host methods/47classes passed with0fail/error/skip; debug and Androidtest builds passed; lint0errors/19warnings. Local APK is not a verified permanent-signer/native candidate and is not delivered. Fresh44+restarted denied+restoration still required.
+
+Root actually inspected all9 available assistant raw images: clipped initial English hint, visually joined CANCEL/CALL buttons, and unsupported-response screenshot lacking its below-viewport result require follow-up. This is partial review, not full282visual GO. PR7's uncommitted Message-word-fit polish remains isolated/preserved; no unreviewed source was mixed in. Old local unpublished67d16d5 research was recovered as documentation only under `docs/research/local-model-hebrew-asr-2026-11-27`; weights/inference/RAM/accuracy/latency remain NOT TESTED. No model/speech/memory/summary implementation claim or APK delivery.
+
+Owner-local Windows setup instructions: `docs/signing/owner-windows-setup.ps1`; see current signing NEXT_STEPS. Do not run init or paste secrets into chat. Existing hourly automation unchanged; no overlapping code/Gradle work.
+
+
+## Source checkpoint after actual usage stop — 2026-11-27 09:03 UTC
+
+No overlapping agent or Gradle work was active on resume. The previous native
+review and CI-monitor agents actually hit a usage limit (reported retry8:04AM,
+timezone not established); no model/account/route change was used. This later
+scheduled run saves the accumulated source checkpoint before further validation.
+
+PR7 polish16776bf21d7a820065be130ce56810318c77ffa1 is pushed. Its CI45933643106
+now reports SUCCESS; authentic artifacts and the new272visualreview still need
+collection. Historical1a actual review remains266PASS6FAIL. The five polish source/
+test files were also integrated into PR8; no AI work is mixed back into PR7.
+
+PR8 now targets0.15.0/code24 with all22old changelog entries byte-preserved.
+Source includes safe matching/numeric identity, stale confirmation/query invalidation,
+synchronous Cancel disarm, actual AppOps/runtime permission checks, and dedicated
+44case+raw restarted-permission/282image gate drafts. Shell/Python syntax passes,
+but current full host/build/lint/Androidtest/native execution is PENDING. The20
+focused host tests passed before the last numeric/Cancel corrections, not after;
+10pureJava parser methods pass. Do not inflate this to a current22/full-suite pass.
+
+Independent review caught contradictory raw instrumentation terminal acceptance;
+the author strengthened it, but final independent native review was quota-stopped.
+Review and run all contracts before trusting any new native result. Save failures
+truthfully. Permanent signing/backup/admin setup and installed version remain
+unresolved; a version question was asked asynchronously. No new key, signing pin,
+old exception, official release, APK link, model/speech/summary claim or other
+product change is authorized or performed by this checkpoint.
+
+## Active 0.15 continuation and saved quota checkpoint — 2026-11-27
+
+The owner explicitly authorized local AI and the new hourly continuation on
+26 November. This supersedes historical AI deferral and the earlier stopped
+schedule for this newly requested work. PR8 remains feature/da-intelligence-0.15,
+base70be2a0d63dba70eaedad9a50490e56d7d3197c5. PR7 remains isolated at1a492678.
+Both previously delivered test APKs must not be resent; no official signing
+exception or matching-key update is implied.
+
+A real usage-limit error stopped the previous run. Resume only in a later
+scheduled run with the same authorized account/model; no bypass. On this resume,
+no other agent, Gradle process or emulator work was active. Current work is local
+WIP, not yet pushed or represented as verified. Root is the only Gradle runner.
+
+Current changes: shared Unicode/formatted-phone matching (9 direct pure-Java
+JUnit methods actually passed), stale-confirmation/input/queued-query invalidation,
+effective runtime plus AppOps read gates, and11dialog host tests awaiting execution.
+The first focused build really failed because android.content.PermissionChecker
+is not public SDK; the corrected public AppOps implementation is NOT YET retested.
+Version0.15.0/code24, bilingual changelog and strict current-version catalog
+contracts are coordinated; all22older entries are byte-preserved. No model,
+speech, transcription, summary, durable key or upgrade test has been implemented.
+
+Dedicated native WIP has4assistant methods plus a restarted runtime-denied phase,
+10assistant images, strict44method profile and ninth source/hash-bound gate.
+It is UNCOMPILED/UNEXECUTED and run-android-ui.sh integration is still incomplete.
+Keep the original40methods/272images/eightgates mandatory. Never fake JUnit/raw
+instrumentation, a screenshot, a grant revocation or a successful call.
+
+PR7 authentic40/272source1a492678 evidence is retained privately at
+/workspace/work/nex-014-ci-45773402159; lossless sheets and five completed group
+reports are /workspace/work/nex-014/visual-1a49267. The245nonmodern frames were
+actually viewed; six failures across two causes remain:2Hebrew notification
+activation labels truncate and4large-font English Contacts hints clip. Root has
+actually viewed16of27modern frames; remaining11are UNREVIEWED. A full272visual
+PASS is not established. Initial false positives in two reviewer groups were
+corrected by raw-frame inspection. The detached1a source worktree has no UI fix
+applied yet; do not touch stale dirty /workspace/D.A.-Caller-nex-014.
+
+Signing: current environment reported zero secret bindings and no vault/create/
+repository-secret setter capability. That does not prove repository secrets are
+empty. Recovering an owner-approved matching private key or supplying a durable
+owner-controlled backup/admin route remains required; no key, secret or pin was
+changed. Continue nonpublication work, preserve all old release protections,
+no uninstall advice, and no physical or matching-key-upgrade claim.
+
 ## Visual polish locally verified; fresh emulator review next — 2026-11-27
 
 The isolated two-cause polish passes469 unique host methods in45 classes with

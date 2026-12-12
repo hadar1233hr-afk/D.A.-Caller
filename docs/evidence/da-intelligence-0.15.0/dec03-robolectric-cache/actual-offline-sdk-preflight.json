@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "downloads_explicitly_allowed": false,
+  "lock_sha256": "1c1082ebee7df05e64887236eba23d6f7801cd3c618905283ba1146aea3e1cb3",
+  "request_policy": "one GET per missing artifact; no redirects, retries or alternate endpoints",
+  "artifacts": [
+    {
+      "file": "android-all-instrumented-8.0.0_r4-robolectric-r1-i7.jar",
+      "request_attempts": 0,
+      "verified": true,
+      "source": "verified_cache"
+    },
+    {
+      "file": "android-all-instrumented-9-robolectric-4913185-2-i7.jar",
+      "request_attempts": 0,
+      "verified": true,
+      "source": "verified_cache"
+    },
+    {
+      "file": "android-all-instrumented-13-robolectric-9030017-i7.jar",
+      "request_attempts": 0,
+      "verified": true,
+      "source": "verified_cache"
+    },
+    {
+      "file": "android-all-instrumented-15-robolectric-12650502-i7.jar",
+      "request_attempts": 0,
+      "verified": true,
+      "source": "verified_cache"
+    }
+  ]
+}

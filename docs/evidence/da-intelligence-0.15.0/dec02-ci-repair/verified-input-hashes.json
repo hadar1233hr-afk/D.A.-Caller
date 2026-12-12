@@ -1,0 +1,9 @@
+{
+  ".github/workflows/android.yml": "eaa6c2f2a346b019be9650caf824e5896f9b7a0eb8f03c30e7c0152f3cf84249",
+  "scripts/verify-local-assistant-native.py": "770ed2de2fcbb0092867333d2b2a3c47eb6a33ee66c81c5950d95c0a30bc7487",
+  "scripts/tests/test_da_caller_local_assistant_native.py": "72265069d10326f14634b8c27e2bca71dc27c01319993c343eb45354171b35a3",
+  "scripts/da_caller_baseline_signing.py": "f3131cd6def841973bc7a3bdc0c6f5548f9d9b9792b5cfb2842684d6e4ae72f0",
+  "scripts/tests/test_da_caller_baseline_signing.py": "cb29d90fa0b812b24e3955787d0b11c60632e7eb49431c39af7c72026e4d5850",
+  "docs/DA_CALLER_SIGNING_BASELINE_015.json": "9912720f380e296897077a629dcf64edbf752a4312c5a040fac6a1f5bb55558d",
+  "docs/signing/owner-windows-setup.ps1": "d9d91c15656b785cdd859f6fa77a78a08023e03ab2db788626f862687484f1b4"
+}

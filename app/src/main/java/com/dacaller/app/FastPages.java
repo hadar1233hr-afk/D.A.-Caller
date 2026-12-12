@@ -646,8 +646,44 @@ final class FastPages {
   action.setPadding(dp(2),dp(5),dp(2),dp(5));action.setBackground(bg(panel(),16));
   LinearLayout.LayoutParams params=new LinearLayout.LayoutParams(0,-1,1);params.setMargins(dp(2),0,dp(2),0);parent.addView(action,params);
   ImageView icon=stroke(glyph);icon.setImageTintList(ColorStateList.valueOf(tint()));action.addView(icon,lp(24,24));
-  TextView label=text(title,11,ink(),true);label.setGravity(Gravity.CENTER);label.setMaxLines(2);label.setMinLines(2);label.setPadding(0,dp(4),0,0);action.addView(label,lp(-1,-2));
+  TextView label=new RecentActionLabel(title);label.setGravity(Gravity.CENTER);label.setMaxLines(2);label.setMinLines(2);label.setPadding(0,dp(4),0,0);action.addView(label,lp(-1,-2));
   touch(action);action.setContentDescription(title);return action;
+ }
+ /** Keep action words whole when the four equal touch targets become narrow. */
+ private final class RecentActionLabel extends TextView {
+  private final android.text.TextPaint measuring=new android.text.TextPaint();
+  RecentActionLabel(String title){
+   super(host);setText(I18n.text(host,title));setTextColor(ink());setTextSize(11);
+   setIncludeFontPadding(false);AppAppearance.font(this,true);
+  }
+  @Override protected void onMeasure(int widthSpec,int heightSpec){
+   float preferred=11*getResources().getDisplayMetrics().scaledDensity;
+   float size=preferred;
+   int available=MeasureSpec.getSize(widthSpec)-getCompoundPaddingLeft()-getCompoundPaddingRight();
+   if(MeasureSpec.getMode(widthSpec)!=MeasureSpec.UNSPECIFIED&&available>1){
+    String[] words=getText().toString().trim().split("\\s+");
+    measuring.set(getPaint());
+    measuring.setTextSize(preferred);
+    float widest=widestWord(measuring,words);
+    // Reserve a measured pixel for native line breaking/rounding. Two-word
+    // labels may still wrap at the space; a word must not leave a lone letter.
+    if(widest>available-1){
+     // Native hinted font advances need not scale proportionally. Measure
+     // each candidate rather than extrapolating the width at another size.
+     float low=0,high=preferred;
+     for(int step=0;step<12;step++){
+      float candidate=(low+high)/2;measuring.setTextSize(candidate);
+      if(widestWord(measuring,words)<=available-1)low=candidate;else high=candidate;
+     }
+     size=low;
+    }
+   }
+   if(Math.abs(getTextSize()-size)>.01f)setTextSize(android.util.TypedValue.COMPLEX_UNIT_PX,size);
+   super.onMeasure(widthSpec,heightSpec);
+  }
+  private float widestWord(android.text.TextPaint paint,String[] words){
+   float widest=0;for(String word:words)widest=Math.max(widest,paint.measureText(word));return widest;
+  }
  }
  private final class ContactAdapter extends BaseAdapter {
   private final List<Contacts.Person> all;

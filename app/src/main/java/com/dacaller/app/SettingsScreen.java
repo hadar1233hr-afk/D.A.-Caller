@@ -298,6 +298,10 @@ final class SettingsScreen {
     I18n.isEnglish(host)?"Version history · "+historyVersion:"מה השתנה בכל גרסה · "+historyVersion,
     ()->host.startActivity(new Intent(host,ChangelogActivity.class)));
   lastOption().setTag("settings_changelog");
+  option(I18n.isEnglish(host)?"Local models":"מודלים מקומיים",
+    I18n.isEnglish(host)?"Optional models · stored status and local file inspection":"מודלים אופציונליים · מצב אחסון ובדיקת קובץ מקומי",
+    ()->host.startActivity(new Intent(host,ModelManagerActivity.class)));
+  lastOption().setTag("settings_models");
   cardEnd();
   TextView bottom=text("DA CALLER · v"+BuildConfig.VERSION_NAME,11,false,subtle);
   bottom.setGravity(Gravity.CENTER);

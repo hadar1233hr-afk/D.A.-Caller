@@ -1,0 +1,72 @@
+{
+  "source_sha": "4ad2d0c0bbc86d0cf31f36550ef301dc4cee0caa",
+  "app_tree": "c7d36f81a3d24c8211a99ab033ad48d33782c139",
+  "ci": 47242521154,
+  "attempt": 1,
+  "validate_job": 144736610478,
+  "conclusion": "FAILURE",
+  "actual_tooling": 177,
+  "actual_business": 68,
+  "actual_sdk_cache_preflight": {
+    "passed": true,
+    "downloads_explicitly_allowed": true,
+    "lock_sha256": "1c1082ebee7df05e64887236eba23d6f7801cd3c618905283ba1146aea3e1cb3",
+    "request_policy": "one GET per missing artifact; no redirects, retries or alternate endpoints",
+    "artifacts": [
+      {
+        "file": "android-all-instrumented-8.0.0_r4-robolectric-r1-i7.jar",
+        "request_attempts": 0,
+        "verified": true,
+        "source": "verified_cache"
+      },
+      {
+        "file": "android-all-instrumented-9-robolectric-4913185-2-i7.jar",
+        "request_attempts": 0,
+        "verified": true,
+        "source": "verified_cache"
+      },
+      {
+        "file": "android-all-instrumented-13-robolectric-9030017-i7.jar",
+        "request_attempts": 0,
+        "verified": true,
+        "source": "verified_cache"
+      },
+      {
+        "file": "android-all-instrumented-15-robolectric-12650502-i7.jar",
+        "request_attempts": 0,
+        "verified": true,
+        "source": "verified_cache"
+      }
+    ]
+  },
+  "sdk_network_request_attempts": 0,
+  "failed_task": ":app:compileDebugUnitTestJavaWithJavac",
+  "failure": "MavenCentral HTTP429 resolving3fixed test dependency POMs",
+  "coordinates": [
+    "junit:junit:4.13.2",
+    "org.robolectric:robolectric:4.14.1",
+    "org.mockito:mockito-core:5.14.2"
+  ],
+  "actual_host_cases_executed": 0,
+  "actual_host_junit_files": 0,
+  "main_java_compilation_passed": true,
+  "new_apk_verified": false,
+  "new_native_executed": false,
+  "new_model18_executed": false,
+  "new_upgrade_executed": false,
+  "downloaded_checks": {
+    "artifact_id": 15792470221,
+    "bytes": 8616,
+    "sha256": "77947fec93bb3ae960e1601ab9f1712eae43501a4a6d905a627d40a624315406",
+    "files": 3,
+    "crc_paths_digest_verified": true
+  },
+  "api_step_list_was_incomplete_not_execution_proof": true,
+  "raw_job_log_sha256": "570bc5c20178f5a7048c40ae02f2063be0234fb816b88be8f0a2e5e24c54b9c6",
+  "provider_retry_after_header_available": false,
+  "selected_no_ci_or_maven_before_utc": "2026-12-04T03:21:22Z",
+  "backoff_is_our_policy_not_provider_header": true,
+  "no_retry_requested": true,
+  "publication_allowed": false,
+  "apk_delivered": false
+}

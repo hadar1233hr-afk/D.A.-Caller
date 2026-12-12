@@ -1,0 +1,20 @@
+{
+  "source_sha": "83677bb0e4adcd459bf239950bc93caa7341d8cf",
+  "workflow_run_id": 46815530308,
+  "validate_job_id": 143236082833,
+  "conclusion": "failure",
+  "stage": "Prepare existing signing identity before building (never generate a key)",
+  "reason": "Complete three-secret permanent signing identity unavailable to the job",
+  "environment_entries_present": {
+    "DA_CALLER_KEYSTORE_BASE64": false,
+    "DA_CALLER_KEYSTORE_PASSWORD": false,
+    "DA_CALLER_CERT_SHA256": false
+  },
+  "android_ui": "skipped",
+  "new_native_execution": false,
+  "new_runtime_denied_execution": false,
+  "new_permanent_signed_apk_verified": false,
+  "temporary_key_fallback": false,
+  "owner_backup_confirmation": "PENDING",
+  "next_action": "Owner locally verifies independent private backup of existing JKS/password, uploads three repository Actions secrets using docs/signing/owner-windows-setup.ps1, then coordinated CI resume; never send secrets in chat."
+}

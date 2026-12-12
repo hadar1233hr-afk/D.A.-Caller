@@ -1,0 +1,53 @@
+{
+  "kind": "Read-only final source/protocol review",
+  "reviewed_at_utc": "2026-12-02T10:09:20.454439+00:00",
+  "status": "SOURCE_REVIEW_GO_NATIVE_EXECUTION_PENDING",
+  "base_head": "a8c107e0cc7408f10bc60d02c46a63836b9abec0",
+  "source_sha256": {
+    "app/build.gradle": "f720acad2c96c8615cf337ebe4555882eb5be6d9c342682ec63fdc4e01c0978b",
+    "app/src/androidTest/AndroidManifest.xml": "760503759bdf58c1110a64772f1a4cc3dff170cde634500d63f6f1a83141fbdc",
+    "app/src/androidTest/java/com/dacaller/app/UpgradeFixtureInstrumentation.java": "bb5583dc5ca8473694d7c7d057bafb0a89a44b3ab9b9891c473c2f1dfa55c2e9",
+    "scripts/verify-upgrade-baseline-015.py": "c4c6290693ce0a4af7dc7f3e5c6bc25e038abccb0d3424765de683083cb2daf4",
+    "scripts/tests/test_da_caller_upgrade_baseline.py": "0428cc6f764b4484fa9467f825c1627ea8eeff16f5933789e1ce0519d795206e",
+    "scripts/verify-local-assistant-native.py": "89d34a06be4a4487f8437e526ded5f50f77aa26486ca58a408207683a3651f9d",
+    "scripts/run-android-ui.sh": "86fa49fd8879e56a32178ec0184825def05328d4cacdfbcc544a942dfc777fe4",
+    ".github/workflows/android.yml": "601a2c655cb0f05d8ed7dc6eba7d9244c72d8dfb6301b9e65ab27842e450e636",
+    "scripts/da_caller_baseline_signing.py": "f3131cd6def841973bc7a3bdc0c6f5548f9d9b9792b5cfb2842684d6e4ae72f0",
+    "docs/DA_CALLER_SIGNING_BASELINE_015.json": "9912720f380e296897077a629dcf64edbf752a4312c5a040fac6a1f5bb55558d"
+  },
+  "historical_signing_sources_unchanged": {
+    "docs/DA_CALLER_SIGNING_POLICY.json": "4e18e09fcc41697590508e42e337f50bb3246c3928aaca190a6cf54204ee7b47",
+    "scripts/da_caller_ci_signing.py": "d2a65df0f430c7e042d418635d2ac9a974e30956a0a214da2ca7e7346f3b74fa",
+    "scripts/da_caller_signing.py": "a3d126dd8e57a89ad54200bea2cd0ff49d677b2b6a692170e5b0c147f70527c2",
+    "scripts/prepare-approved-012-release.py": "f922cf4bf6c3b303ed378e22bfda2d2ffd917c8de36eaca97130282a1c6d9abe",
+    "scripts/prepare-approved-013-release.py": "a3fa92ca1cd767647012defdaaa901f66e6133a5495608ade06458fc56a56d15",
+    ".github/workflows/release-012-approved.yml": "a6c480cbbc73f56dc5db5ccaf9a5da338917f54401c718f6b5d266bafccb8452",
+    ".github/workflows/release-013-approved.yml": "426c662bcf876055086762616e282ca3052c88573080ee36c3573728afe6be2a"
+  },
+  "wrapper_dispatch": "No fixture_phase: platform super.onCreate/onStart unchanged; explicit fixture_phase only: guarded custom protocol. Runtime-denied assistant_phase remains normal runner. Wrapper is not TestCase.",
+  "functional_test_metadata": "testFunctionalTest true is explicitly present in current Gradle source; root reported actual packaged wrapper target verification, not independently executed by this auditor.",
+  "candidate_version": "0.15.0-upgrade.test.1/code25; conforming suffix resolves real baseline parser incompatibility without changing signing helper/policy. Added cross-helper test uses actual signing.context on temporary public-source Git fixture.",
+  "resolved_findings": [
+    "Aggregate contact name replaced with exact nonce StructuredName Data ownership plus stored name/phone Data IDs",
+    "Missing ownership marker fails rather than claiming fixture absence",
+    "Final ownership-journal hash compared across replacement and supplied to supported-host cleanup; nonce-derived archive key validated",
+    "Exact raw/Data absence checked after narrowly owned sync-adapter cleanup; independent cleanup scopes retain journal on failure",
+    "Contradictory custom instrumentation statuses rejected",
+    "Owned candidate process group terminated on timeout/cancel; redacted partial diagnostics and failed install output retained",
+    "Version rewrite restricted to horizontal whitespace and exact baseline pair",
+    "Candidate source/actual signer/version/installed bytes bound while baseline APK remains untouched",
+    "New protocol is required after all original nine gates; workflow requires upgrade/cleanup/unchanged-byte proof and rejects test fixture class in production DEX"
+  ],
+  "nonblocking_limitations": [
+    "Direct manual invocation of cleanup on code25 without fixture_journal_sha256 is not rejected by native runner; supported host always supplies the completed-seed hash before any replacement install. Missing-hash fallback is used only for partial seed before host installs candidate.",
+    "No actual default44 native dispatch, restarted runtime phase, permanently signed candidate, install-r/data retention/cleanup or full visual approval was performed by this auditor."
+  ],
+  "tests_run_by_auditor": false,
+  "gradle_run_by_auditor": false,
+  "native_execution_by_auditor": false,
+  "network_used_by_auditor": false,
+  "private_key_access_by_auditor": false,
+  "repository_edits_by_auditor": false,
+  "publication_approved": false,
+  "same_key_upgrade_verified_by_auditor": false
+}

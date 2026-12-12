@@ -25,6 +25,19 @@ release = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(release)
 
 
+def historical_verifiers(repo):
+    """Use the immutable published-release inputs, including in a shallow clone."""
+    (repo/'scripts').mkdir(parents=True,exist_ok=True)
+    for name,(expected,_,_) in release.FUNCTIONAL_PINS.items():
+        blob = (REAL_REPO/'scripts/tests/fixtures/release_012'/name).read_bytes()
+        if hashlib.sha256(blob).hexdigest() != expected:
+            raise AssertionError('Historical release fixture changed: '+name)
+        (repo/'scripts'/name).write_bytes(blob)
+    proposed = Path('docs/releases/0.12.0-proposed/verify-release-matrix.py')
+    (repo/proposed.parent).mkdir(parents=True,exist_ok=True)
+    shutil.copyfile(REAL_REPO/proposed,repo/proposed)
+
+
 def blob_zip(files):
     stream = io.BytesIO()
     with zipfile.ZipFile(stream, "w", compression=zipfile.ZIP_STORED) as archive:
@@ -75,12 +88,7 @@ def fixture():
         (repo / Path(release.AUTH_PATH).parent).mkdir(parents=True)
         (repo / Path(release.VISUAL_PATH).parent).mkdir(parents=True, exist_ok=True)
         shutil.copyfile(REAL_REPO / release.VISUAL_PATH, repo / release.VISUAL_PATH)
-        for name in release.FUNCTIONAL_PINS:
-            (repo / "scripts").mkdir(exist_ok=True)
-            shutil.copyfile(REAL_REPO / "scripts" / name, repo / "scripts" / name)
-        proposed = "docs/releases/0.12.0-proposed/verify-release-matrix.py"
-        (repo / Path(proposed).parent).mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(REAL_REPO / proposed, repo / proposed)
+        historical_verifiers(repo)
         helper = root / "executing-helper.py"
         helper.write_bytes((REAL_REPO / "scripts/prepare-approved-012-release.py").read_bytes())
         apk = b"Synthetic non-Android unit fixture, not an APK or publishable data"
@@ -121,6 +129,23 @@ def complete_fixture_stage(f):
 
 
 class ApprovedReleaseStageContracts(unittest.TestCase):
+    def setUp(self):
+        self.historical = tempfile.TemporaryDirectory()
+        self.addCleanup(self.historical.cleanup)
+        root = Path(self.historical.name)
+        historical_verifiers(root)
+        patch = mock.patch.object(release,'REPO',root)
+        patch.start();self.addCleanup(patch.stop)
+
+    def test_current_followup_source_cannot_masquerade_as_the_historical_release(self):
+        visual = release.read_json(REAL_REPO/release.VISUAL_PATH)
+        valid = scope_fixture(visual)
+        release.validate_scope(valid,visual)
+        (release.REPO/'scripts/verify-followup-matrix.py').write_bytes(
+            (REAL_REPO/'scripts/verify-followup-matrix.py').read_bytes())
+        with self.assertRaisesRegex(ValueError,'Functional proof/source/count adaptation missing'):
+            release.validate_scope(valid,visual)
+
     def test_authorization_requires_direct_reply_and_true_boolean(self):
         valid = dict(release.AUTH_PINS, owner_approved=True, owner_reply="כמובן")
         self.assertEqual(valid, release.validate_authorization(valid))

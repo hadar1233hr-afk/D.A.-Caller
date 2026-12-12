@@ -1,0 +1,54 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6694,
+      "sha256": "bd83535adf332c9dcfedafdf6dc476dcaa1e78b4021244a186f8157eda586281"
+    },
+    {
+      "path": "assessment.json",
+      "bytes": 1865,
+      "sha256": "680bebef4ba276ec7ed7f508e1139f442383e1e487cd82d3b5a09a507c901916"
+    },
+    {
+      "path": "eigen-consumer-reference-audit.json",
+      "bytes": 659,
+      "sha256": "02d4ca64ed389d2d5e746456eeb69d69bd7406b4e96fd85b95756bafbc8d6e0b"
+    },
+    {
+      "path": "eigen-primary-source-audit.json",
+      "bytes": 6091,
+      "sha256": "c879ed669bc3c2eb11eef9d8f21ab32db7a2a41d9749c838d5e926474f7b7b58"
+    },
+    {
+      "path": "eigen-source-findings.json",
+      "bytes": 5614,
+      "sha256": "6713aeffabce5e2150a2c22942702796b36c07e25f617cf489a8face885d87d4"
+    },
+    {
+      "path": "exact-eigen-notices-and-source-samples.zip",
+      "bytes": 67250,
+      "sha256": "5d9abd33afa96a6f3a241631728e15d8c3dce145bb9b75883b524f9266207d4b"
+    },
+    {
+      "path": "ort-exact-source-ref-status.json",
+      "bytes": 649,
+      "sha256": "f3939251c601c3a6ffd525a8b365fb1b44bf1ccbe814bcb543e40adc8cd5f081"
+    },
+    {
+      "path": "ort-header-notice-excerpts.txt",
+      "bytes": 596,
+      "sha256": "8e54d989f9965c658334d0f3d01033c6a968e0558b39ce7edba968240dd86c92"
+    },
+    {
+      "path": "ort-primary-release-inventory.json",
+      "bytes": 4260,
+      "sha256": "1f1ea0a30afa9aa331c51c2c28f2476116ea0336e135ba6f0bc36243598f09df"
+    }
+  ],
+  "new_app_tests_or_builds": false,
+  "engine_integration": false,
+  "model_weights": false,
+  "new_maven_or_ci_request": false,
+  "publication_allowed": false
+}

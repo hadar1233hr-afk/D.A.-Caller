@@ -11,10 +11,13 @@ android {
   applicationId 'com.dacaller.app'
   minSdk 26
   targetSdk 34
-  versionCode 23
-  versionName '0.14.0'
+  versionCode 24
+  versionName '0.15.0'
   buildConfigField 'boolean', 'BUSINESS_DIRECTORY_ENABLED', 'true'
-  testInstrumentationRunner 'android.test.InstrumentationTestRunner'
+  // Normal44 cases delegate to the platform runner. Only explicit upgrade
+  // fixture arguments select the separate seed/verify/cleanup protocol.
+  testInstrumentationRunner 'com.dacaller.app.UpgradeFixtureInstrumentation'
+  testFunctionalTest true
  }
  signingConfigs {
   permanent {

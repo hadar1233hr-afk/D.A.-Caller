@@ -1,0 +1,64 @@
+{
+  "source_sha": "55bd1c044d142ca72c90fb533c92a55f27e3c027",
+  "workflow_run_id": 46858627541,
+  "retained_artifact_native_timestamp": "2026-12-02T19:31:41",
+  "artifacts": [
+    {
+      "id": 15644506907,
+      "name": "Android13-UI",
+      "bytes": 18206539,
+      "sha256": "02e8ce419d318b61c3cb1d596755087fa19fafd9fd19a982dd0592b2f55184b3",
+      "entries": 391
+    },
+    {
+      "id": 15643418640,
+      "name": "validate-apk",
+      "bytes": 1348265,
+      "sha256": "0a71ee3a56831d66c34f3f152fc08458ee0b341492ac8ef212c5bb20b95b5306"
+    },
+    {
+      "id": 15645401808,
+      "name": "native-failure-candidate",
+      "bytes": 1348458,
+      "sha256": "9e94f3924cd9e1fa11d174345023f299416ecd9e8575c6389245114da765c218"
+    }
+  ],
+  "archive_hash_crc_paths_checked": true,
+  "main_junit": {
+    "tests": 44,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "sha256": "d16b7021460d3e7c1d280e3597e3f3df87a2d3acd338120091dd52d60b8047fb"
+  },
+  "real_png_files": 281,
+  "main_and_validation_apk_bytes_equal": true,
+  "apk_bytes": 1372405,
+  "apk_sha256": "44fe7e839358a55c09701865659c1b48f50e651c43577d62e103a00428d21a17",
+  "independent_apksigner_verified": true,
+  "certificate_sha256": "c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe",
+  "key_bits": 3072,
+  "owner_reported_three_secrets_uploaded": true,
+  "owner_independent_backup_confirmed": false,
+  "actual_restarted_denied_verified": false,
+  "actual_upgrade_verified": false,
+  "full_visual_review_verified": false,
+  "publication_allowed": false,
+  "observed_failure": "UTP config uninstall_after_test:true for both APKs; subsequent dumpsys says Unable to find package: com.dacaller.app",
+  "explicit_uninstall_command_logged": false,
+  "agp_jar_sha256": "abb4f9e92c9838bd9989ba05968ec892189e16e23f42adba2e063843da04070d",
+  "two_frame_review": {
+    "assistant-entry-light-en.png": {
+      "sha256": "d0812d6409f0fcea1962d7549e48d35ffb6ebe6845e2ea1b7ec5e45318a5bef7",
+      "result": "PASS",
+      "observation": "Short visible Name or command fits in actual field; no clipping observed.",
+      "method": "Actual original PNG opened with view_image; no generated substitute"
+    },
+    "assistant-unsupported-dark-he.png": {
+      "sha256": "392aee67d00b43f52568718f7969cfb6f7f9b5272912ca0c8a5d0001b50ca601",
+      "result": "PASS",
+      "observation": "Complete Hebrew unsupported response is visible above native Close button.",
+      "method": "Actual original PNG opened with view_image; no generated substitute"
+    }
+  }
+}

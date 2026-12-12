@@ -1,0 +1,32 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3662,
+      "sha256": "154fd57252a118a86e4cd6bc7f03eaab0508b687cd7f9df30162e8918aa1bee0"
+    },
+    {
+      "path": "build-lint-excerpt.log",
+      "bytes": 3633,
+      "sha256": "7246ec86217c147ac7ee74167b80be0a5f1c7f74e1e0c2dc9440aaa197a80d31"
+    },
+    {
+      "path": "local-audit.json",
+      "bytes": 1734,
+      "sha256": "efd46d33c9d4d7e56857388e21340f29503789f9dccac3a4e2020a80ead2b9db"
+    },
+    {
+      "path": "synthetic-old-new-negative.json",
+      "bytes": 415,
+      "sha256": "962f525410915961aeeabf9ea596641e40a3f14f0afe49ac5bc86fa2ad9341a8"
+    },
+    {
+      "path": "tooling.log",
+      "bytes": 35452,
+      "sha256": "258c461afffb96f6dded98967a4b65cc062271e14dfe800654fa1c043c025d2f"
+    }
+  ],
+  "native_executed": false,
+  "model_import_or_inference": false,
+  "publication_allowed": false
+}

@@ -1,0 +1,13 @@
+{
+  "baseline_sha": "4c3701102ab013aee965521c0d7b890b5a7d81fa",
+  "all_matched": true,
+  "sha256": {
+    "docs/DA_CALLER_SIGNING_POLICY.json": "4e18e09fcc41697590508e42e337f50bb3246c3928aaca190a6cf54204ee7b47",
+    "scripts/da_caller_ci_signing.py": "d2a65df0f430c7e042d418635d2ac9a974e30956a0a214da2ca7e7346f3b74fa",
+    "scripts/da_caller_signing.py": "a3d126dd8e57a89ad54200bea2cd0ff49d677b2b6a692170e5b0c147f70527c2",
+    "scripts/prepare-approved-012-release.py": "f922cf4bf6c3b303ed378e22bfda2d2ffd917c8de36eaca97130282a1c6d9abe",
+    "scripts/prepare-approved-013-release.py": "a3fa92ca1cd767647012defdaaa901f66e6133a5495608ade06458fc56a56d15",
+    ".github/workflows/release-012-approved.yml": "a6c480cbbc73f56dc5db5ccaf9a5da338917f54401c718f6b5d266bafccb8452",
+    ".github/workflows/release-013-approved.yml": "426c662bcf876055086762616e282ca3052c88573080ee36c3573728afe6be2a"
+  }
+}

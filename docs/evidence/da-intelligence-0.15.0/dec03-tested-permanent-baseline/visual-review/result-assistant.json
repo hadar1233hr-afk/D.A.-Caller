@@ -1,0 +1,94 @@
+{
+  "source_sha": "db4b5438091223c50646811394fbf03d9d1e2791",
+  "workflow_run_id": 47020354420,
+  "reviewer": "root",
+  "reviewed": 10,
+  "passed": 10,
+  "failed": 0,
+  "incomplete": 0,
+  "unreviewed": 0,
+  "full_visual_approval": false,
+  "publication_allowed": false,
+  "frames": [
+    {
+      "name": "assistant-entry-light-en.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-assistant-snapshots/DA-CALLER-assistant-snapshots/assistant-entry-light-en.png",
+      "sha256": "3e46af7fe0df50039e50e7a3951c550abfbfd1491abdb80d1cf65684657957cf",
+      "result": "PASS",
+      "observation": "Short Name or command hint and full action labels fit; fixed Close remains reachable.",
+      "method": "Each authentic original PNG opened with view_image; no montage or old-frame inference"
+    },
+    {
+      "name": "assistant-contact-matches-light-en.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-assistant-snapshots/DA-CALLER-assistant-snapshots/assistant-contact-matches-light-en.png",
+      "sha256": "69667b3f657260cdd37a3a52f8c2e717c7041c9b6b5cdd951a223cb8c330fb6b",
+      "result": "PASS",
+      "observation": "Both synthetic contact names/numbers and their separate Select to call buttons are readable in the scroller; Close fits.",
+      "method": "Each authentic original PNG opened with view_image; no montage or old-frame inference"
+    },
+    {
+      "name": "assistant-history-dark-he.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-assistant-snapshots/DA-CALLER-assistant-snapshots/assistant-history-dark-he.png",
+      "sha256": "6f5406e5002d7ef7e1d3c18ed69de56018f69897617fb8b4ca10c9a0955fe326",
+      "result": "PASS",
+      "observation": "RTL missed-call controls and full dated fixture number are readable; AM wraps without lost text.",
+      "method": "Each authentic original PNG opened with view_image; no montage or old-frame inference"
+    },
+    {
+      "name": "assistant-runtime-permissions-denied.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-assistant-snapshots/DA-CALLER-assistant-snapshots/assistant-runtime-permissions-denied.png",
+      "sha256": "c2eb8a398fc8927e429b2a6bedf97165f040b84aa917bacc9d738790c3c2ec7d",
+      "result": "PASS",
+      "observation": "Complete actual Permission is required in dialer settings. No data was read. response is now fully visible above Close; no contact/history result rows exposed.",
+      "method": "Each authentic original PNG opened with view_image; no montage or old-frame inference"
+    },
+    {
+      "name": "assistant-confirmation-cancel-light-en.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-assistant-snapshots/DA-CALLER-assistant-snapshots/assistant-confirmation-cancel-light-en.png",
+      "sha256": "027e7073ca1653949a40881355f9ff222636325f29c0c4a0fb12d2dc4dc8a622",
+      "result": "PASS",
+      "observation": "Confirmation shows full selected contact/number; CANCEL and CALL have a clear gap and fit.",
+      "method": "Each authentic original PNG opened with view_image; no montage or old-frame inference"
+    },
+    {
+      "name": "assistant-confirmation-amoled-he.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-assistant-snapshots/DA-CALLER-assistant-snapshots/assistant-confirmation-amoled-he.png",
+      "sha256": "3e82fa1060330040959298701abba7bb3172389d4263be87bf64496fbfb91a5c",
+      "result": "PASS",
+      "observation": "RTL confirmation title/unknown-number label/number and separate Cancel/Call actions fit on AMOLED.",
+      "method": "Each authentic original PNG opened with view_image; no montage or old-frame inference"
+    },
+    {
+      "name": "assistant-business-dark-he.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-assistant-snapshots/DA-CALLER-assistant-snapshots/assistant-business-dark-he.png",
+      "sha256": "bbb1cf8531a3da0a9f30bb505e0bab3ec20a9845719a51f2124150f3dc0f4385",
+      "result": "PASS",
+      "observation": "Full partial-data warning, OSM/ODbL attribution and source/license URLs wrap readably; business name/number and Close fit.",
+      "method": "Each authentic original PNG opened with view_image; no montage or old-frame inference"
+    },
+    {
+      "name": "assistant-unsupported-dark-he.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-assistant-snapshots/DA-CALLER-assistant-snapshots/assistant-unsupported-dark-he.png",
+      "sha256": "3affeda0ff93e502a1bb5be3c6f1fc4a1f4e2b04a887ee102ec5366d9c1f4266",
+      "result": "PASS",
+      "observation": "Entire Hebrew unsupported-command response is visible; editable horizontally scrolled query is normal input behavior.",
+      "method": "Each authentic original PNG opened with view_image; no montage or old-frame inference"
+    },
+    {
+      "name": "assistant-real-call-confirmed.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-assistant-snapshots/DA-CALLER-assistant-snapshots/assistant-real-call-confirmed.png",
+      "sha256": "2dd06e137e0ef373ad510240a3ad4df071495ebb036ec2d4596a8ad8f229a422",
+      "result": "PASS",
+      "observation": "Actual outgoing-call frame shows full number, Hebrew status/action labels, End control and native navigation on black.",
+      "method": "Each authentic original PNG opened with view_image; no montage or old-frame inference"
+    },
+    {
+      "name": "assistant-permission-revoked-amoled-he.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-assistant-snapshots/DA-CALLER-assistant-snapshots/assistant-permission-revoked-amoled-he.png",
+      "sha256": "c6914ec13136e3e24c17c7122a98ee51c04331c7d7cf7c7a96cac0b144ee5e4b",
+      "result": "PASS",
+      "observation": "Permission unavailable feedback is fully visible with no sensitive result rows; command controls and Close are readable on AMOLED.",
+      "method": "Each authentic original PNG opened with view_image; no montage or old-frame inference"
+    }
+  ]
+}

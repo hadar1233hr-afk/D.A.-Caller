@@ -1,0 +1,40 @@
+{
+  "source_sha": "c7390dac794f00bd908bb81d57e9c7abdf658aba",
+  "ci": 47137866298,
+  "attempt": 2,
+  "validate_job": 144598666395,
+  "actual_tests": 543,
+  "classes": 50,
+  "failures": 458,
+  "passed": 85,
+  "skipped": 0,
+  "failure_messages": {
+    "java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:13-robolectric-9030017-i7": 457,
+    "java.lang.AssertionError: Failed to fetch maven artifact org.robolectric:android-all-instrumented:9-robolectric-4913185-2-i7": 1
+  },
+  "maven_urls": {
+    "https://repo1.maven.org/maven2/org/robolectric/android-all-instrumented/13-robolectric-9030017-i7/android-all-instrumented-13-robolectric-9030017-i7.jar": 914,
+    "https://repo1.maven.org/maven2/org/robolectric/android-all-instrumented/9-robolectric-4913185-2-i7/android-all-instrumented-9-robolectric-4913185-2-i7.jar": 2
+  },
+  "archive": {
+    "artifact_id": 15773517697,
+    "bytes": 660603,
+    "sha256": "77770652a5c2f70afad3cef0304dc9bf7511e14303f9bad63575cb8bf496f5eb",
+    "files": 110,
+    "crc_paths_verified": true
+  },
+  "native_executed": false,
+  "model_phase_executed": false,
+  "upgrade_executed": false,
+  "delivery_allowed": false,
+  "publication_allowed": false,
+  "all_failures_are_runtime_sdk_http429": true,
+  "current_tooling": 164,
+  "current_business_tooling": 68,
+  "current_apk_produced": false,
+  "provider_retry_after_header_available": false,
+  "next_selected_retry_not_before_utc": "2026-12-03T23:06:57Z",
+  "cooldown_is_our_policy_not_claimed_provider_header": true,
+  "no_more_retry_requested": true,
+  "maven_request_count_not_established_by_stack_url_occurrences": true
+}

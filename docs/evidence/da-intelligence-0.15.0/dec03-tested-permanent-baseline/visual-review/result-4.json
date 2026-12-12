@@ -1,0 +1,564 @@
+{
+  "reviewer": "/root/signed_visual_4",
+  "source_sha": "db4b5438091223c50646811394fbf03d9d1e2791",
+  "run_id": 47020354420,
+  "method": "Every assigned fresh original PNG opened via view_image in modest batches; no montage, generated substitute or inference from prior reviews. Actual SHA256 independently rechecked against manifest.",
+  "scope": "Disjoint group4 visual inspection of chooser/contact/recents/editor/settings/widgets; no functional/device/inference/publication approval.",
+  "counts": {
+    "assigned": 68,
+    "reviewed": 68,
+    "pass": 68,
+    "fail": 0,
+    "incomplete": 0,
+    "unreviewed": 0
+  },
+  "full_approval": false,
+  "full_visual_approval": false,
+  "publication_allowed": false,
+  "frames": [
+    {
+      "name": "personalization-chooser-dark-icons.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-chooser-dark-icons.png",
+      "sha256": "5aae2e5003dc6fde44a678db261f81f8687923e1dcd8140e6f5befda36cb7da9",
+      "result": "PASS",
+      "observation": "Chooser heading, radio rows, label/icon/shape and Cancel fit; partial rows belong to scroll viewport, and native bars remain distinguishable.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-chooser-light-avatar_shapes-bottom.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-chooser-light-avatar_shapes-bottom.png",
+      "sha256": "c6cf96eeeda30592bd9335ab111015e668563f197dc186a43bfe111c5502eb1a",
+      "result": "PASS",
+      "observation": "Chooser heading, radio rows, label/icon/shape and Cancel fit; partial rows belong to scroll viewport, and native bars remain distinguishable.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-chooser-light-avatar_shapes.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-chooser-light-avatar_shapes.png",
+      "sha256": "c6cf96eeeda30592bd9335ab111015e668563f197dc186a43bfe111c5502eb1a",
+      "result": "PASS",
+      "observation": "Chooser heading, radio rows, label/icon/shape and Cancel fit; partial rows belong to scroll viewport, and native bars remain distinguishable.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-chooser-light-icons-bottom.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-chooser-light-icons-bottom.png",
+      "sha256": "01197b9262ea458dd13ad69d6eaceceee6fec945f09fa4eef63ad7528d122621",
+      "result": "PASS",
+      "observation": "Chooser heading, radio rows, label/icon/shape and Cancel fit; partial rows belong to scroll viewport, and native bars remain distinguishable.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-chooser-light-icons.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-chooser-light-icons.png",
+      "sha256": "f41c89df3777f5c05374f452f007cf5e195b4ca32f75a04e2fafa696677b10a2",
+      "result": "PASS",
+      "observation": "Chooser heading, radio rows, label/icon/shape and Cancel fit; partial rows belong to scroll viewport, and native bars remain distinguishable.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-contacts-dark-en-largefont-collapsed.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-dark-en-largefont-collapsed.png",
+      "sha256": "beb48c8127f45ad7c26a03a39855b9f81a33a99d8a8e53e2725619fe0ffc3320",
+      "result": "PASS",
+      "observation": "Dark large-font contacts: full search hint and separated readable contact/star/call/navigation; intentional long-name ellipsis; native bars contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-contacts-dark-en-largefont-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-dark-en-largefont-expanded.png",
+      "sha256": "f12232d2716a100358b2d7ae1c97f74d89b2b6b1cec587c1ba9409c074e41c9f",
+      "result": "PASS",
+      "observation": "Dark contacts/favorites/search and separate call/star controls fit in shown EN/HE font/expansion state; long-name ellipsis and list viewport edge are intentional; native bar glyphs contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-contacts-dark-en-standard-collapsed.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-dark-en-standard-collapsed.png",
+      "sha256": "52bda02952682c456fe4ca328f7022361819a06799576be66b63ccb3530bbf74",
+      "result": "PASS",
+      "observation": "Dark contacts/favorites/search and separate call/star controls fit in shown EN/HE font/expansion state; long-name ellipsis and list viewport edge are intentional; native bar glyphs contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-contacts-dark-en-standard-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-dark-en-standard-expanded.png",
+      "sha256": "f76884c5a9c4642319d20cb411c255a249ac8aa82bedf50f288102c4f31879f4",
+      "result": "PASS",
+      "observation": "Dark contacts/favorites/search and separate call/star controls fit in shown EN/HE font/expansion state; long-name ellipsis and list viewport edge are intentional; native bar glyphs contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-contacts-dark-he-largefont-collapsed.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-dark-he-largefont-collapsed.png",
+      "sha256": "89e40c0901d05f07c84419bb9580a731b7e53d0c887a22f12a9c84ef34b4c332",
+      "result": "PASS",
+      "observation": "Dark contacts/favorites/search and separate call/star controls fit in shown EN/HE font/expansion state; long-name ellipsis and list viewport edge are intentional; native bar glyphs contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-contacts-dark-he-largefont-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-dark-he-largefont-expanded.png",
+      "sha256": "9c87fd7ff0aa618ae79cddba8faa58215624eccdaa3e85436bb32bd0883f6fd1",
+      "result": "PASS",
+      "observation": "Dark contacts/favorites/search and separate call/star controls fit in shown EN/HE font/expansion state; long-name ellipsis and list viewport edge are intentional; native bar glyphs contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-contacts-dark-he-standard-collapsed.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-dark-he-standard-collapsed.png",
+      "sha256": "e215bc0a38b1e133afe5552785d38e34e59a004ad56bf82c9a1690d86673cfb8",
+      "result": "PASS",
+      "observation": "Dark contacts/favorites/search and separate call/star controls fit in shown EN/HE font/expansion state; long-name ellipsis and list viewport edge are intentional; native bar glyphs contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-contacts-dark-he-standard-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-dark-he-standard-expanded.png",
+      "sha256": "7896f3a49f82042a142fdb40f270826e4e6690a5b24342ca58f77f1a4cfee3c3",
+      "result": "PASS",
+      "observation": "Contacts/favorites/search/business controls and numbers fit in shown light/dark EN/HE state, with deliberate long-name ellipsis and contrasting native navigation glyphs.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-contacts-light-en-largefont-collapsed.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-light-en-largefont-collapsed.png",
+      "sha256": "2042e9127dedc0f7b30186492e038af6027d2406402f2d3cdaa0e692f19a7916",
+      "result": "PASS",
+      "observation": "Contacts/favorites/search/business controls and numbers fit in shown light/dark EN/HE state, with deliberate long-name ellipsis and contrasting native navigation glyphs.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-contacts-light-en-largefont-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-light-en-largefont-expanded.png",
+      "sha256": "647d73488d61a7b0facec7faf69d10408525fa12dccc35ef92bdb475a55ff68a",
+      "result": "PASS",
+      "observation": "Contacts/favorites/search/business controls and numbers fit in shown light/dark EN/HE state, with deliberate long-name ellipsis and contrasting native navigation glyphs.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-contacts-light-en-standard-collapsed.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-light-en-standard-collapsed.png",
+      "sha256": "3aaa5d62b737ac7652f3da0b65380b595b8c54c8065cd962316490066867d08a",
+      "result": "PASS",
+      "observation": "Contacts/favorites/search/business controls and numbers fit in shown light/dark EN/HE state, with deliberate long-name ellipsis and contrasting native navigation glyphs.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-contacts-light-en-standard-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-light-en-standard-expanded.png",
+      "sha256": "a37b31e744317421d83100d69061f42b724312765285859116be00e761215e40",
+      "result": "PASS",
+      "observation": "Contacts/favorites/search/business controls and numbers fit in shown light/dark EN/HE state, with deliberate long-name ellipsis and contrasting native navigation glyphs.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-contacts-light-he-largefont-collapsed.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-light-he-largefont-collapsed.png",
+      "sha256": "a8f173c4fbc9f5d7820e734551f2ef5581cdf2ceb72bf28ab2b77e9d07e9f7f0",
+      "result": "PASS",
+      "observation": "Contacts/favorites/search/business controls and numbers fit in shown light/dark EN/HE state, with deliberate long-name ellipsis and contrasting native navigation glyphs.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-contacts-light-he-largefont-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-light-he-largefont-expanded.png",
+      "sha256": "35891eeeb4fff39b236c2675cc11f66dee9a06b2b242e57a9982ce93770f917a",
+      "result": "PASS",
+      "observation": "Light Hebrew contacts/favorites/search fit with clear RTL ordering; deliberate long-name ellipsis and scroll viewport boundary only.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-contacts-light-he-standard-collapsed.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-light-he-standard-collapsed.png",
+      "sha256": "8771e1723ffeebbddf56188e5646f56209f634da8e21d15c06d7c3648e775a7d",
+      "result": "PASS",
+      "observation": "Light Hebrew contacts/favorites/search fit with clear RTL ordering; deliberate long-name ellipsis and scroll viewport boundary only.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-contacts-light-he-standard-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-light-he-standard-expanded.png",
+      "sha256": "2a83e1943f75d5ef0fa7da52a35ed0028c7c10faccb172dba7f4cb1fc730b7c5",
+      "result": "PASS",
+      "observation": "Light Hebrew contacts/favorites/search fit with clear RTL ordering; deliberate long-name ellipsis and scroll viewport boundary only.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-contacts-shape-circle.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-shape-circle.png",
+      "sha256": "11cd794c8c3781fd2b87d5f9c1ffdca517836edfb9ff347b0f72baa22e77f17a",
+      "result": "PASS",
+      "observation": "Selected avatar/photo shape is coherent; contact number and separate actions stay readable; native bars contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-contacts-shape-hexagon.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-shape-hexagon.png",
+      "sha256": "5bc8e6ca3f950a57dfc48e90b20db68f7cd50848d9fafc6068758fbcc8e09cec",
+      "result": "PASS",
+      "observation": "Selected avatar/photo shape is coherent; contact number and separate actions stay readable; native bars contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-contacts-shape-rounded_square.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-shape-rounded_square.png",
+      "sha256": "99f48cda77c92f161034558780e40b76b24eac238cc9e490ce772d215b877262",
+      "result": "PASS",
+      "observation": "Selected avatar/photo shape is coherent; contact number and separate actions stay readable; native bars contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-contacts-shape-square.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-contacts-shape-square.png",
+      "sha256": "25117b7f0332da7c53be747d5ad19ba758efa2284a1ff9b46be1feaa62cf51d9",
+      "result": "PASS",
+      "observation": "Square avatar/photo remains coherent alongside contact/action controls and contrasting native bars.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-recents-dark-en-largefont-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-dark-en-largefont-compact.png",
+      "sha256": "0834c4a9fd86dcd6b85eb771aa3eb2c564e8502cdb927723ce56adc3ec0e6262",
+      "result": "PASS",
+      "observation": "Recent-call numbers/statistics/actions remain legible and separated; long date/type/summary visibly ellipsizes in large font, without collisions or native-bar contrast loss.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-recents-dark-en-largefont-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-dark-en-largefont-expanded.png",
+      "sha256": "11f1b57f7d8ba42fc535bd0c939b7ac137515da416d005b7e5b7dc99d6e908e6",
+      "result": "PASS",
+      "observation": "Recent-call numbers/statistics/actions remain legible and separated; long date/type/summary visibly ellipsizes in large font, without collisions or native-bar contrast loss.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-recents-dark-en-standard-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-dark-en-standard-compact.png",
+      "sha256": "856654d6dd6becc27e9560c762dd7756314c1e8ff8380cc53abe1f6e6f5d6bbf",
+      "result": "PASS",
+      "observation": "Recent-call numbers/statistics/actions remain legible and separated; long date/type/summary visibly ellipsizes in large font, without collisions or native-bar contrast loss.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-recents-dark-en-standard-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-dark-en-standard-expanded.png",
+      "sha256": "bba03c3cd79c98e40df84c3c1f48f270dec270ccaba6a4f75258d52323fd7339",
+      "result": "PASS",
+      "observation": "Recent-call numbers/statistics/actions remain legible and separated; long date/type/summary visibly ellipsizes in large font, without collisions or native-bar contrast loss.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-recents-dark-he-largefont-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-dark-he-largefont-compact.png",
+      "sha256": "df504b0f4e1253534f51783b7990e3dcc75b010a31187c89aac84ac99436c62b",
+      "result": "PASS",
+      "observation": "Recent-call numbers/statistics/actions remain legible and separated; long date/type/summary visibly ellipsizes in large font, without collisions or native-bar contrast loss.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-recents-dark-he-largefont-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-dark-he-largefont-expanded.png",
+      "sha256": "a3b784eba607efbe4d82fa19659cd552c74b5f23bda1ba15b1068c368b8ed6a3",
+      "result": "PASS",
+      "observation": "Recent-call metadata/statistics and expansion/navigation controls remain clear; Hebrew expanded summary wraps within its card, and all native bar glyphs visibly contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-recents-dark-he-standard-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-dark-he-standard-compact.png",
+      "sha256": "8f7aa321185314c70e8c21cca56b4eb5d768ed21abf9f1c85b61bcae4485d91f",
+      "result": "PASS",
+      "observation": "Recent-call metadata/statistics and expansion/navigation controls remain clear; Hebrew expanded summary wraps within its card, and all native bar glyphs visibly contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-recents-dark-he-standard-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-dark-he-standard-expanded.png",
+      "sha256": "00e12310b966a2a2924fb72031bec1f75179ea180dcf00ccb49762857f7fb81f",
+      "result": "PASS",
+      "observation": "Recent-call metadata/statistics and expansion/navigation controls remain clear; Hebrew expanded summary wraps within its card, and all native bar glyphs visibly contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-recents-light-en-largefont-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-light-en-largefont-compact.png",
+      "sha256": "c601f4720d1a89a03fd6ad5b795d1fb7fad852e6f707c0f109c63d557806785f",
+      "result": "PASS",
+      "observation": "Recent-call metadata/statistics and expansion/navigation controls remain clear; Hebrew expanded summary wraps within its card, and all native bar glyphs visibly contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-recents-light-en-largefont-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-light-en-largefont-expanded.png",
+      "sha256": "78467a3fc1bb7227f0af7d831a635ab0f27c97920612bd327908beb2f434299c",
+      "result": "PASS",
+      "observation": "Recent-call metadata/statistics and expansion/navigation controls remain clear; Hebrew expanded summary wraps within its card, and all native bar glyphs visibly contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-recents-light-en-standard-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-light-en-standard-compact.png",
+      "sha256": "ad97a036c8898bdca5bce5a30408c86c79d626228409e96d729a6970bf2e14ae",
+      "result": "PASS",
+      "observation": "Recent-call metadata/statistics and expansion/navigation controls remain clear; Hebrew expanded summary wraps within its card, and all native bar glyphs visibly contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-recents-light-en-standard-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-light-en-standard-expanded.png",
+      "sha256": "1b84ae879606524182110efbeb77323af960f4fbe95485ab5e65cccc0170cf02",
+      "result": "PASS",
+      "observation": "Light recent-call metadata/statistics/navigation are clear and correctly mirrored in Hebrew; compact long metadata deliberately ellipsizes; native bar glyphs contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-recents-light-he-largefont-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-light-he-largefont-compact.png",
+      "sha256": "64ca616b3b28d3b825c77cafa4fbc78ee14df70b73a39a3634b0b603c605f57d",
+      "result": "PASS",
+      "observation": "Light recent-call metadata/statistics/navigation are clear and correctly mirrored in Hebrew; compact long metadata deliberately ellipsizes; native bar glyphs contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-recents-light-he-largefont-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-light-he-largefont-expanded.png",
+      "sha256": "323d9ac4dfd436deba52a880b2fff25c1cca2e61af2923328cd5c3490a7185f4",
+      "result": "PASS",
+      "observation": "Light recent-call metadata/statistics/navigation are clear and correctly mirrored in Hebrew; compact long metadata deliberately ellipsizes; native bar glyphs contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-recents-light-he-standard-compact.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-light-he-standard-compact.png",
+      "sha256": "3a52455e7d2238cd1c00f92268b5d542a236be2d2c4301ab2ae4331318ea9a03",
+      "result": "PASS",
+      "observation": "Light recent-call metadata/statistics/navigation are clear and correctly mirrored in Hebrew; compact long metadata deliberately ellipsizes; native bar glyphs contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-recents-light-he-standard-expanded.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-recents-light-he-standard-expanded.png",
+      "sha256": "0ac426cb44a1cbda1f69c2dd552b3a6c09bf4f44769814ef5fc4111f8ae2cd0a",
+      "result": "PASS",
+      "observation": "Light recent-call metadata/statistics/navigation are clear and correctly mirrored in Hebrew; compact long metadata deliberately ellipsizes; native bar glyphs contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-widgets-shape-circle.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-widgets-shape-circle.png",
+      "sha256": "d57c57e536868bc8892770a1bf91dc6cec9370547421fab674a4414b4e167d2b",
+      "result": "PASS",
+      "observation": "Circle favorites widget silhouettes/names fit, with deliberate long-name ellipsis and contrasting native bars.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-widgets-shape-hexagon.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-widgets-shape-hexagon.png",
+      "sha256": "c6366c5fcb0f9c1062d6bdf420ac5a7192ba747f2e95dc35b1583d81a9be9f1c",
+      "result": "PASS",
+      "observation": "Widget shape silhouettes/names fit with clear dark contrast; deliberate long-name ellipsis; native bars legible.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-widgets-shape-rounded_square.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-widgets-shape-rounded_square.png",
+      "sha256": "36b5048e0eb9ecb8182ce37c38bb7f8cd9d327a38d3ab9490f49c35f17433514",
+      "result": "PASS",
+      "observation": "Widget shape silhouettes/names fit with clear dark contrast; deliberate long-name ellipsis; native bars legible.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "personalization-widgets-shape-square.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/personalization-widgets-shape-square.png",
+      "sha256": "f48363e1aecc2a033547c6fe16efa2093a357168288788a46b118e846cd81fd2",
+      "result": "PASS",
+      "observation": "Widget shape silhouettes/names fit with clear dark contrast; deliberate long-name ellipsis; native bars legible.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "recents-new-contact-editor.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/recents-new-contact-editor.png",
+      "sha256": "eff8f94b1719c20b8d4ce51b1120b09198118f003035b447c04935b1645ad282",
+      "result": "PASS",
+      "observation": "New-contact form heading, fields, full seeded number and Save button fit without overlap; native bars contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "recents-unknown-number-actions.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/recents-unknown-number-actions.png",
+      "sha256": "59ccc5737afd23468c0fbb7593e6c52292438e3468dc291dde2f2c2681d060ac",
+      "result": "PASS",
+      "observation": "Unknown-number expanded Hebrew Details/Add/Message/Call actions stay distinct and readable; native bars contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "settings-dark-bottom.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/settings-dark-bottom.png",
+      "sha256": "e22afb485d8ea4ab542a382ab82e408b3a3b27a58e04d514e0dddbdae16e5260",
+      "result": "PASS",
+      "observation": "Bottom settings permission/reminder/changelog/version rows are readable; partial top content is due to scrolling; native bars contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "settings-dark.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/settings-dark.png",
+      "sha256": "e970509980795971c6013d13daefd0f3385f6899ba2afbfc8b1ae0ef0f188047",
+      "result": "PASS",
+      "observation": "Settings title/descriptions/permission-status actions fit in shown theme; scroll viewport edge only; contrasting native bars.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "settings-light-bottom.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/settings-light-bottom.png",
+      "sha256": "3b083e0c3c1abca1c553ee10f27a643299c2f892783503dc7a1593473128d93f",
+      "result": "PASS",
+      "observation": "Settings title/descriptions/permission-status actions fit in shown theme; scroll viewport edge only; contrasting native bars.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "settings-light.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/settings-light.png",
+      "sha256": "2a2fe765277dd0dc376dc42bde75e68ca2efda80371495777f6937e9e3ac8880",
+      "result": "PASS",
+      "observation": "Settings title/descriptions/permission-status actions fit in shown theme; scroll viewport edge only; contrasting native bars.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "widget-dark-contact-2x1.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-dark-contact-2x1.png",
+      "sha256": "8566d9cdc7b893531f1f228d076e67e2932657b7382c880aa1de1a796c05a56d",
+      "result": "PASS",
+      "observation": "Small contact widget full name/number and avatar fit; native bars contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "widget-dark-empty.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-dark-empty.png",
+      "sha256": "d1d62b247f52836f5e24da99c8f56f4514991f97ed372f3944bac096aefb0080",
+      "result": "PASS",
+      "observation": "Empty favorites guidance/header are fully visible with clear dark contrast and native bars.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "widget-dark-favorites-2x2-largefont.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-dark-favorites-2x2-largefont.png",
+      "sha256": "d3447707354826a41c03267651a42efef5aa7d8da02a5459d14e80721df300b3",
+      "result": "PASS",
+      "observation": "Large-font narrow favorites widget keeps four names/avatars legible; title intentionally ellipsizes; native bars contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "widget-dark-favorites-2x2.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-dark-favorites-2x2.png",
+      "sha256": "46d379e13feb61c42e435ce46da32325d5863c247568ec8309319471405db983",
+      "result": "PASS",
+      "observation": "Widget header, Hebrew names/number and avatars remain clear and contained, with contrasting native bar glyphs.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "widget-dark-favorites-4x2.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-dark-favorites-4x2.png",
+      "sha256": "2325777a8ad249ab19f021240e5d55dda93d1a57262a111194e70949898e1845",
+      "result": "PASS",
+      "observation": "Widget header, Hebrew names/number and avatars remain clear and contained, with contrasting native bar glyphs.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "widget-dark-permission.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-dark-permission.png",
+      "sha256": "fc33d5204854ecd29dc737cfb6287842493939823a6ac355edece7ecfd668a53",
+      "result": "PASS",
+      "observation": "Contacts-permission widget explanation and app action guidance fit, with native bars legible.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "widget-dark-quick-1x1.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-dark-quick-1x1.png",
+      "sha256": "a845b593e06e1220ec0213b839f6ce1fc6aacfab8f577c58ec37cd946ab52814",
+      "result": "PASS",
+      "observation": "1x1 quick-call tile fits with deliberate name ellipsis; native bars contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "widget-dark-two-favorites.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-dark-two-favorites.png",
+      "sha256": "dd76dcd2a345729743f954ddc7d4fba6de82eee9ae74a1627c0e3fb12ff47d7c",
+      "result": "PASS",
+      "observation": "Widget header, Hebrew names/number and avatars remain clear and contained, with contrasting native bar glyphs.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "widget-light-contact-2x1.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-light-contact-2x1.png",
+      "sha256": "1b208c56a2ca26a857b7e4c1155210e01095d520ae566b9c48da33bcd921db0d",
+      "result": "PASS",
+      "observation": "Widget header, Hebrew names/number and avatars remain clear and contained, with contrasting native bar glyphs.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "widget-light-empty.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-light-empty.png",
+      "sha256": "85f2b21158900e39b216f8dad1c9fa2dc05b43ad2a9451edf7eede5a6768370e",
+      "result": "PASS",
+      "observation": "Empty light favorites guidance/header are fully visible, with contrasting native bars.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "widget-light-favorites-2x2-largefont.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-light-favorites-2x2-largefont.png",
+      "sha256": "e7923da47fee4505c2013bb90d22ff4e34c45042010c5e2a1a24fc024698e13a",
+      "result": "PASS",
+      "observation": "Large-font narrow favorites tile retains names/avatars; deliberate title ellipsis and contrasting native bars.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "widget-light-favorites-2x2.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-light-favorites-2x2.png",
+      "sha256": "5ace24e6f73bb09f2805d56594682365c932aeffecc8630a72685881ecf8ff65",
+      "result": "PASS",
+      "observation": "Light favorites widget labels/avatar geometry and native bars remain legible without overflow.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "widget-light-favorites-4x2.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-light-favorites-4x2.png",
+      "sha256": "b40ae8c3db4573c5ae8324c5431e53692be99ab0a20aacb719eb8c095c1befec",
+      "result": "PASS",
+      "observation": "Light favorites widget labels/avatar geometry and native bars remain legible without overflow.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "widget-light-permission.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-light-permission.png",
+      "sha256": "da1746f01a96563d4194e41f5c0a88203818d6684ed85f225b24ab51ac308ee1",
+      "result": "PASS",
+      "observation": "Permission-required light widget explanation fits and native bars remain clear.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "widget-light-quick-1x1.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-light-quick-1x1.png",
+      "sha256": "66d0737a43a075231fcaa7742b9b0d94f0557df2a717ad9f4bbb083de5c04fa0",
+      "result": "PASS",
+      "observation": "Small quick-call tile stays contained with intentional name ellipsis; native bars contrast.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "widget-light-two-favorites.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-light-two-favorites.png",
+      "sha256": "748994d51a0f8536ea9e6ddd6fe3fe962d23a4cbbb4ae57a5c713d4386548129",
+      "result": "PASS",
+      "observation": "Two favorites align on RTL side of wide light widget with clear header/names and contrasting native bars.",
+      "actually_opened_original": true
+    },
+    {
+      "name": "widget-reconfigured.png",
+      "path": "/workspace/work/da-caller-015-dec02/db4-ci/ui/ui-snapshots/DA-CALLER-snapshots/widget-reconfigured.png",
+      "sha256": "64c89a7bf52f65747b8092eafc8df874b1e8c29f7022981c135b9321a741b4cd",
+      "result": "PASS",
+      "observation": "Reconfigured quick-call tile shows the new Hebrew contact name/avatar without overflow; all native navigation glyphs contrast.",
+      "actually_opened_original": true
+    }
+  ]
+}

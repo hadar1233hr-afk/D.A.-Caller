@@ -1,0 +1,30 @@
+{
+  "host_tests": 492,
+  "host_classes": 47,
+  "host_failures": 0,
+  "host_errors": 0,
+  "host_skipped": 0,
+  "tooling_tests": 130,
+  "focused_assistant_host_tests": 13,
+  "focused_native_evidence_schema_tests": 12,
+  "debug_build": "PASS",
+  "androidtest_build": "PASS",
+  "lint_errors": 0,
+  "lint_warnings": 19,
+  "native_execution": "NOT_RUN",
+  "current_full_visual_review": "NOT_RUN",
+  "permanent_apk_signature": "NOT_VERIFIED",
+  "same_key_upgrade": "NOT_TESTED",
+  "publication_allowed": false,
+  "source_base_sha": "1de008ba588471cd2dcbbb7261f34f54a641d258",
+  "final_native_compile_lint": "PASS",
+  "native_metric_correction": "Layout.getLineMax excludes invisible trailing wrap whitespace; complete text/end/height/noellipsis/AX geometry still required",
+  "production_and_host_inputs_unchanged_after_full_suite": true,
+  "final_input_sha256": {
+    "app/src/main/java/com/dacaller/app/LocalAssistantDialog.java": "2d508c9a14612aa502ad3fc5c5238726ce2539b55fc079811ef15dec680539d1",
+    "app/src/test/java/com/dacaller/app/LocalAssistantDialogTest.java": "320347cd3201a72d60f78fd5651f7ce51e1622748afdcd8aeadcff8778241b99",
+    "app/src/androidTest/java/com/dacaller/app/LocalAssistantIntegrationTest.java": "1b3346ddd5ecb2240abf1a074add4240373c1c8fbc2d89baf14736f5e9e8f07e",
+    "scripts/verify-local-assistant-native.py": "e31a65dc48c3bcf99f3f609ceee2e9868b927eabcd4352fbbd1ad53c64b82fbb",
+    "scripts/tests/test_da_caller_local_assistant_native.py": "1cf9118ef9e2b101d237005fae6af88ed4a6201630514177c33e91fa2382791d"
+  }
+}

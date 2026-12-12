@@ -1,0 +1,491 @@
+{
+  "source_sha": "55bd1c044d142ca72c90fb533c92a55f27e3c027",
+  "workflow_run_id": 46858627541,
+  "artifact_id": 15644506907,
+  "reviewer": "signed_visual_1",
+  "scope": "Disjoint group1 original68PNGs only; actual view_image opening of every original, no montage/generated substitute.",
+  "reviewed": 68,
+  "passed": 67,
+  "failed": 1,
+  "unreviewed": 0,
+  "full_matrix_visual_approval": false,
+  "publication_allowed": false,
+  "frames": [
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-archive-merged.png",
+      "name": "modern-archive-merged.png",
+      "sha256": "573704737aeb8bfb86e23c4daa56d45ce04c0555c54b12d510b65da29882b3a4",
+      "result": "PASS",
+      "observation": "Success summary, conflict count and Close are readable; lower privacy note continues in scrollable viewport."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-archive-restore-off.png",
+      "name": "modern-archive-restore-off.png",
+      "sha256": "8e29e60236debf728d2c88e0f483795299e58e666f67f1967a34143b997be765",
+      "result": "PASS",
+      "observation": "Restore confirmation message readable with fixed separate CANCEL/RESTORE buttons and visible scroll affordance."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-archive-restore-on.png",
+      "name": "modern-archive-restore-on.png",
+      "sha256": "d6289346712f99a58b7a265c93110626fd017c7cb86477a9169ea71bbbbd3347",
+      "result": "PASS",
+      "observation": "Archive merge explanation and explicit checked opt-in remain readable above separated CANCEL/RESTORE actions."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-backup-options-off.png",
+      "name": "modern-backup-options-off.png",
+      "sha256": "0fd82e84aca3a2046c7403415c2c3b634ff2972c30599ac7846c42a779a68576",
+      "result": "PASS",
+      "observation": "Archive export unchecked state and both full action labels are visible without overlap."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-backup-options-on.png",
+      "name": "modern-backup-options-on.png",
+      "sha256": "b036f2b14cba87db0ed3b4d590d1430f554bf2ca5bd1e768a6144e634589581c",
+      "result": "PASS",
+      "observation": "Archive export checked state and both full action labels are visible without overlap."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-bottom-dialpad-dark-he.png",
+      "name": "modern-bottom-dialpad-dark-he.png",
+      "sha256": "1028cb2f9e34ef73efebc008643a613bdb2cd675b6511d65b8f46a6d2921f01e",
+      "result": "PASS",
+      "observation": "Dark Hebrew bottom dialpad has complete RTL prompt, twelve keys, dismiss/backspace/contact and call controls with clear separation."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-bottom-dialpad-light-en.png",
+      "name": "modern-bottom-dialpad-light-en.png",
+      "sha256": "55e22a898aadb9b338154d4c562267ee387e9a01dc8a06b6b6f3fb5cc15603c9",
+      "result": "PASS",
+      "observation": "Light English bottom dialpad shows full prompt, key legends, dismiss and separate call/contact/backspace controls."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-icons-all-nine-dark-he.png",
+      "name": "modern-icons-all-nine-dark-he.png",
+      "sha256": "e82fbf41060425eb55d308ec742fd58fce41dc779c6c22879e4c15468b403e98",
+      "result": "PASS",
+      "observation": "Dark RTL icon chooser lower scroll position shows distinct icon previews/radio targets, readable labels and Cancel; top row is partly scrolled under fixed title."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-icons-all-nine-light-en.png",
+      "name": "modern-icons-all-nine-light-en.png",
+      "sha256": "6df7d6d2d6f887d51e39e880d701aebffc2e98d5391b4358c2ec55b0cc54ce7c",
+      "result": "PASS",
+      "observation": "Light English icon chooser lower scroll position has readable wrapping labels and separate radio targets/Cancel; first row partly scrolled under title."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-below-inapp.png",
+      "name": "modern-island-below-inapp.png",
+      "sha256": "b5a0946aa762ebea4eaced08c03829ff27916b395f8188a630d8d7a2154dd806",
+      "result": "PASS",
+      "observation": "Compact in-app call island is separated from toolbar/content; caller and list summaries use visible ellipsis, controls remain distinct."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-composition-background.png",
+      "name": "modern-island-composition-background.png",
+      "sha256": "54998bbf9ba6497ae021fd3877713694c346fee7e6806fdf8daf2752181ae3b6",
+      "result": "PASS",
+      "observation": "Call-list background has readable recent numbers and separate navigation; ellipsis is visibly intentional in compact summaries."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-dragged.png",
+      "name": "modern-island-dragged.png",
+      "sha256": "1d55836b2f5f5aab633fb57c37cbcd85fc0d1e2e643c8c134ce818173a724c73",
+      "result": "PASS",
+      "observation": "Dragged expanded external island retains caller/state/time and readable, separated Mute/Hold/End/Open/Hide controls on launcher."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-hide-home.png",
+      "name": "modern-island-hide-home.png",
+      "sha256": "8aebec3d159e5d76dbc77a6aadd86fe1899b92ef26c0af391b57148627cd6b57",
+      "result": "PASS",
+      "observation": "Launcher is unobstructed by the hidden DA CALLER island; Android native ongoing-call chip remains visible."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-new-call-shown.png",
+      "name": "modern-island-new-call-shown.png",
+      "sha256": "7c06d083f5fd0a88944768d9b11e6ecb077880228adc759f5812621179fe6f9b",
+      "result": "PASS",
+      "observation": "Native new-call heads-up and compact island are separated; call state/time and explicit Hang Up/Call actions are readable."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-opacity-0.png",
+      "name": "modern-island-opacity-0.png",
+      "sha256": "b4f96b54281c2fd357f9cd92039e6f809e9d566cf6d326920fefcc0aa03b15fb",
+      "result": "PASS",
+      "observation": "Zero-opacity island has transparent body while opaque caller/state/time chips remain readable; underlying list shows through as intended."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-opacity-100.png",
+      "name": "modern-island-opacity-100.png",
+      "sha256": "b9b1d8a4c3f3b3a1fd822b2634dbef450c703236052a1218c801243de0d7a73f",
+      "result": "PASS",
+      "observation": "Opaque compact island remains legible with distinct caller, active state, timer and waveform."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-opacity-35.png",
+      "name": "modern-island-opacity-35.png",
+      "sha256": "b3cd0a6b6eed02a2b67f17d91542119d43f2600370cc8c731f818d27e4d543d1",
+      "result": "PASS",
+      "observation": "Partial-opacity compact island preserves readable backed caller/state/time chips over the list."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-restore-home.png",
+      "name": "modern-island-restore-home.png",
+      "sha256": "12a9d0ae69964d03ba3515a459364675b13368769fac285d8bc520d7ae3a2e8c",
+      "result": "PASS",
+      "observation": "Restored compact island and native explanatory toast are readable and do not overlap each other."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-status-external.png",
+      "name": "modern-island-status-external.png",
+      "sha256": "540c15143000161306e4f80873f8b8ad4675cc586094a99bc31ae690dba0a4d4",
+      "result": "PASS",
+      "observation": "External compact island sits below native status bar; caller/state/time retain readable contrast over launcher."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-island-status-inapp.png",
+      "name": "modern-island-status-inapp.png",
+      "sha256": "6c732e5e2184f1fc20435ce4abf8382d5b90d3442e893553e9ae5a5c6588586a",
+      "result": "PASS",
+      "observation": "In-app compact island does not overlap toolbar or first content card; timer and active state are readable."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-nex-island-active-he.png",
+      "name": "modern-nex-island-active-he.png",
+      "sha256": "e57e91b8cffec3f86d251e0b30af68daf610efad9517ecf49023e535f19e080a",
+      "result": "PASS",
+      "observation": "Hebrew active-state compact island has legible RTL text, avatar, timer and waveform; underlying list/navigation remain distinct."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-nex-widget-amoled-en.png",
+      "name": "modern-nex-widget-amoled-en.png",
+      "sha256": "7490c320207276811ef3ea2c037419c4ada9a5b4fa08ec85e2785e898a82ae62",
+      "result": "PASS",
+      "observation": "AMOLED contact picker has full English search hint, readable wrapped title, Back and honest No results."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-nex-widget-light-he.png",
+      "name": "modern-nex-widget-light-he.png",
+      "sha256": "536efa5b0d9706ca241b6166c821c0148d8b5e4044036847faeac3dd04147edc",
+      "result": "PASS",
+      "observation": "Light RTL contact picker has complete Hebrew title/hint/empty state and clear Back affordance."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-recents-inline-dark-he.png",
+      "name": "modern-recents-inline-dark-he.png",
+      "sha256": "2aaa4a99a8d3555012365f7d41a8eaad3468ff47844b9e0837ec7c5e1b2282f8",
+      "result": "PASS",
+      "observation": "Dark Hebrew expanded recent row shows all four action labels within separate tiles and readable details."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-recents-inline-light-en.png",
+      "name": "modern-recents-inline-light-en.png",
+      "sha256": "4721cd66f48be39481532f0b1860887d3667e65d8780e8c4b9f080621e27144f",
+      "result": "FAIL",
+      "observation": "FAIL: Expanded recent Message action wraps mid-word as Messag / e. Call, Add contact and Details remain readable; needs whole-word fitting."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-wine-controls-dark-he.png",
+      "name": "modern-wine-controls-dark-he.png",
+      "sha256": "a2e13889256d0d10739a5fff1c5f10bcd4e1b126b188c5aa37dcffc284dcbad9",
+      "result": "PASS",
+      "observation": "Dark Hebrew dynamic-island settings have full descriptions, separated wine on/off controls and readable RTL title."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-modern-snapshots/DA-CALLER-next-snapshots/modern-wine-controls-light-en.png",
+      "name": "modern-wine-controls-light-en.png",
+      "sha256": "f35680e444cffc9d1f2069f7d0a1b78fcd80c9d621469dae6fbad6987b978621",
+      "result": "PASS",
+      "observation": "Light English dynamic-island settings title/description and first switch are readable; later settings continue below scroll viewport."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/business-detail.png",
+      "name": "business-detail.png",
+      "sha256": "8333d0e40b711ab93b793fe7fee10aa9bd0a95063e77bc337a803319a685fefc",
+      "result": "PASS",
+      "observation": "Business detail has readable Hebrew name, number/address, provenance/license/date and separate source/close/dial buttons."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/business-search.png",
+      "name": "business-search.png",
+      "sha256": "8f2fc05fc7ae57f5090e19a6b061fff636488b1fd458dcdb7dd810a6428ce40c",
+      "result": "PASS",
+      "observation": "Business search result shows exact entered number and distinct call/details controls with source attribution readable."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/business-tab-dark.png",
+      "name": "business-tab-dark.png",
+      "sha256": "16a898b7561c65a62ce629244ba02c563b52c39eadcafbc720878661b24676d9",
+      "result": "PASS",
+      "observation": "Dark business tab shows full search prompt, source attribution, readable wrapped business name/phone and separate call control."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/business-tab-light.png",
+      "name": "business-tab-light.png",
+      "sha256": "5e2ed4c09feb423d9846d7c4d17234e8bd9b9a83ddb52607fac57c24558ec2b2",
+      "result": "PASS",
+      "observation": "Light business tab has readable search hint, provenance, names/numbers and separate call controls above navigation."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-audio-largefont.png",
+      "name": "call-emerald-dark-audio-largefont.png",
+      "sha256": "c89e756fd74e19a27cb032eda9bb21d29f00a469b1d3161a08494761881d95a1",
+      "result": "PASS",
+      "observation": "Emerald dark large-font audio panel has full caller/number, readable Bluetooth/device/speaker/phone rows and separated core controls/End."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-audio-longname-en.png",
+      "name": "call-emerald-dark-audio-longname-en.png",
+      "sha256": "a965892acde8c6512bdc05c735de7653315ed9a0440901e4962dac785f2667d4",
+      "result": "PASS",
+      "observation": "Emerald dark English long caller uses visible ellipsis without overlapping number; audio choices and core action labels fit."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-audio-longname-he.png",
+      "name": "call-emerald-dark-audio-longname-he.png",
+      "sha256": "9ec97f63223f6f2230f7e8f6a65b4bec86c235aceea9f71d56e1a726b02c6434",
+      "result": "PASS",
+      "observation": "Emerald dark Hebrew long caller ellipsizes at RTL edge; number and audio/core action labels remain distinct."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-audio-standard.png",
+      "name": "call-emerald-dark-audio-standard.png",
+      "sha256": "fca9f98e8d84d1751a8fdf6625ba99138205787bf4a5a8a17cf8356aa5bb9d8b",
+      "result": "PASS",
+      "observation": "Emerald dark standard audio sheet is readable with clear selected device and distinct speaker/phone choices."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-keypad-largefont.png",
+      "name": "call-emerald-dark-keypad-largefont.png",
+      "sha256": "b3cb6fbbdd2b2804e4e7cb079341d95a677f0f73485a7174807367b6af0191b9",
+      "result": "PASS",
+      "observation": "Emerald dark large-font keypad has all twelve distinct keys/legends, complete core labels and unobstructed End."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-keypad-standard.png",
+      "name": "call-emerald-dark-keypad-standard.png",
+      "sha256": "e7e1e974b82d908f4c9c4ba28512ab3c5cefca667e5564d3240b12a54769e813",
+      "result": "PASS",
+      "observation": "Emerald dark standard keypad has twelve clear keys, distinct selected keypad toggle and complete action labels/End."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-more-largefont.png",
+      "name": "call-emerald-dark-more-largefont.png",
+      "sha256": "169cd77807b3173d63aab27513898f8ab6a2e58b69ab1bcc921909f63bab33e0",
+      "result": "PASS",
+      "observation": "Emerald dark large-font More sheet shows full title, New call/Hold rows and separated core controls/End."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-more-standard.png",
+      "name": "call-emerald-dark-more-standard.png",
+      "sha256": "ec4460e3575babc2ddd9275f96d4688de944cd9b1ec127c742236f947a6305f5",
+      "result": "PASS",
+      "observation": "Emerald dark standard More sheet has readable title/options with no collision against caller or bottom controls."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-normal-largefont.png",
+      "name": "call-emerald-dark-normal-largefont.png",
+      "sha256": "a48d397cdd93a5fd8633ac5dc400affb6865932c7de9d76a207cc81e55beef36",
+      "result": "PASS",
+      "observation": "Emerald dark large-font normal screen has readable caller/number/timer and all six action labels without overlap."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-normal-longname-en.png",
+      "name": "call-emerald-dark-normal-longname-en.png",
+      "sha256": "bbb236456482dcffcacd61d46d4b5418b09c9acb0ca2b76c29fb4930bc155054",
+      "result": "PASS",
+      "observation": "Emerald dark English long name uses visible ellipsis; avatar, number/timer and six action labels remain clear."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-normal-longname-he.png",
+      "name": "call-emerald-dark-normal-longname-he.png",
+      "sha256": "2293a8c386ef578f8bdadaf8e1ad0389ed9c864e103b7d604f5578217561303f",
+      "result": "PASS",
+      "observation": "Emerald dark Hebrew long name uses RTL ellipsis; number/timer and six full Hebrew action labels remain clear."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-dark-normal-standard.png",
+      "name": "call-emerald-dark-normal-standard.png",
+      "sha256": "3e22a404cb10209152dfefa45714635e7411132725d68320b26842d727c39aa7",
+      "result": "PASS",
+      "observation": "Emerald dark normal screen has complete caller/number/state/timer and separate six-action grid/End."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-light-audio-largefont.png",
+      "name": "call-emerald-light-audio-largefont.png",
+      "sha256": "150c8ec73deb0176da0b774789458a4301c3d10e490cdd2193a1af05cb9168f1",
+      "result": "PASS",
+      "observation": "Emerald light large-font audio sheet shows readable selected device/speaker/phone choices and full core labels."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-light-audio-standard.png",
+      "name": "call-emerald-light-audio-standard.png",
+      "sha256": "291926e73de367fc969280e89b7fab66f46979c5d489fa0344a8a3bbd1174b3d",
+      "result": "PASS",
+      "observation": "Emerald light standard audio sheet keeps caller and all choices readable with clear selected-device check."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-light-keypad-largefont.png",
+      "name": "call-emerald-light-keypad-largefont.png",
+      "sha256": "7de89dd3482816c119f354c2928400d9006e64bf53a86a9a5f0a09b35d840559",
+      "result": "PASS",
+      "observation": "Emerald light large-font keypad has full digits/legends and unobstructed complete core labels and End."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-light-keypad-standard.png",
+      "name": "call-emerald-light-keypad-standard.png",
+      "sha256": "63418f8a23737d4d3d3612657bae41c7baf790b65df4538863ed6e5b8682d4f2",
+      "result": "PASS",
+      "observation": "Emerald light standard keypad has clear complete keys and separated bottom controls/End."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-light-more-largefont.png",
+      "name": "call-emerald-light-more-largefont.png",
+      "sha256": "e7e0df201c5986db44d3d3ede9126bfbca6ff0fca10c465c59ce94b8b41e2d89",
+      "result": "PASS",
+      "observation": "Emerald light large-font More sheet has complete Hebrew title/options and readable bottom labels."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-light-more-standard.png",
+      "name": "call-emerald-light-more-standard.png",
+      "sha256": "a4f1da350df78ea632da9498833609a659973401976b45693007ff7ff4762c99",
+      "result": "PASS",
+      "observation": "Emerald light standard More sheet title/New call/Hold and bottom controls are complete and separated."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-light-normal-largefont.png",
+      "name": "call-emerald-light-normal-largefont.png",
+      "sha256": "0aad528c33bf5058aadbd0b39fdd21309d3b078f3f22383db9f229367e462e91",
+      "result": "PASS",
+      "observation": "Emerald light large-font caller/number/timer and six-action labels fit above clear End button."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-emerald-light-normal-standard.png",
+      "name": "call-emerald-light-normal-standard.png",
+      "sha256": "3fe31dacf2f27a0356cfefa31a2e2199d9f19fb16923eb16ef867dad4bb8978c",
+      "result": "PASS",
+      "observation": "Emerald light standard active-call screen has readable caller/state/time and complete six-action grid."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-audio-largefont.png",
+      "name": "call-frost-dark-audio-largefont.png",
+      "sha256": "a5cd31405added1e00f04bd3838764700cc3f99daf3eafb4286d1de4b63b0bdf",
+      "result": "PASS",
+      "observation": "Frost dark large-font audio panel has complete caller/number and Bluetooth/device/speaker/phone rows above clear controls/End."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-audio-longname-en.png",
+      "name": "call-frost-dark-audio-longname-en.png",
+      "sha256": "66ae51339360945e668923b48b3c78f40d14cbcd0f1dc27a5f1c66688a7e7b3c",
+      "result": "PASS",
+      "observation": "Frost dark English long caller visibly ellipsizes; audio rows and all four bottom labels remain readable."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-audio-longname-he.png",
+      "name": "call-frost-dark-audio-longname-he.png",
+      "sha256": "74d178a352b4b04702f5aed4b9edacb8085e14610e601b1f749e344ae60afb7a",
+      "result": "PASS",
+      "observation": "Frost dark Hebrew long caller visibly ellipsizes at RTL edge; audio rows and bottom labels remain readable."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-audio-standard.png",
+      "name": "call-frost-dark-audio-standard.png",
+      "sha256": "b10f68a02a5393bfe26fe7fd326e76685682ca492c8adacd1636f08e22fd8a0e",
+      "result": "PASS",
+      "observation": "Frost dark standard audio panel shows selected device and separate speaker/phone rows with full controls."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-keypad-largefont.png",
+      "name": "call-frost-dark-keypad-largefont.png",
+      "sha256": "56d3800eae49b95d65ded9cf8f5f6809b4d93efa160f9cf15b4a7494f2d81230",
+      "result": "PASS",
+      "observation": "Frost dark large-font keypad shows all twelve keys/legends, complete core labels and a clear End action."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-keypad-standard.png",
+      "name": "call-frost-dark-keypad-standard.png",
+      "sha256": "d247cd3630a88a315ea319637e99504b7cbc2b2e7a24ea90165a54d950b3dbf2",
+      "result": "PASS",
+      "observation": "Frost dark standard keypad has full clear digits/legends, no overlapping controls and clear End."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-more-largefont.png",
+      "name": "call-frost-dark-more-largefont.png",
+      "sha256": "826c6c8c00b2fed4c5b95de9fa0d5473e9b197204711686e8006f723c858cc35",
+      "result": "PASS",
+      "observation": "Frost dark large-font More panel has full Hebrew title, New call/Hold rows and clear bottom action labels."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-more-standard.png",
+      "name": "call-frost-dark-more-standard.png",
+      "sha256": "feb280680e77e06dd4378446ab5d2d207ae3367c5094f3cc70f01cc6bbf88990",
+      "result": "PASS",
+      "observation": "Frost dark standard More panel keeps title/rows/readable controls separated from caller and End."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-normal-largefont.png",
+      "name": "call-frost-dark-normal-largefont.png",
+      "sha256": "97291c524a9a5541283692c8934f88f826abadb5b1a4c69ea7c08df2e31dbb6e",
+      "result": "PASS",
+      "observation": "Frost dark large-font normal screen has readable horizontal caller/number, prominent timer and complete four-action grid."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-normal-longname-en.png",
+      "name": "call-frost-dark-normal-longname-en.png",
+      "sha256": "24340f952e53116ee82b2b4f0687b2afa7f4e70a2987305cb14f301aeb6e5cac",
+      "result": "PASS",
+      "observation": "Frost dark English long caller ellipsizes beside avatar without overlap; number/timer and all four action labels remain clear."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-normal-longname-he.png",
+      "name": "call-frost-dark-normal-longname-he.png",
+      "sha256": "08d17fca83d080bafbb5cecf056cf5921486ab113be84dc4a9f75a7b30dbdc86",
+      "result": "PASS",
+      "observation": "Frost dark Hebrew long caller ellipsizes appropriately; number/timer and four-action grid remain readable."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-dark-normal-standard.png",
+      "name": "call-frost-dark-normal-standard.png",
+      "sha256": "4e56eeff18086becbef1343a1e07f61e6ec468a81627cd3577f9278a7507c714",
+      "result": "PASS",
+      "observation": "Frost dark standard normal screen has full caller/number/state/time and distinct action grid/End."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-light-audio-largefont.png",
+      "name": "call-frost-light-audio-largefont.png",
+      "sha256": "c76ddb3d14e48da9859aa7d6544cf9bf44e928b4b925708432f2c8ea193e46ad",
+      "result": "PASS",
+      "observation": "Frost light large-font audio sheet has complete readable title/rows/device state and full action labels/End."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-light-audio-standard.png",
+      "name": "call-frost-light-audio-standard.png",
+      "sha256": "389672147271a231897b6d67c7874125032f2c9accaf1f481387948b36a9b282",
+      "result": "PASS",
+      "observation": "Frost light standard audio sheet keeps complete caller/audio choices/core labels separated."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-light-keypad-largefont.png",
+      "name": "call-frost-light-keypad-largefont.png",
+      "sha256": "9afb98eb5fb8f17bb3230e36534d4536cf2d5e36c8f9c6555c1a924a629e11b5",
+      "result": "PASS",
+      "observation": "Frost light large-font keypad shows complete digits/legends and unobstructed action controls/End."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-light-keypad-standard.png",
+      "name": "call-frost-light-keypad-standard.png",
+      "sha256": "a58921056e8cf503f1682af12000273d2297f881cba504344b7598682588bfe9",
+      "result": "PASS",
+      "observation": "Frost light standard keypad has twelve clear keys/legends, complete action labels and separate End."
+    },
+    {
+      "path": "/workspace/work/da-caller-015-dec02/permanent-retry/ui/ui-snapshots/DA-CALLER-snapshots/call-frost-light-more-largefont.png",
+      "name": "call-frost-light-more-largefont.png",
+      "sha256": "80891361896b1f6afb424e250d41773ade285817700e8716e666fe4fbedd974d",
+      "result": "PASS",
+      "observation": "Frost light large-font More sheet shows full Hebrew title, New call/Hold rows and clear core controls/End."
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "scope": "Verbatim source line evidence; not compiled inclusion proof",
+  "findings": [
+    {
+      "path": "eigen-5.0.1/Eigen/Core",
+      "sha256": "267988e70f30e9a4e27b41541e162c4d0610480f63649994156c135d8a1e658f",
+      "relevant_lines": [
+        {
+          "line": 204,
+          "text": "#include \"src/Core/arch/Default/Half.h\""
+        },
+        {
+          "line": 205,
+          "text": "#include \"src/Core/arch/Default/BFloat16.h\""
+        }
+      ]
+    },
+    {
+      "path": "eigen-5.0.1/Eigen/src/Core/arch/Default/Half.h",
+      "sha256": "6aef8811305cb4ed25860e3e403f885a11b340b6b73b150db59cb0502b7283f6",
+      "relevant_lines": [
+        {
+          "line": 8,
+          "text": "// The conversion routines are Copyright (c) Fabian Giesen, 2016."
+        },
+        {
+          "line": 11,
+          "text": "// Copyright (c) Fabian Giesen, 2016"
+        },
+        {
+          "line": 13,
+          "text": "// Redistribution and use in source and binary forms, with or without"
+        }
+      ]
+    },
+    {
+      "path": "eigen-5.0.1/Eigen/src/Core/arch/Default/BFloat16.h",
+      "sha256": "6e1983203d85f4874cb11431b5b41357236ea806fd188cca80135043a9718ebc",
+      "relevant_lines": [
+        {
+          "line": 1,
+          "text": "/* Copyright 2017 The TensorFlow Authors. All Rights Reserved."
+        },
+        {
+          "line": 3,
+          "text": "Licensed under the Apache License, Version 2.0 (the \"License\");"
+        }
+      ]
+    },
+    {
+      "path": "eigen-5.0.1/Eigen/src/Geometry/AlignedBox.h",
+      "sha256": "1249e7e037e5c849eb1a4197c1f051e02dc09be8ce8377db2b5471a16c5e2036",
+      "relevant_lines": [
+        {
+          "line": 15,
+          "text": "// Copyright (c) 2011-2014, Willow Garage, Inc."
+        },
+        {
+          "line": 19,
+          "text": "// Redistribution and use in source and binary forms, with or without"
+        },
+        {
+          "line": 23,
+          "text": "//  * Redistributions of source code must retain the above copyright"
+        },
+        {
+          "line": 25,
+          "text": "//  * Redistributions in binary form must reproduce the above"
+        }
+      ]
+    },
+    {
+      "path": "eigen-5.0.1/Eigen/src/IterativeLinearSolvers/IncompleteLUT.h",
+      "sha256": "15fc2959eb1edfb0a9ea4cf8f88b538f40701c89a1ce501e4466db153ac63644",
+      "relevant_lines": [
+        {
+          "line": 8,
+          "text": "// Public License v. 2.0. If a copy of the MPL was not distributed"
+        },
+        {
+          "line": 9,
+          "text": "// with this file, You can obtain one at http://mozilla.org/MPL/2.0/."
+        },
+        {
+          "line": 11,
+          "text": "#ifndef EIGEN_INCOMPLETE_LUT_H"
+        },
+        {
+          "line": 12,
+          "text": "#define EIGEN_INCOMPLETE_LUT_H"
+        },
+        {
+          "line": 88,
+          "text": "* References : Yousef Saad, ILUT: A dual threshold incomplete LU factorization,"
+        },
+        {
+          "line": 95,
+          "text": "* However, Yousef Saad gave us permission to relicense his ILUT code to MPL2."
+        },
+        {
+          "line": 449,
+          "text": "#endif  // EIGEN_INCOMPLETE_LUT_H"
+        }
+      ]
+    },
+    {
+      "path": "eigen-5.0.1/unsupported/Eigen/FFT",
+      "sha256": "63d0fa615248291e9c5030d659b9cae8ec8fb1d9dda7a4f9548b4164f47c8a4e",
+      "relevant_lines": [
+        {
+          "line": 37,
+          "text": "* - fftw (http://www.fftw.org) : faster, GPL -- incompatible with Eigen in LGPL form, bigger code size."
+        },
+        {
+          "line": 39,
+          "text": "* incompatible with Eigen in GPL form."
+        },
+        {
+          "line": 61,
+          "text": "* Other libraries (FFTW,IMKL,KISSFFT)  do not perform scaling, so there"
+        },
+        {
+          "line": 86,
+          "text": "#ifdef EIGEN_FFTW_DEFAULT"
+        },
+        {
+          "line": 87,
+          "text": "// FFTW: faster, GPL -- incompatible with Eigen in LGPL form, bigger code size"
+        },
+        {
+          "line": 96,
+          "text": "// intel Math Kernel Library: fastest, free -- may be incompatible with Eigen in GPL form"
+        },
+        {
+          "line": 218,
+          "text": "#if defined EIGEN_FFTW_DEFAULT || defined EIGEN_POCKETFFT_DEFAULT || defined EIGEN_DUCCFFT_DEFAULT || \\"
+        },
+        {
+          "line": 381,
+          "text": "#if defined EIGEN_FFTW_DEFAULT || defined EIGEN_POCKETFFT_DEFAULT || defined EIGEN_DUCCFFT_DEFAULT || \\"
+        }
+      ]
+    },
+    {
+      "path": "eigen-5.0.1/CMakeLists.txt",
+      "sha256": "9e90f456acd7afba465dcba32a6ef61f76d41a98daa05ff399bcf2a480232990",
+      "relevant_lines": [
+        {
+          "line": 72,
+          "text": "option(EIGEN_BUILD_BTL \"Build benchmark suite\" OFF)"
+        },
+        {
+          "line": 90,
+          "text": "if (EIGEN_BUILD_TESTING OR EIGEN_BUILD_BLAS OR EIGEN_BUILD_LAPACK OR EIGEN_BUILT_BTL OR EIGEN_BUILD_BTL OR EIGEN_BUILD_SPBENCH OR EIGEN_BUILD_DOC OR EIGEN_BUILD_DEMOS)"
+        },
+        {
+          "line": 738,
+          "text": "# TODO: consider also replacing EIGEN_BUILD_BTL by a custom target \"make btl\"?"
+        },
+        {
+          "line": 739,
+          "text": "if(EIGEN_BUILD_BTL)"
+        }
+      ]
+    },
+    {
+      "path": "eigen-5.0.1/CHANGELOG.md",
+      "sha256": "f31f7cc577d88877ba924d209a3e53fe5308d1fea3b5b894c3fbc56611926f0c",
+      "relevant_lines": [
+        {
+          "line": 1341,
+          "text": "* add a `EIGEN_MPL2_ONLY` build option to generate compiler errors when including non-MPL2 modules"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "workflow_run_id": 46858627541,
+  "job_id": 143744264863,
+  "completed_native_timestamp": "2026-12-02T20:20:29",
+  "main_tests": 44,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "ui_artifact_id": 15649036643,
+  "ui_artifact_bytes": 18114607,
+  "ui_artifact_sha256": "f2e191cefdac18e60d1e4ef75eb0bc2674693792d4545d874f361f4a3c353b78",
+  "runtime_phase_failure": "Missing exact package record; raw dumpsys says Unable to find package: com.dacaller.app",
+  "restarted_denied_executed": false,
+  "upgrade_executed": false
+}

@@ -1,0 +1,38 @@
+{
+  "scope": "Native fixture and stricter evidence protocol only; no actual native execution",
+  "parent_source": "5bf6247be11704141677a700b6e816a3b1a17860",
+  "actual_tooling_tests": 178,
+  "focused_protocol_tests": 11,
+  "new_protocol_rejection_subcases": 7,
+  "android_test_build": "Final corrected source BUILD SUCCESSFUL; see exact task/time excerpt",
+  "lint_errors": 0,
+  "lint_warnings": 19,
+  "main_and_host_source_unchanged": true,
+  "original44_case_sources_unchanged": true,
+  "original9_gate_sources_unchanged": true,
+  "workflow_signing_upgrade_version_unchanged": true,
+  "prior_identical_main_host546_proof_reused_not_rerun": true,
+  "native_model18_executed": false,
+  "fresh_native44_denied_upgrade_visual_verified": false,
+  "source_files": [
+    {
+      "path": "app/src/androidTest/java/com/dacaller/app/ModelCenterNativeProbe.java",
+      "bytes": 20635,
+      "sha256": "f2e7275b7ff1adcb33c98bcd7e471a7c7796030035e6ff475dab9cebd55610e0"
+    },
+    {
+      "path": "scripts/verify-model-center-native.py",
+      "bytes": 17009,
+      "sha256": "4c13b45318656ec3583fcff0e8a4ff41a1bd951f1ff5ab38c56fa8b3ebdab597"
+    },
+    {
+      "path": "scripts/tests/test_da_caller_model_center_native.py",
+      "bytes": 19166,
+      "sha256": "70f1fa5246fe2fee70f5ec840f52439bef2f6004f65872fb47381369e4cdb739"
+    }
+  ],
+  "usage_limit": "Same reviewer stopped at6AM cap and resumed normally07:05UTC after boundary, then completed review; no replacement/bypass.",
+  "publication_allowed": false,
+  "apk_delivered": false,
+  "final_read_only_review": "GO after correcting direct-argv execution; generation ownership/count3 and strict host flags sound. Initial emptyls is not independent ENOENT proof. No native execution."
+}

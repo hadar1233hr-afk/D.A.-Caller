@@ -1,0 +1,156 @@
+{
+  "source": "dc678e1e3cc5c4219fdee0631e756e9b245d77f3",
+  "ci": 47224349010,
+  "actual_main_cases": 44,
+  "passed": 43,
+  "failed": 1,
+  "skipped": 0,
+  "failed_case": "CallLayoutSnapshotTest.testFiveDesignsBothThemesFourPanelsAndLargeFonts",
+  "failed_frame": "call-graphite-light-normal-largefont.png",
+  "observed": "Pale navigation bar with white glyphs in actual original; standard and subsequent audio originals have dark glyphs",
+  "sample_count": 45,
+  "consecutive_valid": 0,
+  "terminal_navigation_pixels": [
+    0,
+    0,
+    0
+  ],
+  "per_sample_history_available": false,
+  "source_hypothesis": "Navigation/control ownership during font1.3/SystemUI recreation; exact cause not proved",
+  "actual_downloaded_ui_archive": {
+    "artifact_id": 15784491522,
+    "bytes": 18345285,
+    "sha256": "dc89f17e60f3a55cad960355c52116da6aa70a31e0c4d0904432afc02fb6e63d",
+    "files": 485,
+    "crc_paths_bounds_verified": true,
+    "actual_native_cases": 44,
+    "unique_native_cases": 44,
+    "failures": 1,
+    "model_phase_executed": false,
+    "upgrade_executed": false,
+    "full_visual_review": false
+  },
+  "actual_independent_validate": {
+    "source_sha": "dc678e1e3cc5c4219fdee0631e756e9b245d77f3",
+    "ci": 47224349010,
+    "validate_job": 144674568437,
+    "actual_host": 543,
+    "host_classes": 50,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "actual_tooling": 177,
+    "actual_business": 68,
+    "lint_errors": 0,
+    "lint_warnings": 19,
+    "apk_bytes": 1400649,
+    "apk_sha256": "5a3c08e753ff052391f9d1cce431c4264ae7bdcdf9369a01fc3adc48da8022a6",
+    "certificate_sha256": "c48c08f768c34eb9f6a07934d9cdab2a973b1c44a829497e5169f5dd87efd4fe",
+    "independent_apksigner_verified": true,
+    "identity": "com.dacaller.app/0.15.0/code24",
+    "internet_permission": false,
+    "public_sdk_preflight": {
+      "passed": true,
+      "downloads_explicitly_allowed": true,
+      "lock_sha256": "1c1082ebee7df05e64887236eba23d6f7801cd3c618905283ba1146aea3e1cb3",
+      "request_policy": "one GET per missing artifact; no redirects, retries or alternate endpoints",
+      "artifacts": [
+        {
+          "file": "android-all-instrumented-8.0.0_r4-robolectric-r1-i7.jar",
+          "request_attempts": 1,
+          "verified": true,
+          "source": "single_download",
+          "url": "https://repo1.maven.org/maven2/org/robolectric/android-all-instrumented/8.0.0_r4-robolectric-r1-i7/android-all-instrumented-8.0.0_r4-robolectric-r1-i7.jar",
+          "http_status": 200,
+          "received_bytes": 94512384
+        },
+        {
+          "file": "android-all-instrumented-9-robolectric-4913185-2-i7.jar",
+          "request_attempts": 1,
+          "verified": true,
+          "source": "single_download",
+          "url": "https://repo1.maven.org/maven2/org/robolectric/android-all-instrumented/9-robolectric-4913185-2-i7/android-all-instrumented-9-robolectric-4913185-2-i7.jar",
+          "http_status": 200,
+          "received_bytes": 106130412
+        },
+        {
+          "file": "android-all-instrumented-13-robolectric-9030017-i7.jar",
+          "request_attempts": 1,
+          "verified": true,
+          "source": "single_download",
+          "url": "https://repo1.maven.org/maven2/org/robolectric/android-all-instrumented/13-robolectric-9030017-i7/android-all-instrumented-13-robolectric-9030017-i7.jar",
+          "http_status": 200,
+          "received_bytes": 163233590
+        },
+        {
+          "file": "android-all-instrumented-15-robolectric-12650502-i7.jar",
+          "request_attempts": 1,
+          "verified": true,
+          "source": "single_download",
+          "url": "https://repo1.maven.org/maven2/org/robolectric/android-all-instrumented/15-robolectric-12650502-i7/android-all-instrumented-15-robolectric-12650502-i7.jar",
+          "http_status": 200,
+          "received_bytes": 199527464
+        }
+      ]
+    },
+    "worker_task_configuration": {
+      "task": ":app:testDebugUnitTest",
+      "offline": "true",
+      "dependency_dir": "/home/runner/work/_temp/da-caller-robolectric-sdk",
+      "preinstrumented": "true",
+      "competing_dependency_resource": false
+    },
+    "native_pending": true,
+    "upgrade_pending": true,
+    "delivery_allowed": false,
+    "official_publication_allowed": false,
+    "all_actual_signing_input_hashes_match": 5,
+    "app_tree": "6375f7e4a7f0f514b75dd66b60dcc3d589c925b0",
+    "public_sdk_actual_requests": [
+      {
+        "file": "android-all-instrumented-8.0.0_r4-robolectric-r1-i7.jar",
+        "source": "single_download",
+        "attempts": 1,
+        "http_status": 200,
+        "received_bytes": 94512384
+      },
+      {
+        "file": "android-all-instrumented-9-robolectric-4913185-2-i7.jar",
+        "source": "single_download",
+        "attempts": 1,
+        "http_status": 200,
+        "received_bytes": 106130412
+      },
+      {
+        "file": "android-all-instrumented-13-robolectric-9030017-i7.jar",
+        "source": "single_download",
+        "attempts": 1,
+        "http_status": 200,
+        "received_bytes": 163233590
+      },
+      {
+        "file": "android-all-instrumented-15-robolectric-12650502-i7.jar",
+        "source": "single_download",
+        "attempts": 1,
+        "http_status": 200,
+        "received_bytes": 199527464
+      }
+    ]
+  },
+  "fresh_restarted_denied_executed": false,
+  "fresh_nine_gates_complete": false,
+  "model_phase_executed": false,
+  "upgrade_executed": false,
+  "actual_current_originals_viewed": 3,
+  "full_current_visual_review": false,
+  "apk_delivery_allowed": false,
+  "publication_allowed": false,
+  "usage_stop": {
+    "gradle_command_executed": false,
+    "reason": "Automatic approval review could not complete due actual usage limit; no unsafe determination",
+    "same_normal_command_resumed_after_displayed_boundary": true,
+    "normal_resumption_after_utc": "2026-12-04T01:00:54Z",
+    "no_agent_model_account_bypass": true
+  },
+  "old_pins_and_helpers_preserved": true
+}

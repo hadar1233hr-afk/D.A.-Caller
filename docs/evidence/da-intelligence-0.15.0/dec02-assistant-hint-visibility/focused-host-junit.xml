@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.dacaller.app.LocalAssistantDialogTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-02T06:02:15" hostname="ba6d9f2425f4" time="17.383">
+  <properties/>
+  <testcase name="editingInputDisarmsOldRowsAndConfirmationUntilNewExplicitSubmission" classname="com.dacaller.app.LocalAssistantDialogTest" time="6.653"/>
+  <testcase name="cancelledConfirmationCannotDispatchBeforeItsDismissCallback" classname="com.dacaller.app.LocalAssistantDialogTest" time="0.955"/>
+  <testcase name="deniedOrUnresolvedAppOpCannotUseRuntimeGrantAsADataReadFallback" classname="com.dacaller.app.LocalAssistantDialogTest" time="0.468"/>
+  <testcase name="appOpsLossDuringProviderReadNeverPublishesItsPersonalRows" classname="com.dacaller.app.LocalAssistantDialogTest" time="0.328"/>
+  <testcase name="toolbarOpensLocalAssistantAndDeniedReadDoesNotExposeData" classname="com.dacaller.app.LocalAssistantDialogTest" time="0.278"/>
+  <testcase name="largeFontInputHintFitsNarrowFieldAndAccessibleExamplePreservesEditedValue" classname="com.dacaller.app.LocalAssistantDialogTest" time="6.347"/>
+  <testcase name="onlyCurrentConfirmationCanDispatchAndOnlyOnce" classname="com.dacaller.app.LocalAssistantDialogTest" time="0.342"/>
+  <testcase name="closingAssistantAlsoClosesAndDisarmsItsSeparateConfirmation" classname="com.dacaller.app.LocalAssistantDialogTest" time="0.3"/>
+  <testcase name="grantedRuntimePermissionDoesNotKeepCachedRowsCallableAfterAppOpsDenial" classname="com.dacaller.app.LocalAssistantDialogTest" time="0.394"/>
+  <testcase name="numberProposalRequiresSeparateConfirmationAndCancellationNeverDials" classname="com.dacaller.app.LocalAssistantDialogTest" time="0.385"/>
+  <testcase name="editedInputRejectsAReadThatWasAlreadyInFlight" classname="com.dacaller.app.LocalAssistantDialogTest" time="0.297"/>
+  <testcase name="editingCancelsQueuedObsoleteReadsWithoutInterruptingTheCurrentProvider" classname="com.dacaller.app.LocalAssistantDialogTest" time="0.251"/>
+  <testcase name="realContactRowsRequireDisambiguationAndRevokedReadDisarmsConfirmation" classname="com.dacaller.app.LocalAssistantDialogTest" time="0.378"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+]]></system-err>
+</testsuite>

@@ -1,0 +1,25 @@
+2026-11-29T16:28:58.3978005Z Verified 53 complete personalization PNG files (plus the existing call/widget/settings matrix)
+2026-11-29T16:28:58.4339958Z Verified 8 native notification/Back PNG files
+2026-11-29T16:28:58.4744272Z Verified 36 native dynamic-island PNG files and interaction assertions
+2026-11-29T16:28:58.5134625Z Verified8 actual Telecom external-island PNGs and call/audio/lifecycle assertions; all245 required renders retained
+2026-11-29T16:28:58.5528695Z Verified6 actual missed-call/changelog renders and native assertions; all245 required PNGs retained
+2026-11-29T16:28:58.5980898Z Verified12 real callback/business/swipe/contact captures and native proof; all245 required PNGs retained
+2026-11-29T16:29:01.0633452Z Verified40original+4assistant authentic API33 native cases, original245frames and27additive real compositor frames (272total)
+2026-11-29T16:29:01.2352398Z Traceback (most recent call last):
+2026-11-29T16:29:01.2355056Z   File "/home/runner/work/D.A.-Caller/D.A.-Caller/scripts/verify-local-assistant-native.py", line 294, in <module>
+2026-11-29T16:29:01.2355811Z     run_runtime_phase(Path(sys.argv[2]));sys.exit(0)
+2026-11-29T16:29:01.2356121Z     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+2026-11-29T16:29:01.2356670Z   File "/home/runner/work/D.A.-Caller/D.A.-Caller/scripts/verify-local-assistant-native.py", line 102, in run_runtime_phase
+2026-11-29T16:29:01.2357170Z     permissions = permission_flags(before)
+2026-11-29T16:29:01.2357718Z   File "/home/runner/work/D.A.-Caller/D.A.-Caller/scripts/verify-local-assistant-native.py", line 77, in permission_flags
+2026-11-29T16:29:01.2358433Z     require(len(matches) == 1, "Actual runtime permission state is missing or ambiguous: " + permission)
+2026-11-29T16:29:01.2358952Z     ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-29T16:29:01.2359634Z   File "/home/runner/work/D.A.-Caller/D.A.-Caller/scripts/verify-local-assistant-native.py", line 33, in require
+2026-11-29T16:29:01.2360171Z     raise AssertionError(message)
+2026-11-29T16:29:01.2360719Z AssertionError: Actual runtime permission state is missing or ambiguous: android.permission.READ_CONTACTS
+2026-11-29T16:29:01.3080435Z /sdcard/Download/DA-CALLER-assistant-snapshots/: 13 files pulled, 0 skipped. 7.9 MB/s (431323 bytes in 0.052s)
+2026-11-29T16:29:01.3996766Z ##[error]The process '/usr/bin/sh' failed with exit code 1
+2026-11-29T16:29:01.3998266Z ##[group]Terminate Emulator
+2026-11-29T16:29:01.4006410Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 emu kill
+2026-11-29T16:29:01.4035741Z OK: killing emulator, bye bye
+2026-11-29T16:29:01.4
