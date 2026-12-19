@@ -1,12 +1,18 @@
 name: DA ID Offline - populated APK
+# Temporary workflow pause. Restore the preserved triggers only on owner request.
 on:
   push:
-    branches: [main]
-    paths:
-      - 'offline/**'
-      - '.github/workflows/offline-android.yml'
-      - 'settings.gradle'
-  workflow_dispatch:
+    branches-ignore: ['**']
+    tags-ignore: ['**']
+# Saved trigger configuration
+# on:
+#   push:
+#     branches: [main]
+#     paths:
+#       - 'offline/**'
+#       - '.github/workflows/offline-android.yml'
+#       - 'settings.gradle'
+#   workflow_dispatch:
 concurrency:
   group: da-id-offline-release-${{ github.ref }}
   cancel-in-progress: true

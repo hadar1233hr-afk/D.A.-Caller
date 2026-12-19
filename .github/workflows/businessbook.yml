@@ -1,9 +1,15 @@
 name: DA Business Book Israel APK
+# Temporary workflow pause. Restore the preserved triggers only on owner request.
 on:
   push:
-    branches: [main]
-    paths: ['businessbook/**', '.github/workflows/businessbook.yml', 'settings.gradle']
-  workflow_dispatch:
+    branches-ignore: ['**']
+    tags-ignore: ['**']
+# Saved trigger configuration
+# on:
+#   push:
+#     branches: [main]
+#     paths: ['businessbook/**', '.github/workflows/businessbook.yml', 'settings.gradle']
+#   workflow_dispatch:
 concurrency:
   group: da-businessbook-${{ github.ref }}
   cancel-in-progress: true
